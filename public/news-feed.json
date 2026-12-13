@@ -12,7 +12,7 @@
       "ース(12/11)"
     ],
     "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://blog.livedoor.jp/yanaharu_yanaharu/archives/65992875.html",
     "sortBoost": 18
   },
@@ -34,24 +34,80 @@
     "sortBoost": 18
   },
   {
-    "id": "rss-banking-edf2d7c3ebb66b",
-    "title": "道内全２０信金と地銀が連携協定 ＡＩや宇宙、ＧＸ など成長産業の支援へ - 十勝毎日新聞",
-    "summary": "道内全２０信金と地銀が連携協定 ＡＩや宇宙、ＧＸ など成長産業の支援へ 十勝毎日新聞",
+    "id": "rss-banking-f97b8e4210f4c6",
+    "title": "米銀行株が弱気相場入り、株式と景気に危険信号－AIや利上げ懸念 - Bloomberg",
+    "summary": "米銀行株が弱気相場入り、株式と景気に危険信号－AIや利上げ懸念 Bloomberg",
     "sourceName": "銀行業界ニュース",
     "sourceIcon": "🏦",
-    "publishedAt": "2026-12-12T02:11:23.000Z",
+    "publishedAt": "2026-12-12T17:53:03.000Z",
     "category": "banking",
     "keywords": [
-      "道内全２０信金と地銀が連携協定",
-      "ＡＩや宇宙",
-      "ＧＸ",
-      "など成長産業の支援へ",
-      "十勝毎日新聞"
+      "米銀行株が弱気相場入り",
+      "株式と景気に危険信号－AIや利上げ懸念",
+      "Bloomberg"
     ],
     "bannerClass": "from-indigo-950 to-slate-800",
     "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93eGlEcmR0aGZ6cVNfQzE0T2J3RWtWeEhiMkl3WGwtUXhDMFlFaTJnd3N1VnU3V1FQSWd3ajhVUDZoOV9KS0RVeHJyYmdmOE1LWXR2NkRsdmdvdWEzLUgzM19GTjM?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uV2tRZ19uTERSbnhnd0owMkVpQXlKY2FDU2FiZ0hVVkRfYmthMFFvWWdZMllDQThZMzZqdk1RQUd2NUZ3aEt2c0RWUHhkLVpDV0dBUXNjQUpNTmFibExzZkRPaVh3c1hHLTlJdXczNzR1MjF5eGxZ?oc=5",
     "sortBoost": 5
+  },
+  {
+    "id": "rss-banking-a1ef02174ded45",
+    "title": "米銀行株が弱気相場入り、株式市場と景気に危険信号－AIや利上げ懸念 - Howl.Link",
+    "summary": "米銀行株が弱気相場入り、株式市場と景気に危険信号－AIや利上げ懸念 Howl.Link",
+    "sourceName": "銀行業界ニュース",
+    "sourceIcon": "🏦",
+    "publishedAt": "2026-12-12T17:53:03.000Z",
+    "category": "banking",
+    "keywords": [
+      "米銀行株が弱気相場入り",
+      "株式市場と景気に危険信号－AIや利上げ懸念",
+      "Howl.Link"
+    ],
+    "bannerClass": "from-indigo-950 to-slate-800",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBvRklJejk0T2toaXpuLTdiX2oxTV82anB0bTg5ZjJnLTQzd1B5TXp1dDV6OEFvU0F6cWJv?oc=5",
+    "sortBoost": 5
+  },
+  {
+    "id": "rss-banking-3d282eb270f80d",
+    "title": "12月15日の年金支給日を前に確認。貯蓄預金口座では年金を受け取れず、ネット専業銀行は楽天銀行・PayPay銀行など一部だけ（LIMO） - Yahoo!ニュース",
+    "summary": "12月15日の年金支給日を前に確認。貯蓄預金口座では年金を受け取れず、ネット専業銀行は楽天銀行・PayPay銀行など一部だけ（LIMO） Yahoo!ニュース",
+    "sourceName": "個別行ニュース",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-13T00:01:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "12月15日の年金支給日を前に確認",
+      "貯蓄預金口座では年金を受け取れず",
+      "ネット専業銀行は楽天銀行",
+      "PayPay銀行など一部だけ（LIMO）",
+      "Yahoo"
+    ],
+    "bannerClass": "from-slate-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QNnhEd1JWVTZSa0VEWm9WR2U3UWNPLV9yaWYwNUllNUJWa2llM0hUMDlOU251aUp1WDBDek5yOHRVVjdqR29qOFZqODNXd0I4N0NNbkx6VHJKcnpxRURBdGVzc0U0NXZaRGU2X0tsWnZuY2RvQUdra3F4TW5ZQ0E?oc=5",
+    "sortBoost": 4
+  },
+  {
+    "id": "rss-banking-e66bfb5b1fe312",
+    "title": "みずほ銀行、６か月物の定期預金金利を年１・６０％に引き上げ…申し込みは１４日からネット限定で - 読売新聞",
+    "summary": "みずほ銀行、６か月物の定期預金金利を年１・６０％に引き上げ…申し込みは１４日からネット限定で 読売新聞",
+    "sourceName": "個別行ニュース",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-12T14:30:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "みずほ銀行",
+      "６か月物の定期預金金利を年１",
+      "６０％に引き上げ",
+      "申し込みは１４日からネット限定で",
+      "読売新聞"
+    ],
+    "bannerClass": "from-slate-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82SzAzTlJOTGRlczFtSjl4XzVCZmVGX1FIODB2MGxmeWZHWGVTSlU4LXVHSDh4aXFtbXpVNUoyZHhRLUhleTN1ZjJIZ0Y4dHg3dnE2ZFdWVzJBVEpXeU1VeUhjbGg?oc=5",
+    "sortBoost": 4
   },
   {
     "id": "rss-banking-fc49559caf67f2",
@@ -113,23 +169,6 @@
     "sortBoost": 5
   },
   {
-    "id": "rss-banking-214c8f5f8b670e",
-    "title": "なぜ三菱UFJ銀行は仮想デスクトップを捨てたのか？ 2万5000台をPCに刷新（TechTargetジャパン） - Yahoo!ニュース",
-    "summary": "なぜ三菱UFJ銀行は仮想デスクトップを捨てたのか？ 2万5000台をPCに刷新（TechTargetジャパン） Yahoo!ニュース",
-    "sourceName": "個別行ニュース",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-11T22:40:09.000Z",
-    "category": "banking",
-    "keywords": [
-      "なぜ三菱UFJ銀行は仮想デスクトップを捨てたのか",
-      "Yahoo"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYU3RoNWFtQS1maVdaY0xDckNSb0luS3RKZ3IyR3IybFFXWjVHOU56bEIxbTFCWlBwR2NYbE5oVjJMN0tWYmgtUUtqMHVvQ0pRbnMwQmFPZ2RmVDhTMVVxVXgtdFJQMDlHYjdjZ0dZbVBNb0J5RWQ1NHRBa2s1RDA?oc=5",
-    "sortBoost": 4
-  },
-  {
     "id": "rss-banking-28d9d714b11866",
     "title": "欧州株 下げ幅拡大、銀行株など下げ主導 - みんかぶ FX/為替",
     "summary": "欧州株 下げ幅拡大、銀行株など下げ主導 みんかぶ FX/為替",
@@ -162,7 +201,7 @@
       "浜頓別町と『地方創生に係る包括連携協定』を締結"
     ],
     "bannerClass": "from-slate-800 to-blue-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.shinnihon-ins.co.jp/industry-news/industry-news-20261211-5/",
     "sortBoost": 5
   },
@@ -181,7 +220,7 @@
       "るみん認定」を取得"
     ],
     "bannerClass": "from-slate-800 to-blue-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.shinnihon-ins.co.jp/industry-news/industry-news-20261211-4/",
     "sortBoost": 5
   },
@@ -201,7 +240,7 @@
       "開始"
     ],
     "bannerClass": "from-slate-800 to-blue-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.shinnihon-ins.co.jp/industry-news/industry-news-20261211-3/",
     "sortBoost": 5
   },
@@ -219,7 +258,7 @@
       "手続き書類をより書きやすくリニューアル"
     ],
     "bannerClass": "from-slate-800 to-blue-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.shinnihon-ins.co.jp/industry-news/industry-news-20261211-2/",
     "sortBoost": 5
   },
@@ -236,7 +275,7 @@
       "がん保険の発売"
     ],
     "bannerClass": "from-slate-800 to-blue-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.shinnihon-ins.co.jp/industry-news/industry-news-20261211/",
     "sortBoost": 5
   },
@@ -255,45 +294,558 @@
       "ニッキンONLINE"
     ],
     "bannerClass": "from-indigo-950 to-slate-800",
-    "isNew": true,
+    "isNew": false,
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DTmNGNlhPdndpZXNxODNiMW10SkwxWWp1dHdtakROS0ZFVDM3WkYycENuazJfdUtKbGV1OVp4TWVJOHBYaFhfbWJyR0pBQWxvVENIb1Bn?oc=5",
     "sortBoost": 5
   },
   {
-    "id": "rss-banking-b3d665cd29bac4",
-    "title": "米大手銀行株が弱気相場入り目前、利上げ観測とサイバー脅威の逆風 - Bloomberg",
-    "summary": "米大手銀行株が弱気相場入り目前、利上げ観測とサイバー脅威の逆風 Bloomberg",
-    "sourceName": "銀行業界ニュース",
-    "sourceIcon": "🏦",
-    "publishedAt": "2026-12-10T16:16:30.000Z",
-    "category": "banking",
+    "id": "rss-insurance-2009252a5cd41d",
+    "title": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
+    "summary": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-13T03:29:37.187Z",
+    "category": "insurance",
     "keywords": [
-      "米大手銀行株が弱気相場入り目前",
-      "利上げ観測とサイバー脅威の逆風",
-      "Bloomberg"
+      "破綻金融機関の処理のため",
+      "理のために講じた措置の内",
+      "措置の内容等に関する報告",
+      "する報告について公表しま",
+      "公表しました。"
     ],
-    "bannerClass": "from-indigo-950 to-slate-800",
+    "bannerClass": "from-slate-900 to-slate-700",
     "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pa3pzUHpKY1hseGc3dTZENHo2XzQ3ZHZrUGEzY2xUT1Ixb1BVd0p1VzVPZF80TFFrT2pMTGgyNWluZ0dkbWtMWHg5UERuQXdNNnNHNUlCN2pQaUlpRkxkREN1c1VUeHlPakl6MWhaTmZtcF8zdk44?oc=5",
-    "sortBoost": 5
+    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html"
   },
   {
-    "id": "rss-banking-bbc7dbd980d27b",
-    "title": "埼玉りそな銀行 2028年春に初任給30万円に - NHKニュース",
-    "summary": "埼玉りそな銀行 2028年春に初任給30万円に NHKニュース",
+    "id": "rss-insurance-58d8626947e60b",
+    "title": "「海外に所在する無登録業者によるＦＸ取引等の勧誘にご注意ください！」について注意喚起文等を更新しました。",
+    "summary": "「海外に所在する無登録業者によるＦＸ取引等の勧誘にご注意ください！」について注意喚起文等を更新しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-13T03:29:37.187Z",
+    "category": "insurance",
+    "keywords": [
+      "「海外に所在する無登録業",
+      "無登録業者によるＦＸ取引",
+      "ＦＸ取引等の勧誘にご注意",
+      "にご注意ください！」につ",
+      "！」について注意喚起文等"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/ordinary/kanyu/20090731.html"
+  },
+  {
+    "id": "rss-insurance-d99c03983eed18",
+    "title": "その他,2027年版EDINETタクソノミについて公表しました。",
+    "summary": "その他,2027年版EDINETタクソノミについて公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-13T03:29:37.187Z",
+    "category": "insurance",
+    "keywords": [
+      "その他,2027年版ED",
+      "年版EDINETタクソノ",
+      "タクソノミについて公表し",
+      "て公表しました。"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/search/20261211.html"
+  },
+  {
+    "id": "rss-insurance-b6dfeb992bd9ee",
+    "title": "企業会計審議会総会 議事次第について公表しました。",
+    "summary": "企業会計審議会総会 議事次第について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-13T03:29:37.187Z",
+    "category": "insurance",
+    "keywords": [
+      "企業会計審議会総会",
+      "議事次第について公表しました"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/singi/singi_kigyou/siryou/kaikei/20261211.html"
+  },
+  {
+    "id": "rss-insurance-7eaaa48674dc50",
+    "title": "「スルガ銀行アパマン問題の全面解決に向けて」について公表しました。",
+    "summary": "「スルガ銀行アパマン問題の全面解決に向けて」について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-13T03:29:37.187Z",
+    "category": "insurance",
+    "keywords": [
+      "「スルガ銀行アパマン問題",
+      "マン問題の全面解決に向け",
+      "決に向けて」について公表",
+      "いて公表しました。"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261210.html"
+  },
+  {
+    "id": "rss-insurance-28a8a9636e7b05",
+    "title": "公開買付者との契約締結者による（株）アイロムグループ株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
+    "summary": "公開買付者との契約締結者による（株）アイロムグループ株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-13T03:29:37.187Z",
+    "category": "insurance",
+    "keywords": [
+      "公開買付者との契約締結者",
+      "約締結者による（株）アイ",
+      "株）アイロムグループ株式",
+      "ープ株式に係る内部者取引",
+      "部者取引に対する課徴金納"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-01.html"
+  },
+  {
+    "id": "rss-insurance-512378a8da1c40",
+    "title": "公開買付者との契約締結交渉者従業員による（株）永谷園ホールディングス株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
+    "summary": "公開買付者との契約締結交渉者従業員による（株）永谷園ホールディングス株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-13T03:29:37.187Z",
+    "category": "insurance",
+    "keywords": [
+      "公開買付者との契約締結交",
+      "約締結交渉者従業員による",
+      "員による（株）永谷園ホー",
+      "谷園ホールディングス株式",
+      "グス株式に係る内部者取引"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-03.html"
+  },
+  {
+    "id": "rss-insurance-9c582e212e1578",
+    "title": "東邦亜鉛（株）従業員による内部者取引に対する課徴金納付命令の決定について公表しました。",
+    "summary": "東邦亜鉛（株）従業員による内部者取引に対する課徴金納付命令の決定について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-13T03:29:37.187Z",
+    "category": "insurance",
+    "keywords": [
+      "東邦亜鉛（株）従業員によ",
+      "業員による内部者取引に対",
+      "取引に対する課徴金納付命",
+      "金納付命令の決定について",
+      "について公表しました。"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-04.html"
+  },
+  {
+    "id": "rss-economy-b8bd2ecd8e8df0",
+    "title": "集合住宅の女性遺体は28歳の住人",
+    "summary": "集合住宅の女性遺体は28歳の住人",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T03:09:37.000Z",
+    "category": "economy",
+    "keywords": [
+      "集合住宅の女性遺体は28",
+      "体は28歳の住人"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://news.yahoo.co.jp/pickup/6606065?source=rss"
+  },
+  {
+    "id": "rss-ai_theory-2aacb323170943",
+    "title": "無料でMicrosoft Exchangeの代替として使えるメールサーバー「Stalwart」、IMAP・JMAP・SMTP・CalDAV・CardDAV・WebDAVに対応しセルフホスト可能",
+    "summary": "オンプレミス版Microsoft Exchangeのサポート状況やクラウド移行への懸念から代替サーバーを探す際、既存のOutlookや共有予定表などの業務環境の維持が壁になります。そこでメール・予定・連絡先・ファイル共有を統合し、無料でExchangeの代替として使え、IMAP・JMAP・SMTP・CalDAV・CardDAV・WebDAVにも対応してセルフホストできるメールサーバーが「Stalwart」です。 続きを読む...",
+    "sourceName": "GIGAZINE",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T03:00:00.000Z",
+    "category": "ai_theory",
+    "keywords": [
+      "無料でMicrosoft",
+      "IMAP",
+      "JMAP",
+      "SMTP",
+      "CalDAV"
+    ],
+    "bannerClass": "from-fuchsia-950 to-violet-900",
+    "isNew": true,
+    "url": "https://gigazine.net/news/20261213-stalwart/"
+  },
+  {
+    "id": "rss-economy-037d5a973849fd",
+    "title": "110番に電話をかけて｢少林寺じゃー！｣と叫ぶだけ…大人には意味不明な《迷惑動画》が中学生を駆り立てるワケ | ライフ | 東洋経済オンライン",
+    "summary": "｢バズ｣を狙い､SNSの再生数や注目を集めたい子供たちが､交番への迷惑行為を動画撮影し投稿する――今やその映像は模倣と拡散を呼び､大人には理解しがたい過激な流行となっています。なぜSNSは子供の行動…",
+    "sourceName": "東洋経済オンライン",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T03:00:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "110番に電話をかけて｢少林寺じゃー",
+      "｣と叫ぶだけ",
+      "ライフ",
+      "東洋経済オンライン"
+    ],
+    "bannerClass": "from-green-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://toyokeizai.net/articles/-/966799?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": "rss-economy-d9c0d9dcf47e4b",
+    "title": "足立区女性殺害事件 傷は11か所 知人男性死亡との関連捜査",
+    "summary": "12日、東京・足立区のアパートの1室で住人の20代の女性が死亡しているのが見つかった事件で、女性には刃物による刺し傷などがあわせて11か所あったことが警視庁への取材で分かりました。女性の知人とみられる…",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T02:43:49.000Z",
+    "category": "economy",
+    "keywords": [
+      "足立区女性殺害事件",
+      "傷は11か所",
+      "知人男性死亡との関連捜査"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90786"
+  },
+  {
+    "id": "rss-economy-15eb001433551e",
+    "title": "セールスフォースの四半期売上高が1.8兆円に拡大 スラックは協業ツールから｢エージェントのインフラ｣へ | 政治・経済・投資 | 東洋経済オンライン",
+    "summary": "セールスフォースが12月2日、2026年8〜10月期の決算を発表。売上高は116億ドル（前年比13%増、約1.8兆円）で、四半期として初めて110億ドルを超えました。売上高、cRPO（今後12カ月以…",
+    "sourceName": "東洋経済オンライン",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T02:30:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "セールスフォースの四半期売上高が1.8兆円に拡大",
+      "政治",
+      "経済",
+      "投資",
+      "東洋経済オンライン"
+    ],
+    "bannerClass": "from-green-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://toyokeizai.net/articles/-/966923?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": "rss-economy-9ecdb3e733c5ee",
+    "title": "全日空 会員サービスを一時停止",
+    "summary": "全日空 会員サービスを一時停止",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T02:29:45.000Z",
+    "category": "economy",
+    "keywords": [
+      "全日空",
+      "会員サービスを一時停止"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://news.yahoo.co.jp/pickup/6606061?source=rss"
+  },
+  {
+    "id": "rss-economy-6f9ebcd336e809",
+    "title": "富山 砺波 車に3人はねられ2人意識不明",
+    "summary": "12日夜、富山県砺波市で道路を横断していた3人が乗用車にはねられ、このうち30代の男性2人が意識不明の重体となっています。",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T02:05:14.000Z",
+    "category": "economy",
+    "keywords": [
+      "富山",
+      "砺波",
+      "車に3人はねられ2人意識不明"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90766"
+  },
+  {
+    "id": "rss-economy-9314c663de5bf9",
+    "title": "全日空 会員向けサービス不正アクセスで停止 情報流出は調査中",
+    "summary": "全日空は、会社が運営するマイレージサービスのシステムで不正なアクセスが確認され、航空便のオンラインのチェックインなど、会員向けのサービスを停止していると発表しました。これまでのところ運航に大きな影響は…",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T01:41:12.000Z",
+    "category": "economy",
+    "keywords": [
+      "全日空",
+      "会員向けサービス不正アクセスで停止",
+      "情報流出は調査中"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90770"
+  },
+  {
+    "id": "rss-economy-a087b7b2c94ff8",
+    "title": "トランプ氏 ウ大統領に訪露要求か",
+    "summary": "トランプ氏 ウ大統領に訪露要求か",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T01:35:45.000Z",
+    "category": "economy",
+    "keywords": [
+      "トランプ氏",
+      "ウ大統領に訪露要求か"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://news.yahoo.co.jp/pickup/6606057?source=rss"
+  },
+  {
+    "id": "rss-economy-f7a830e2cdc5ca",
+    "title": "兵庫 佐用町 養鶏場で火事 ひな約2万羽焼ける",
+    "summary": "13日朝早く、兵庫県佐用町の養鶏場から火が出て鶏舎1棟が全焼し、飼われていた鶏のひなおよそ2万羽が焼けました。",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T01:15:31.000Z",
+    "category": "economy",
+    "keywords": [
+      "兵庫",
+      "佐用町",
+      "養鶏場で火事",
+      "ひな約2万羽焼ける"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90761"
+  },
+  {
+    "id": "rss-ai_theory-e3686b87d555d7",
+    "title": "「自転車に乗って移動する人は認知症になる可能性が低い」という研究結果",
+    "summary": "自転車移動は日常的に無理なく行える運動のひとつであり、「健康のためにバスや電車ではなく自転車で通勤・通学している」という人もいるはず。約48万人の被験者を13年間追跡した研究では、「自転車に乗って移動する人は認知症になる可能性が低い」という結果が示されています。 続きを読む...",
+    "sourceName": "GIGAZINE",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T01:00:00.000Z",
+    "category": "ai_theory",
+    "keywords": [
+      "「自転車に乗って移動する",
+      "移動する人は認知症になる",
+      "症になる可能性が低い」と",
+      "低い」という研究結果",
+      "結果"
+    ],
+    "bannerClass": "from-fuchsia-950 to-violet-900",
+    "isNew": true,
+    "url": "https://gigazine.net/news/20261213-cycling-linked-lower-risk-dementia/"
+  },
+  {
+    "id": "rss-economy-e96ff4fe9db15d",
+    "title": "豊臣秀長が52歳で死ななければ｢朝鮮出兵｣｢秀次事件｣はどうなっていたか？《豊臣家の良心の死》が変えた日本の未来 | キャリア・教育 | 東洋経済オンライン",
+    "summary": "連載｢秀吉を天下人にした男､豊臣秀長の実像｣の最終回となる第52回は､もしも秀長が秀吉より長生きしていたならば､どんな未来があり得たか。真山知幸氏が解説します。",
+    "sourceName": "東洋経済オンライン",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T01:00:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "《豊臣家の良心の死》が変えた日本の未来",
+      "キャリア",
+      "教育",
+      "東洋経済オンライン"
+    ],
+    "bannerClass": "from-green-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://toyokeizai.net/articles/-/966949?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": "rss-economy-318aaaf89c2225",
+    "title": "イスラエル 新政権へ大規模デモ",
+    "summary": "イスラエル 新政権へ大規模デモ",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T00:59:10.000Z",
+    "category": "economy",
+    "keywords": [
+      "イスラエル",
+      "新政権へ大規模デモ"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://news.yahoo.co.jp/pickup/6606054?source=rss"
+  },
+  {
+    "id": "rss-banking-f814be4b2f3f13",
+    "title": "クオールホールディングス---みずほ銀行と「Mizuho Eco Finance」による10億円の融資契約を締結 - 株探",
+    "summary": "クオールホールディングス---みずほ銀行と「Mizuho Eco Finance」による10億円の融資契約を締結 株探",
     "sourceName": "個別行ニュース",
     "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-11T03:36:17.000Z",
+    "publishedAt": "2026-12-11T00:48:37.000Z",
     "category": "banking",
     "keywords": [
-      "埼玉りそな銀行",
-      "2028年春に初任給30万円に",
-      "NHKニュース"
+      "Eco",
+      "Finance」による10億円の融資契約を締結",
+      "株探"
     ],
     "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YSlNtUjg3RUtJQjczZFhLWGdxbTl4bWw4R2JGOGl6allNODRPMEI4VUZsaF9qRkFNNHRTbmRGVWRnN1dhYXFlSzZldnFpR0tTYXZzNWZFVHVjYUF6b0hV?oc=5",
+    "isNew": false,
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DNk1qT3haZUpaWDQwZkF0MEJWOWpVS3JNVzRacEFOb044aEc3Z2psV3NIamMtLWZObmI4TTFzSG4td3dIbzU5Y0NFRDVDQURWNXFIUl9HenZkeXhpTHk4WQ?oc=5",
     "sortBoost": 4
+  },
+  {
+    "id": "rss-economy-88476312f0d631",
+    "title": "放し飼い卵は「うまみ」が特徴 同じ餌でも飼育環境で味に違い",
+    "summary": "ニワトリは、同じ餌を食べていても飼育環境によって卵の味の特徴に違いが出ることがわかったと、東京農工大学などの研究グループが発表しました。",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T00:24:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "放し飼い卵は「うまみ」が特徴",
+      "同じ餌でも飼育環境で味に違い"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90751"
+  },
+  {
+    "id": "rss-economy-14c8d1d1bb376f",
+    "title": "｢新規客が増えない…｣と嘆く企業PRに朗報→中小企業の新規開拓は｢既存のお客様から｣と言い切れる奥深い理由 | ライフ | 東洋経済オンライン",
+    "summary": "新規顧客開拓だけが成長戦略だと思い込んでいませんか？ 実は既存顧客に改めて価値を伝えることで､大きなビジネスチャンスが生まれます。畳業界の取り組みを例に､PRのプロが､ブランドを育てる｢言葉の力｣を…",
+    "sourceName": "東洋経済オンライン",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T00:00:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "｢新規客が増えない",
+      "ライフ",
+      "東洋経済オンライン"
+    ],
+    "bannerClass": "from-green-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://toyokeizai.net/articles/-/964313?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": "rss-economy-5c98e823ace4bd",
+    "title": "車に3人はねられる 2人が意識不明",
+    "summary": "車に3人はねられる 2人が意識不明",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-12T23:42:16.000Z",
+    "category": "economy",
+    "keywords": [
+      "車に3人はねられる",
+      "2人が意識不明"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://news.yahoo.co.jp/pickup/6606046?source=rss"
+  },
+  {
+    "id": "rss-economy-f90ec70e715a3d",
+    "title": "32歳で卵巣に病が見つかった女性の人生を変えた｢薬膳｣…専門家として伝える最強養生食《五行粥》レシピと体が整う理由 | ライフ | 東洋経済オンライン",
+    "summary": "仕事に追われ､食事を味わう余裕もなかった日々。32歳で卵巣腫瘍が見つかり､手術を受けたことをきっかけに出会ったのが薬膳でした。専門家となった今､｢すべての基本｣と語るお粥に秘められた力とは――。",
+    "sourceName": "東洋経済オンライン",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-12T23:30:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "ライフ",
+      "東洋経済オンライン"
+    ],
+    "bannerClass": "from-green-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://toyokeizai.net/articles/-/966232?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": "rss-ai-d8d568b269383f",
+    "title": "退会者情報も、テスト環境の顧客データも狙われる AI時代に開発者が捨てるべき「安全神話」",
+    "summary": "退会した顧客の情報が残っている。本番データをテスト環境にコピーしている。開発現場では珍しくないこうした判断が、情報漏えいの被害を拡大させています。AIによる攻撃が効率化される今、「見つからない」「使わないから大丈夫」という発想は通用しません。相次ぐ情報漏えい事例から、開発者が見直すべき設計と実装の盲点を探ります。",
+    "sourceName": "ITmedia AI",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-12T23:00:00.000Z",
+    "category": "ai",
+    "keywords": [
+      "退会者情報も",
+      "テスト環境の顧客データも狙われる",
+      "AI時代に開発者が捨てるべき「安全神話」"
+    ],
+    "bannerClass": "from-sky-900 to-slate-800",
+    "isNew": true,
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/13/news004.html"
+  },
+  {
+    "id": "rss-ai_theory-30d42406667bb8",
+    "title": "パートナーの体臭を好む人は性的な満足度も高い",
+    "summary": "恋愛関係にあるパートナーのうち相手の体臭を好む人は、匂いで性的興奮を覚えて性的な満足度も高くなる傾向にあることが分かりました。 続きを読む...",
+    "sourceName": "GIGAZINE",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-12T23:00:00.000Z",
+    "category": "ai_theory",
+    "keywords": [
+      "パートナーの体臭を好む人",
+      "を好む人は性的な満足度も",
+      "満足度も高い"
+    ],
+    "bannerClass": "from-fuchsia-950 to-violet-900",
+    "isNew": true,
+    "url": "https://gigazine.net/news/20261213-body-odor-sexual-intimacy/"
+  },
+  {
+    "id": "rss-housing-5f7d5edb8c01bc",
+    "title": "Did a small decline in rates really push housing demand higher last week?",
+    "summary": "Weekly pending home sales data hit a three-year high, but take that data in context",
+    "sourceName": "HousingWire",
+    "sourceIcon": "🏘️",
+    "publishedAt": "2026-12-12T22:49:27.000Z",
+    "category": "housing",
+    "keywords": [
+      "Did",
+      "small",
+      "decline",
+      "rates",
+      "really"
+    ],
+    "bannerClass": "from-sky-950 to-cyan-950",
+    "isNew": true,
+    "url": "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/"
+  },
+  {
+    "id": "rss-ai-98d7f9046c5e9d",
+    "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+    "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+    "sourceName": "TechCrunch",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-12T22:10:44.000Z",
+    "category": "ai",
+    "keywords": [
+      "Brooklyn",
+      "Pioneer",
+      "Works",
+      "deeply",
+      "sorry"
+    ],
+    "bannerClass": "from-slate-800 to-slate-600",
+    "isNew": true,
+    "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+    "summaryJa": "Pioneer Works は、Palantir のホリデー パーティーを主催したことによる影響への対処を続けています。"
+  },
+  {
+    "id": "rss-market-64b0bb31fce7a3",
+    "title": "Trump signs funding bill to avoid government shutdown",
+    "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
+    "sourceName": "CNBC",
+    "sourceIcon": "📈",
+    "publishedAt": "2026-12-12T22:01:53.000Z",
+    "category": "market",
+    "keywords": [
+      "Trump",
+      "signs",
+      "funding",
+      "bill",
+      "avoid"
+    ],
+    "bannerClass": "from-indigo-950 to-blue-800",
+    "isNew": true,
+    "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+    "summaryJa": "ドナルド・トランプ大統領は、3月中旬まで多くの政府機関に資金を提供する応急措置に署名した。"
   },
   {
     "id": "rss-housing-1568105737d359",
@@ -310,7 +862,7 @@
       "2028年開業目指す"
     ],
     "bannerClass": "from-cyan-950 to-slate-800",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.housenews.jp/house/39081",
     "sortBoost": 4
   },
@@ -327,9 +879,29 @@
       "新中計に変わる「長期経営方針」来年5月発表へ"
     ],
     "bannerClass": "from-cyan-950 to-slate-800",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.housenews.jp/house/39083",
     "sortBoost": 4
+  },
+  {
+    "id": "rss-ai-448c1ad557ea83",
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+    "sourceName": "TechCrunch",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-12T20:50:56.000Z",
+    "category": "ai",
+    "keywords": [
+      "Google",
+      "paused",
+      "work",
+      "data",
+      "labeling"
+    ],
+    "bannerClass": "from-slate-800 to-slate-600",
+    "isNew": true,
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "summaryJa": "このニュースは表向き、メルコールの中国事業に関する告発とは無関係である。"
   },
   {
     "id": "rss-banking-02753214e7d021",
@@ -346,9 +918,128 @@
       "カナロコ"
     ],
     "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9adXlHYnZRaGxFQWt6Vy1BX1pLSmRfOFpfNGRid3B5U1pWLVd0MXNsOG12NFBJYWNjdmlUZngtQmwyRDN1RTdJSTZ0cHJ2OGlOal9sNnhTbFZqVFRPb0lpM3lNNkJxOTBY?oc=5",
     "sortBoost": 4
+  },
+  {
+    "id": "rss-market-513e327c49b618",
+    "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+    "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+    "sourceName": "CNBC",
+    "sourceIcon": "📈",
+    "publishedAt": "2026-12-12T20:28:14.000Z",
+    "category": "market",
+    "keywords": [
+      "Trump",
+      "expected",
+      "sign",
+      "Vietnam",
+      "trade"
+    ],
+    "bannerClass": "from-indigo-950 to-blue-800",
+    "isNew": true,
+    "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+    "summaryJa": "ドナルド・トランプ大統領は月曜日にフロリダで開催されるG20サミットでベトナムとの通商協定に署名する予定だ。"
+  },
+  {
+    "id": "rss-ai-1e4261bd29f863",
+    "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+    "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+    "sourceName": "TechCrunch",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-12T20:00:00.000Z",
+    "category": "ai",
+    "keywords": [
+      "Done",
+      "obsessing",
+      "Spotify",
+      "Wrapped",
+      "Meet"
+    ],
+    "bannerClass": "from-slate-800 to-slate-600",
+    "isNew": true,
+    "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+    "summaryJa": "Spotify Wrapped 2026 とその謎のオーディオ ツインに夢中になったら、チェックすべき他の模倣品を紹介します。"
+  },
+  {
+    "id": "rss-ai-d8100d9f3731ef",
+    "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+    "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+    "sourceName": "TechCrunch",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-12T18:06:17.000Z",
+    "category": "ai",
+    "keywords": [
+      "Rivian",
+      "adventurous",
+      "spirit",
+      "survive",
+      "robotaxi"
+    ],
+    "bannerClass": "from-slate-800 to-slate-600",
+    "isNew": true,
+    "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+    "summaryJa": "Rivian のアウトドア ブランドは、同社の新しい自動運転 Uber、D2 のアンチテーゼです。それがどのように進化するかは次のとおりです。"
+  },
+  {
+    "id": "rss-market-3f4388b9a43c50",
+    "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+    "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+    "sourceName": "CNBC",
+    "sourceIcon": "📈",
+    "publishedAt": "2026-12-12T18:00:01.000Z",
+    "category": "market",
+    "keywords": [
+      "crawl",
+      "desk",
+      "situation",
+      "Janus",
+      "Henderson"
+    ],
+    "bannerClass": "from-indigo-950 to-blue-800",
+    "isNew": true,
+    "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+    "summaryJa": "ヤナス・ヘンダーソン・インベスターズのマイケル・コントポロス氏は、連邦準備制度理事会にジレンマが生じている可能性があると警告している。"
+  },
+  {
+    "id": "rss-ai-fc7346e1d133e0",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "sourceName": "TechCrunch",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-12T18:00:00.000Z",
+    "category": "ai",
+    "keywords": [
+      "Ex-OpenAI",
+      "Anthropic",
+      "safety",
+      "insiders",
+      "turn"
+    ],
+    "bannerClass": "from-slate-800 to-slate-600",
+    "isNew": true,
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "summaryJa": "OpenAIとAnthropicの安全性の元従業員らは、研究所内の競争圧力がAIの安全性を確保する取り組みを弱体化させているとの懸念を理由に、最先端のAI開発を遅らせる法案の制定を求めている。"
+  },
+  {
+    "id": "rss-ai_theory-dbda9a01c0c60f",
+    "title": "OpenAIのサム・アルトマンCEOが開発中のAIデバイスについて発表時期を延期する方針を示唆",
+    "summary": "OpenAIはiPhoneのデザインなども手がけたことで知られるジョナサン・アイブ氏と組んでAIデバイスを開発しており、一時は2026年内にお披露目される計画となっていましたが、サム・アルトマンCEOが計画を翻して「2026年に発表することはない」という方針を示したことがわかりました。 続きを読む...",
+    "sourceName": "GIGAZINE",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-12T14:50:00.000Z",
+    "category": "ai_theory",
+    "keywords": [
+      "OpenAIのサム・アル",
+      "ム・アルトマンCEOが開",
+      "EOが開発中のAIデバイ",
+      "Iデバイスについて発表時",
+      "て発表時期を延期する方針"
+    ],
+    "bannerClass": "from-fuchsia-950 to-violet-900",
+    "isNew": true,
+    "url": "https://gigazine.net/news/20261212-openai-hardware-will-not-reveal-in-2026/"
   },
   {
     "id": "rss-banking-69de02cae0df49",
@@ -463,168 +1154,22 @@
     "sortBoost": 5
   },
   {
-    "id": "rss-insurance-9c582e212e1578",
-    "title": "東邦亜鉛（株）従業員による内部者取引に対する課徴金納付命令の決定について公表しました。",
-    "summary": "東邦亜鉛（株）従業員による内部者取引に対する課徴金納付命令の決定について公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-12T12:57:01.169Z",
-    "category": "insurance",
+    "id": "rss-banking-a1de939f49fdbe",
+    "title": "みずほＦＧなど銀行株堅調、ＦＯＭＣ通過し一旦ショートカバーの流れ - 株探",
+    "summary": "みずほＦＧなど銀行株堅調、ＦＯＭＣ通過し一旦ショートカバーの流れ 株探",
+    "sourceName": "銀行業界ニュース",
+    "sourceIcon": "🏦",
+    "publishedAt": "2026-12-10T01:06:00.000Z",
+    "category": "banking",
     "keywords": [
-      "東邦亜鉛（株）従業員によ",
-      "業員による内部者取引に対",
-      "取引に対する課徴金納付命",
-      "金納付命令の決定について",
-      "について公表しました。"
+      "みずほＦＧなど銀行株堅調",
+      "ＦＯＭＣ通過し一旦ショートカバーの流れ",
+      "株探"
     ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-04.html"
-  },
-  {
-    "id": "rss-insurance-2009252a5cd41d",
-    "title": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
-    "summary": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-12T12:57:01.168Z",
-    "category": "insurance",
-    "keywords": [
-      "破綻金融機関の処理のため",
-      "理のために講じた措置の内",
-      "措置の内容等に関する報告",
-      "する報告について公表しま",
-      "公表しました。"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html"
-  },
-  {
-    "id": "rss-insurance-58d8626947e60b",
-    "title": "「海外に所在する無登録業者によるＦＸ取引等の勧誘にご注意ください！」について注意喚起文等を更新しました。",
-    "summary": "「海外に所在する無登録業者によるＦＸ取引等の勧誘にご注意ください！」について注意喚起文等を更新しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-12T12:57:01.168Z",
-    "category": "insurance",
-    "keywords": [
-      "「海外に所在する無登録業",
-      "無登録業者によるＦＸ取引",
-      "ＦＸ取引等の勧誘にご注意",
-      "にご注意ください！」につ",
-      "！」について注意喚起文等"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/ordinary/kanyu/20090731.html"
-  },
-  {
-    "id": "rss-insurance-d99c03983eed18",
-    "title": "その他,2027年版EDINETタクソノミについて公表しました。",
-    "summary": "その他,2027年版EDINETタクソノミについて公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-12T12:57:01.168Z",
-    "category": "insurance",
-    "keywords": [
-      "その他,2027年版ED",
-      "年版EDINETタクソノ",
-      "タクソノミについて公表し",
-      "て公表しました。"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/search/20261211.html"
-  },
-  {
-    "id": "rss-insurance-b6dfeb992bd9ee",
-    "title": "企業会計審議会総会 議事次第について公表しました。",
-    "summary": "企業会計審議会総会 議事次第について公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-12T12:57:01.168Z",
-    "category": "insurance",
-    "keywords": [
-      "企業会計審議会総会",
-      "議事次第について公表しました"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/singi/singi_kigyou/siryou/kaikei/20261211.html"
-  },
-  {
-    "id": "rss-insurance-7eaaa48674dc50",
-    "title": "「スルガ銀行アパマン問題の全面解決に向けて」について公表しました。",
-    "summary": "「スルガ銀行アパマン問題の全面解決に向けて」について公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-12T12:57:01.168Z",
-    "category": "insurance",
-    "keywords": [
-      "「スルガ銀行アパマン問題",
-      "マン問題の全面解決に向け",
-      "決に向けて」について公表",
-      "いて公表しました。"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261210.html"
-  },
-  {
-    "id": "rss-insurance-28a8a9636e7b05",
-    "title": "公開買付者との契約締結者による（株）アイロムグループ株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
-    "summary": "公開買付者との契約締結者による（株）アイロムグループ株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-12T12:57:01.168Z",
-    "category": "insurance",
-    "keywords": [
-      "公開買付者との契約締結者",
-      "約締結者による（株）アイ",
-      "株）アイロムグループ株式",
-      "ープ株式に係る内部者取引",
-      "部者取引に対する課徴金納"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-01.html"
-  },
-  {
-    "id": "rss-insurance-512378a8da1c40",
-    "title": "公開買付者との契約締結交渉者従業員による（株）永谷園ホールディングス株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
-    "summary": "公開買付者との契約締結交渉者従業員による（株）永谷園ホールディングス株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-12T12:57:01.168Z",
-    "category": "insurance",
-    "keywords": [
-      "公開買付者との契約締結交",
-      "約締結交渉者従業員による",
-      "員による（株）永谷園ホー",
-      "谷園ホールディングス株式",
-      "グス株式に係る内部者取引"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-03.html"
-  },
-  {
-    "id": "rss-economy-7971fab37fed37",
-    "title": "フィギュアGPファイナル 女子シングル 日本選手が表彰台独占",
-    "summary": "フィギュアスケートのグランプリファイナルは、女子シングルの後半、フリーが行われ、島田麻央選手が優勝し、中井亜美選手が2位、千葉百音選手が3位に入って、日本選手が初めて表彰台を独占しました。",
-    "sourceName": "NHKニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T12:24:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "フィギュアGPファイナル",
-      "女子シングル",
-      "日本選手が表彰台独占"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90698"
+    "bannerClass": "from-indigo-950 to-slate-800",
+    "isNew": false,
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vSlJuSEJHMVpfdFNITWtLeVVtb25raTdxUnJJMFhiUVRYc0tUUlRuMVhhM3ZldXNuTGZHcXYtdWdfa2hLdkRCOF81d1NhaGhJVDJkSFhTR0VGc05UNXVDbA?oc=5",
+    "sortBoost": 5
   },
   {
     "id": "rss-market-0c2d2f83f1268a",
@@ -647,71 +1192,6 @@
     "summaryJa": "2026 年には、1,200 万台近くの中古車がオークションに流通すると予想されています。業界最大手のマンハイムは、ライバルを撃退するために投資を行っています。"
   },
   {
-    "id": "rss-economy-f0ac6eed54e7af",
-    "title": "セルビア 防衛産業工場で大規模な爆発 死傷者多数か",
-    "summary": "ヨーロッパ南東部のセルビアにある防衛産業の工場で大規模な爆発が起き、地元メディアは死者のほか、およそ700人のけが人が出ていると伝えています。",
-    "sourceName": "NHKニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T11:59:54.000Z",
-    "category": "economy",
-    "keywords": [
-      "セルビア",
-      "防衛産業工場で大規模な爆発",
-      "死傷者多数か"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90673"
-  },
-  {
-    "id": "rss-economy-eecd6742081cee",
-    "title": "食品クレーンゲーム 本当にお得?",
-    "summary": "食品クレーンゲーム 本当にお得?",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T11:59:20.000Z",
-    "category": "economy",
-    "keywords": [
-      "食品クレーンゲーム",
-      "本当にお得"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6606007?source=rss"
-  },
-  {
-    "id": "rss-economy-fbad798a2ffb42",
-    "title": "闘病の子ら メタバースで修学旅行",
-    "summary": "闘病の子ら メタバースで修学旅行",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T11:56:55.000Z",
-    "category": "economy",
-    "keywords": [
-      "闘病の子ら",
-      "メタバースで修学旅行"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6606006?source=rss"
-  },
-  {
-    "id": "rss-economy-2e2e9643ef8af6",
-    "title": "防衛力巡り 米中間で板挟みの日本",
-    "summary": "防衛力巡り 米中間で板挟みの日本",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T11:44:16.000Z",
-    "category": "economy",
-    "keywords": [
-      "防衛力巡り",
-      "米中間で板挟みの日本"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6606005?source=rss"
-  },
-  {
     "id": "rss-ai_theory-9009bc1f7c3535",
     "title": "3種類の主要プラグを搭載＆最大100Wの高出力に対応で海外でもコンパクトに複数の機器を同時充電できる「Anker Nano Universal Charger(4-in-1, 100W, Display)」レビュー",
     "summary": "Ankerは3種類の主要プラグを搭載して世界各国のプラグ形状に変換が可能なユニバーサルチャージャー「Anker Nano Universal Charger(4-in-1, 100W, Display)」を2026年11月24日に発売しました。コンパクトに持ち運び可能＆ディスプレイ付きでリアルタイムの情報を確認可能な海外旅行や出張に最適なアイテムになっているとのことなので、編集部に届いたものをさっそく使用してみました。 続きを読む...",
@@ -731,39 +1211,6 @@
     "url": "https://gigazine.net/news/20261212-anker-nano-universal-charger/"
   },
   {
-    "id": "rss-economy-034478ce2ca993",
-    "title": "賃上げでも生活苦 見えない負担",
-    "summary": "賃上げでも生活苦 見えない負担",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T11:26:50.000Z",
-    "category": "economy",
-    "keywords": [
-      "賃上げでも生活苦",
-      "見えない負担"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6606003?source=rss"
-  },
-  {
-    "id": "rss-economy-48647a48db115d",
-    "title": "国民 榛葉幹事長 消費税減税法案“委員会否決受けとめ判断を”",
-    "summary": "食料品の消費税減税関連法案をめぐり、国民民主党の榛葉幹事長は、委員会で否決されたにもかかわらず本会議で可決を目指すのは異例だとして、与党の議員には委員会の結果を受けとめ、参議院本会議での賛否を判断して…",
-    "sourceName": "NHKニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T11:26:34.000Z",
-    "category": "economy",
-    "keywords": [
-      "国民",
-      "榛葉幹事長",
-      "消費税減税法案“委員会否決受けとめ判断を”"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90680"
-  },
-  {
     "id": "rss-economy-d3d12ce9908fa3",
     "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
     "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
@@ -781,238 +1228,46 @@
     "bannerClass": "from-stone-800 to-neutral-700",
     "isNew": true,
     "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-    "summaryJa": "ライアンエアは、データ侵害は約50万人の乗客に及んだと発表したが、ジェット2は7万5000人の顧客が「限定的な個人データ」に影響を受けたと発表した"
+    "summaryJa": "ライアンエアは、データ侵害は約50万人の乗客に及んだと発表し、ジェット2は7万5000人の顧客が「限定的な個人データ」に影響を受けたと発表した"
   },
   {
-    "id": "rss-market-8a50a7dd14c42e",
-    "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-    "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
-    "sourceName": "CNBC",
-    "sourceIcon": "📈",
-    "publishedAt": "2026-12-12T11:05:01.000Z",
-    "category": "market",
-    "keywords": [
-      "sports",
-      "combos",
-      "election",
-      "contracts",
-      "Kalshi"
-    ],
-    "bannerClass": "from-indigo-950 to-blue-800",
-    "isNew": true,
-    "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-    "summaryJa": "CNBCの分析では、各機関がイベント固有のリスクをヘッジするためにプラットフォームを使用しているため、スポーツ契約に関わるカルシのブロック取引が集中していることが判明した。"
-  },
-  {
-    "id": "rss-economy-2b9211d2066e13",
-    "title": "介護崩壊 カメラに入居者からSOS",
-    "summary": "介護崩壊 カメラに入居者からSOS",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T10:47:05.000Z",
-    "category": "economy",
-    "keywords": [
-      "介護崩壊",
-      "カメラに入居者からSOS"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6605996?source=rss"
-  },
-  {
-    "id": "rss-banking-074b574b7003de",
-    "title": "あおぞら銀、M＆A融資で地銀・生保・年金に呼びかけ 追加ファンド構想 - BigGo ファイナンス",
-    "summary": "あおぞら銀、M＆A融資で地銀・生保・年金に呼びかけ 追加ファンド構想 BigGo ファイナンス",
-    "sourceName": "銀行業界ニュース",
-    "sourceIcon": "🏦",
-    "publishedAt": "2026-12-09T22:05:00.000Z",
+    "id": "rss-banking-a4d0a1598f728b",
+    "title": "埼玉りそな銀行、支店スペース一部貸し出し 上尾のバレーチーム連携 - 日本経済新聞",
+    "summary": "埼玉りそな銀行、支店スペース一部貸し出し 上尾のバレーチーム連携 日本経済新聞",
+    "sourceName": "個別行ニュース",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-10T07:25:41.000Z",
     "category": "banking",
     "keywords": [
-      "あおぞら銀",
-      "M＆A融資で地銀",
-      "生保",
-      "年金に呼びかけ",
-      "追加ファンド構想"
+      "埼玉りそな銀行",
+      "支店スペース一部貸し出し",
+      "上尾のバレーチーム連携",
+      "日本経済新聞"
     ],
-    "bannerClass": "from-indigo-950 to-slate-800",
+    "bannerClass": "from-slate-900 to-indigo-950",
     "isNew": false,
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9faF82dmRuTUxRN2xkdXdMUzZXaURObFdYUTNnV1lvUTBqMGU2WjRDd1dPLXhYbTlwVHNyR29Gdko5N09iaWtKUDEzUnZiRTZuU1B6NTBwODZlZERKek1QRXNOUmRha3JScUpvUGx3cGtBZTUt?oc=5",
-    "sortBoost": 5
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDY0hlMXZGSnphWUdxbVl0bzZrV1E5YXJjSVM5cnlJX05CNm9pX1hyVUdVVWtrNDhMdG5acnZjMU9EUHhoa3lCbXMyc3BXS210eVB2aXB2Z3N6aEV4V2xaZG16U2FHNGVQLWhYNQ?oc=5",
+    "sortBoost": 4
   },
   {
-    "id": "rss-economy-809909c51a4aae",
-    "title": "【総集編】2026年「投資園」BEST5！億り人のテクニック&極意を一気見！／名古屋の長期投資家さん／上岡正明さん／ナスダッ子さん／東山一悟さん／Rickyさん | ビジネス | 東洋経済オンライン",
-    "summary": "元高校球児でフリーアナウンサーの上重聡がお送りする資産運用をテーマにした動画シリーズ。いつか「億り人」になれる日を目指して、資産運用の先輩からさまざまな極意を学んでいきます。 今回は、2026年BE…",
-    "sourceName": "東洋経済オンライン",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T10:00:00.000Z",
+    "id": "rss-economy-7537fdd6ab01ce",
+    "title": "Lego owner set to take over UK theme park giant",
+    "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
+    "sourceName": "BBC Business",
+    "sourceIcon": "¥",
+    "publishedAt": "2026-12-12T07:25:38.000Z",
     "category": "economy",
     "keywords": [
-      "【総集編】2026年「投資園」BEST5",
-      "億り人のテクニック&極意を一気見",
-      "ビジネス",
-      "東洋経済オンライン"
-    ],
-    "bannerClass": "from-green-950 to-emerald-900",
-    "isNew": true,
-    "url": "https://toyokeizai.net/articles/-/967455?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-  },
-  {
-    "id": "rss-economy-58e1f5c0d0b0fd",
-    "title": "愛媛 佐田岬沖で行方不明の小型機とみられる機体見つかる",
-    "summary": "11日、大分空港を離陸した小型機が墜落した事故で、海上保安庁が愛媛県の佐田岬の沖合で調査を行ったところ、海底から小型機とみられる機体が見つかりました。海上保安庁は引き続き、搭乗していた3人の行方を捜索…",
-    "sourceName": "NHKニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T09:40:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "愛媛",
-      "佐田岬沖で行方不明の小型機とみられる機体見つかる"
+      "Lego",
+      "owner",
+      "set",
+      "take",
+      "theme"
     ],
     "bannerClass": "from-stone-800 to-neutral-700",
     "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90639"
-  },
-  {
-    "id": "rss-ai_theory-70945d02ea7e0a",
-    "title": "タスクフレーミングはClaude Codeの動作を変えるのか？",
-    "summary": "2026年11月下旬、Claudeモデルがコード生成において意図的に非効率な動作をするのではないかという報告が2件ありました。報告を受けてテキサス大学ダラス校のコンピュータサイエンス学准教授であるXinya Du氏らは、AIエージェントであるClaude Codeに対し出力がどのように使用されレビューされるかという情報(タスクフレーミング)を伝えることでコード生成タスクにおける挙動が変化するかを調査した予備的研究を実施しています。 続きを読む...",
-    "sourceName": "GIGAZINE",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T09:00:00.000Z",
-    "category": "ai_theory",
-    "keywords": [
-      "タスクフレーミングはClaude",
-      "Codeの動作を変えるのか"
-    ],
-    "bannerClass": "from-fuchsia-950 to-violet-900",
-    "isNew": true,
-    "url": "https://gigazine.net/news/20261212-claude-sabotages/"
-  },
-  {
-    "id": "rss-economy-6f5fc1f3162419",
-    "title": "子ザル「パンチ」 突然の死に別れ惜しむ 海外でも相次ぎ報道",
-    "summary": "ぬいぐるみを母親代わりとする姿が人気となっていたニホンザルのパンチが11日に死にました。千葉県市川市の動植物園には12日朝、献花台が設けられ、多くの人が突然の別れを惜しんでいます。",
-    "sourceName": "NHKニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T08:19:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "子ザル「パンチ」",
-      "突然の死に別れ惜しむ",
-      "海外でも相次ぎ報道"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90532"
-  },
-  {
-    "id": "rss-ai_theory-47d1940ca7aefd",
-    "title": "折りたたみ式iPhone「iPhone Duo」は画面の開き方に応じてUIがどう変化するのか？2画面マルチタスクや動画再生などを試してみた",
-    "summary": "Apple初の折りたたみ式スマートフォン「iPhone Duo」は、端末の向きや折り曲げる角度に応じてアプリのレイアウトが変化する仕組みを備えています。また、内側の大画面ディスプレイでは2つのアプリを左右に並べて操作することも可能です。Appleが開発者向けの講演で紹介したiPhone Duo独自のUI設計を参考に、実際にアプリがどのように動作するのかを動画を交えてチェックしてみました。 続きを読む...",
-    "sourceName": "GIGAZINE",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T08:00:00.000Z",
-    "category": "ai_theory",
-    "keywords": [
-      "折りたたみ式iPhone「iPhone",
-      "2画面マルチタスクや動画再生などを試してみた"
-    ],
-    "bannerClass": "from-fuchsia-950 to-violet-900",
-    "isNew": true,
-    "url": "https://gigazine.net/news/20261212-apple-iphone-duo-split-view/"
-  },
-  {
-    "id": "rss-ai_theory-636687e8dd60fd",
-    "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
-    "summary": "OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。 続きを読む...",
-    "sourceName": "GIGAZINE",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T07:15:00.000Z",
-    "category": "ai_theory",
-    "keywords": [
-      "OpenAIが高性能AI「GPT-6.3",
-      "Astra」をリリース",
-      "サブスク利用枠が3倍になりサム"
-    ],
-    "bannerClass": "from-fuchsia-950 to-violet-900",
-    "isNew": true,
-    "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/"
-  },
-  {
-    "id": "rss-economy-4fc52470183b64",
-    "title": "日銀の運命を決めた10分間の会談､白川総裁はなぜ自民党に出向いたのか 2％物価目標への道① | 政治・経済・投資 | 東洋経済オンライン",
-    "summary": "日本銀行が2％の物価目標を掲げてから13年半､ついに目標達成が宣言されました。その原点は､2012年の安倍晋三氏と日銀総裁･白川方明氏とのわずか10分間の緊張の会談にありました。政権交代と金融政策を…",
-    "sourceName": "東洋経済オンライン",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T07:00:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "2％物価目標への道①",
-      "政治",
-      "経済",
-      "投資",
-      "東洋経済オンライン"
-    ],
-    "bannerClass": "from-green-950 to-emerald-900",
-    "isNew": true,
-    "url": "https://toyokeizai.net/articles/-/967101?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-  },
-  {
-    "id": "rss-ai_theory-765e93c98ccab4",
-    "title": "iOS版Firefoxがいまだに独自のブラウザエンジン「Gecko」を採用できない理由をMozillaが説明",
-    "summary": "EUや日本ではAppleに対してiOSで独自のブラウザエンジンを使用することを認めるよう求める規制が導入されています。しかし、規制の導入後もApple製のブラウザエンジンであるWebKit以外を採用したブラウザの正式リリースには至っていません。Firefoxを開発するMozillaが2026年11月20日に公式ブログを更新し、iOS版Firefoxへの独自のブラウザエンジン「Gecko」の導入を阻むAppleの条件について説明しています。 続きを読む...",
-    "sourceName": "GIGAZINE",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T06:00:00.000Z",
-    "category": "ai_theory",
-    "keywords": [
-      "iOS版Firefoxが",
-      "foxがいまだに独自のブ",
-      "独自のブラウザエンジン「",
-      "ンジン「Gecko」を採",
-      "o」を採用できない理由を"
-    ],
-    "bannerClass": "from-fuchsia-950 to-violet-900",
-    "isNew": true,
-    "url": "https://gigazine.net/news/20261212firefox-on-ios/"
-  },
-  {
-    "id": "rss-economy-35334ffff32680",
-    "title": "コンソメも市販ルーも不要！《黄金比率》で失敗知らず､感動の口どけ…白ワインと相性抜群｢絶品チキングラタン｣の極意 | ライフ | 東洋経済オンライン",
-    "summary": "年末のイベントで外食が続きがちなこの時期。クリスマスや休日には家でゆっくり､身も心も温まる少し贅沢なグラタンを味わってみませんか。決め手となるホワイトソースは､ちょっとしたコツを押さえればダマになら…",
-    "sourceName": "東洋経済オンライン",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T03:00:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "コンソメも市販ルーも不要",
-      "《黄金比率》で失敗知らず､感動の口どけ",
-      "白ワインと相性抜群｢絶品チキングラタン｣の極意",
-      "ライフ",
-      "東洋経済オンライン"
-    ],
-    "bannerClass": "from-green-950 to-emerald-900",
-    "isNew": true,
-    "url": "https://toyokeizai.net/articles/-/967100?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-  },
-  {
-    "id": "rss-economy-8df59c50d92280",
-    "title": "防衛費70兆～80兆円を求める｢借金軍拡派｣の危うい論理､国家財政を弱め自衛隊をも疲弊させる｢総額ありき｣の弊害 | 政治・経済・投資 | 東洋経済オンライン",
-    "summary": "次期防衛力整備計画を巡り､防衛費増額の議論が過熱する中､財政規律を無視した｢借金軍拡｣が国民生活や日本の将来に深刻な影響を及ぼす危険性が浮き彫りになっています。果たして防衛の強化は額の多寡だけで判断…",
-    "sourceName": "東洋経済オンライン",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T02:30:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "政治",
-      "経済",
-      "投資",
-      "東洋経済オンライン"
-    ],
-    "bannerClass": "from-green-950 to-emerald-900",
-    "isNew": true,
-    "url": "https://toyokeizai.net/articles/-/967220?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+    "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+    "summaryJa": "レゴの親会社カークビは、まだ保有していないマーリン株の52.5％を取得する予定だ。"
   },
   {
     "id": "rss-housing-3a0f83c6bc1015",
@@ -1031,26 +1286,6 @@
     "isNew": false,
     "url": "https://www.housenews.jp/executive/39071",
     "sortBoost": 4
-  },
-  {
-    "id": "rss-market-cce71ca507c4bd",
-    "title": "Senate passes funding bill, averting government shutdown with hours to spare",
-    "summary": "The government funding bill will extend funding at current levels through March 2027.",
-    "sourceName": "CNBC",
-    "sourceIcon": "📈",
-    "publishedAt": "2026-12-12T02:05:02.000Z",
-    "category": "market",
-    "keywords": [
-      "Senate",
-      "passes",
-      "funding",
-      "bill",
-      "averting"
-    ],
-    "bannerClass": "from-indigo-950 to-blue-800",
-    "isNew": true,
-    "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-    "summaryJa": "政府資金調達法案では、現在の水準での資金提供が２０２７年３月まで延長される。"
   },
   {
     "id": "rss-housing-fc9b650cdba2a2",
@@ -1091,43 +1326,6 @@
     "isNew": false,
     "url": "https://www.housenews.jp/research/39068",
     "sortBoost": 4
-  },
-  {
-    "id": "rss-economy-ceb11afcb02913",
-    "title": "菜の花に合うのは｢キハ37か国鉄色か｣久留里線と木次線が語るローカル線愛 人口620万人の千葉を走る路線はなぜ廃止に？ | ライフ | 東洋経済オンライン",
-    "summary": "出雲の山中に全国の鉄道路線の精霊たちが集う――年に一度の再会は､廃線や存続の危機に揺れるローカル線への熱い思いと希望に満ちた瞬間。久留里線の廃止を目前に涙する精霊たちのドラマを､鉄道への深い愛情と共…",
-    "sourceName": "東洋経済オンライン",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T02:00:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "人口620万人の千葉を走る路線はなぜ廃止に",
-      "ライフ",
-      "東洋経済オンライン"
-    ],
-    "bannerClass": "from-green-950 to-emerald-900",
-    "isNew": true,
-    "url": "https://toyokeizai.net/articles/-/966900?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-  },
-  {
-    "id": "rss-ai-6913132630c2d3",
-    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-    "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-    "sourceName": "TechCrunch",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-12T00:11:21.000Z",
-    "category": "ai",
-    "keywords": [
-      "Zoox",
-      "co-founder",
-      "newest",
-      "project",
-      "shape-shifting"
-    ],
-    "bannerClass": "from-slate-800 to-slate-600",
-    "isNew": true,
-    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-    "summaryJa": "ティム・ケントリー・クレイ氏が共同設立した会社Hyprlabsは、顧客の配送料を無料にするビジネスモデルに取り組んでいると述べた。"
   },
   {
     "id": "rss-ai-038cb4e9e576db",
@@ -1182,7 +1380,7 @@
     "bannerClass": "from-indigo-950 to-blue-800",
     "isNew": true,
     "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-    "summaryJa": "Nvidiaの四半期報告書の遅れにより、ジェンセン・フアン氏のCEO復帰におけるドナルド・トランプ大統領の役割が改めて注目されるようになった。"
+    "summaryJa": "Nvidiaの四半期報告書の遅れにより、ジェンセン・フアン氏のCEO復帰におけるドナルド・トランプ大統領の役割に対する厳しい目が改めて高まっている。"
   },
   {
     "id": "rss-banking-170e88c0dce2d2",
@@ -1221,7 +1419,7 @@
     "bannerClass": "from-stone-800 to-neutral-700",
     "isNew": true,
     "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-    "summaryJa": "Nvidia社長の米国議員への証言により、国家安全保障問題に対する同社長のアプローチに対するさらなる疑問が生じている。"
+    "summaryJa": "Nvidia社長の米国議員への証言により、国家安全保障問題に対する同社長のアプローチにさらなる疑問が生じた。"
   },
   {
     "id": "rss-banking-f2f3133af4a3a6",
@@ -1260,26 +1458,6 @@
     "bannerClass": "from-blue-950 to-indigo-900",
     "isNew": true,
     "url": "https://www.americanbanker.com/news/cook-fed-still-needs-two-or-three-hikes-to-curb-inflation"
-  },
-  {
-    "id": "rss-market-7c1221f77f4bf0",
-    "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-    "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
-    "sourceName": "CNBC",
-    "sourceIcon": "📈",
-    "publishedAt": "2026-12-11T21:41:41.000Z",
-    "category": "market",
-    "keywords": [
-      "Principal",
-      "outage",
-      "American",
-      "Express",
-      "McCormick"
-    ],
-    "bannerClass": "from-indigo-950 to-blue-800",
-    "isNew": true,
-    "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-    "summaryJa": "複数の企業が、401(k) プロバイダーである Principal Financial Group で障害による混乱が発生したことを受け、従業員に通知を発行しました。"
   },
   {
     "id": "rss-housing-9c398031dc8ab7",
@@ -1336,26 +1514,6 @@
     "bannerClass": "from-blue-950 to-indigo-900",
     "isNew": true,
     "url": "https://www.americanbanker.com/news/fed-s-waller-says-trump-email-didn-t-change-rate-outlook"
-  },
-  {
-    "id": "rss-ai-a2eb26cd40fb67",
-    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-    "sourceName": "TechCrunch",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-11T20:57:05.000Z",
-    "category": "ai",
-    "keywords": [
-      "SpaceX",
-      "building",
-      "64-foot",
-      "wall",
-      "data"
-    ],
-    "bannerClass": "from-slate-800 to-slate-600",
-    "isNew": true,
-    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-    "summaryJa": "SpaceXのColossusデータセンターは、騒音の迷惑行為であるとして訴訟の対象となっている。もしかしたら壁があれば解決してくれるかも？"
   },
   {
     "id": "rss-housing-7960a064ab0d04",
@@ -1434,25 +1592,6 @@
     "url": "https://www.housingwire.com/articles/minimum-agent-production-standards/"
   },
   {
-    "id": "rss-housing-780190910d05f9",
-    "title": "Shutdown jeopardy: flood insurance lapse risks many thousands of home sales",
-    "summary": "Trade groups warn that about 1,300 home sales a day involve properties that rely on NFIP insurance",
-    "sourceName": "HousingWire",
-    "sourceIcon": "🏘️",
-    "publishedAt": "2026-12-11T19:16:25.000Z",
-    "category": "housing",
-    "keywords": [
-      "Shutdown",
-      "jeopardy",
-      "flood",
-      "insurance",
-      "lapse"
-    ],
-    "bannerClass": "from-sky-950 to-cyan-950",
-    "isNew": true,
-    "url": "https://www.housingwire.com/articles/nfip-lapse-shutdown-risk/"
-  },
-  {
     "id": "rss-housing-45d3929d9c6761",
     "title": "After 4 Flat Years, Existing Home Sales Head Even Lower",
     "summary": "Existing-home sales took another significant step backward in November, falling to their lowest annualized pace since July 2010. Prices also slipped into negative year-over-year territory for a second consecutive month, although the decline remains modest. The National Association of REALTORS® (NAR) reported a 6.2% monthly decline and a 14.7% year-over-year decline , bringing the seasonally adjusted annual sales rate to just 3.49 million . October's figure was revised to 3.72 million. Inventory moved in the opposite direction on an annual basis (which is typical when sales are falling), with total housing inventory reaching 1.50 million units , up 4.2% from November 2025. However, that was down 3.2% from October. The resulting supply of unsold homes increased to 5.2 mon",
@@ -1493,49 +1632,9 @@
     "summaryJa": "先週の住宅ローン申請件数は、借り換え活動の回復が購入需要のさらなる減少によって相殺され、若干減少した。住宅ローン銀行協会 (MBA) は、2026 年 12 月 4 日までの週の総申請量が 0.8% 減少したと報告しました。借り換え申請は前週から 8% 増加し、前回のレポートで失われた分の一部を取り戻しました。それでもなお、借り換え指数は依然として前年の水準を 58% 下回っています。購入申し込みは逆に動き、前年同週と比べて4％減、18％減となった。 MBAのジョエル・カン氏は、今週中に住宅ローン金利が上昇したと指摘した。"
   },
   {
-    "id": "rss-ai-7cfc5b5c51c008",
-    "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-    "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
-    "sourceName": "TechCrunch",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-11T18:35:40.000Z",
-    "category": "ai",
-    "keywords": [
-      "Anthropic",
-      "co-founder",
-      "Tom",
-      "Brown",
-      "giving"
-    ],
-    "bannerClass": "from-slate-800 to-slate-600",
-    "isNew": true,
-    "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-    "summaryJa": "2022 年から 2026 年までに生まれたすべてのアメリカの子供たちは、創設者の 1 人の好意により、Anthropic の分け前を手に入れようとしています。"
-  },
-  {
-    "id": "rss-ai-275f890031b60c",
-    "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-    "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-    "sourceName": "TechCrunch",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-11T17:45:13.000Z",
-    "category": "ai",
-    "keywords": [
-      "Threads",
-      "gets",
-      "own",
-      "version",
-      "Instagram"
-    ],
-    "bannerClass": "from-slate-800 to-slate-600",
-    "isNew": true,
-    "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
-    "summaryJa": "Threads の新機能により、ユーザーはより個人的な投稿やフィルターされていない投稿を最大 50 人の選択したグループと共有できるようになります。"
-  },
-  {
     "id": "rss-banking-09548cc2baf6ef",
     "title": "Goldman Sachs hits $750B sustainable finance goal early",
-    "summary": "The bank exceeded the 2030 financing goal focused on the climate transition and supporting underserved communities by roughly $10 billion, according to its latest sustainability report.",
+    "summary": "The bank has facilitated roughly $760 billion toward the climate transition and supporting underserved communities, according to a sustainability report issued Thursday.",
     "sourceName": "Banking Dive",
     "sourceIcon": "🏛️",
     "publishedAt": "2026-12-11T17:36:00.000Z",
@@ -1667,7 +1766,7 @@
     "bannerClass": "from-slate-800 via-slate-700 to-amber-900/90",
     "isNew": true,
     "url": "https://www.insurancejournal.com/news/southcentral/2026/12/11/895568.htm",
-    "summaryJa": "先月、テキサスに青い波が押し寄せたとき、デントンに本拠を置くTHC飲料メーカー、ワイルド・リバイバル社の創設者兼共同所有者であるマイク・ウィリアムズ氏は楽観的だと感じた。ウィリアムズ氏とヘンプ業界の他の人々は、州の新たな方針を期待していました…"
+    "summaryJa": "先月、テキサスに青い波が押し寄せたとき、デントンに本拠を置くTHC飲料メーカー、ワイルド・リバイバル社の創設者兼共同所有者マイク・ウィリアムズ氏は楽観的だと感じた。ウィリアムズ氏と麻産業の他の人々は、州の新たな方針を期待していました…"
   },
   {
     "id": "rss-insurance-7325e73fbb40c6",
@@ -1688,26 +1787,6 @@
     "isNew": true,
     "url": "https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm",
     "summaryJa": "テキサス州の送電事業者によると、テキサス州の電力供給に接続しようとしているデータセンタープロジェクトの3分の2にはまだ顧客がいないということで、AI構築のペースの不確実性が浮き彫りになっている。募集中の429施設のうち…"
-  },
-  {
-    "id": "rss-ai-b827c50a7456b3",
-    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-    "sourceName": "TechCrunch",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-11T16:10:27.000Z",
-    "category": "ai",
-    "keywords": [
-      "SpaceX-inspired",
-      "heat",
-      "pump",
-      "startup",
-      "raises"
-    ],
-    "bannerClass": "from-slate-800 to-slate-600",
-    "isNew": true,
-    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-    "summaryJa": "Karman 社は、10 メガワットの熱を移動できる同社の HPU は、消費電力を 10% 削減しながら、従来の冷却装置 5 台を置き換えることができると主張しています。"
   },
   {
     "id": "rss-insurance-d8ca8efd19db26",
@@ -1976,7 +2055,7 @@
     "bannerClass": "from-violet-950 via-purple-900 to-indigo-950",
     "isNew": true,
     "url": "https://www.artemis.bm/news/hiscox-targets-its-largest-cat-bond-sponsorship-yet-with-425m-ocelot-re-2027-1/?utm_source=rss&utm_medium=rss&utm_campaign=hiscox-targets-its-largest-cat-bond-sponsorship-yet-with-425m-ocelot-re-2027-1",
-    "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示しないでください。そうでない場合は、侵害が発生します。 Hiscox Group は大災害債券市場に復帰し、これまでで最大となる大惨事債券のスポンサーを目指しており、オセロット Re Ltd. (シリーズ 2027-1) 発行の当初目標は 4 億 2,500 万ドルで、頻度と大規模な単一業界の損失イベントの両方に広範なピークリスクの遡及を提供するように設計されています。発行者: www.Artemis.bm 災害債券取引ディレクトリは、こちらの無料の週刊電子メール ニュースレターでご確認いただけます。"
+    "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示しないでください。そうでない場合は、侵害が発生します。 Hiscox Group は大惨事債券市場に復帰しており、これまでで最大となる大惨事債券のスポンサーを目指しており、オセロット Re Ltd. (シリーズ 2027-1) 発行の当初目標は 4 億 2,500 万ドルで、頻度と大規模な単一業界の損失イベントの両方に対して広範なピークリスクの遡及を提供するように設計されています。発行者: www.Artemis.bm 災害債券取引ディレクトリは、こちらの無料の週刊電子メール ニュースレターでご確認いただけます。"
   },
   {
     "id": "rss-banking-3992b29d736f3b",
@@ -2242,24 +2321,6 @@
     "url": "https://www.nli-research.co.jp/topics_detail1/id=87614?site=nli"
   },
   {
-    "id": "rss-banking-da850895c984d6",
-    "title": "三井住友信託銀行「5年ルール」など取りやめ 来年6月以降の新融資分から大手5行では初 - テレ朝NEWS",
-    "summary": "三井住友信託銀行「5年ルール」など取りやめ 来年6月以降の新融資分から大手5行では初 テレ朝NEWS",
-    "sourceName": "個別行ニュース",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-09T06:04:50.000Z",
-    "category": "banking",
-    "keywords": [
-      "三井住友信託銀行「5年ルール」など取りやめ",
-      "来年6月以降の新融資分から大手5行では初",
-      "テレ朝NEWS"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": false,
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4OUs0NTM5Q3hmVzRHN0ZoSkhlNHctd2N1elRETTVqbGtCUkJnekgyb1JuYXM4WmxzUERFRjhlQnV3ZThaOXptY1NiMU02OXVDRHFwR3gxaHYtVk1KSFZMZEgzQWl5NnNLbGpWZlAzTWdsQQ?oc=5",
-    "sortBoost": 4
-  },
-  {
     "id": "rss-ai-dede7501896349",
     "title": "富士通でもNTTデータでもない “180ランクごぼう抜き”したインターンで人気のIT企業は？",
     "summary": "みん就が発表した2028年卒のインターンシップ人気企業ランキングでは、SIer各社の順位上昇が目立った。中でも前年の197位から17位へと180ランク急上昇した企業があったという。それはどこなのか。",
@@ -2279,64 +2340,6 @@
     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news038.html"
   },
   {
-    "id": "rss-ai-760f5d102804d0",
-    "title": "ITエンジニアの6割が「睡眠中に連絡や障害対応で起床」 休日も仕事が頭から離れない理由",
-    "summary": "キッカケクリエイションは、ITエンジニアの「睡眠と休日の回復」についての実態調査の結果を発表した。6割以上が「休日も仕事が頭から離れない」と回答し、半数超が直近1カ月で睡眠中に仕事の連絡や障害対応で起こされた経験があるという。",
-    "sourceName": "ITmedia AI",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-11T03:45:00.000Z",
-    "category": "ai",
-    "keywords": [
-      "ITエンジニアの6割が「",
-      "6割が「睡眠中に連絡や障",
-      "連絡や障害対応で起床」休",
-      "起床」休日も仕事が頭から",
-      "が頭から離れない理由"
-    ],
-    "bannerClass": "from-sky-900 to-slate-800",
-    "isNew": true,
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news037.html"
-  },
-  {
-    "id": "rss-banking-c0a1820abdabc6",
-    "title": "三菱UFJ銀行、エージェンティックコマース分野で7社協業 NTTデータなど - 日経クロステック",
-    "summary": "三菱UFJ銀行、エージェンティックコマース分野で7社協業 NTTデータなど 日経クロステック",
-    "sourceName": "個別行ニュース",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-09T01:00:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "三菱UFJ銀行",
-      "エージェンティックコマース分野で7社協業",
-      "NTTデータなど",
-      "日経クロステック"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": false,
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ST3hwalNQOWR1Q2NqWi01SU9tT0dCQURYNEVaX3RqYXhSQmN5VC1zVzFjTXBzYXVabTRjeHBxQkgyN1VMWmhXMW5Ob2xES2UzM1VIT3Q1WUZiM0VRV1NkOS1DX01iaXc?oc=5",
-    "sortBoost": 4
-  },
-  {
-    "id": "rss-economy-97eca2b4e87b99",
-    "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
-    "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
-    "sourceName": "BBC Business",
-    "sourceIcon": "¥",
-    "publishedAt": "2026-12-11T00:01:36.000Z",
-    "category": "economy",
-    "keywords": [
-      "Christmas",
-      "parties",
-      "leaving",
-      "dos",
-      "always"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
-    "summaryJa": "カジュアルな飲み物や食事であっても、組織的な仕事上の社交パーティーやクリスマスパーティーであっても、仕事以外で同僚と時間を過ごすと意見が分かれる可能性があります。"
-  },
-  {
     "id": "rss-banking-29bdea671f7ba2",
     "title": "Rogo raises $400m for financial services AI OS",
     "summary": "Rogo has raised $400 million at a $3.75 billion valuation to build out its AI operating system for financial services.",
@@ -2352,7 +2355,7 @@
       "services"
     ],
     "bannerClass": "from-indigo-900 to-blue-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.finextra.com/newsarticle/48886/rogo-raises-400m-for-financial-services-ai-os?utm_medium=rssfinextra&utm_source=finextrafeed"
   },
   {
@@ -2391,7 +2394,7 @@
       "surcharge"
     ],
     "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.bankingdive.com/news/fed-basel-gsib-surcharge-capital-requirements-bowman-barr-cook-jefferson-bank/876984/"
   },
   {
@@ -2410,7 +2413,7 @@
       "peer"
     ],
     "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.bankingdive.com/news/pioneer-bank-buy-champlain-adirondack-ny-albany/876981/"
   },
   {
@@ -2429,7 +2432,7 @@
       "Upgrades"
     ],
     "bannerClass": "from-slate-800 to-cyan-900",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.redfin.com/news/lifestyle-housing-predictions-2027/"
   },
   {
@@ -2448,7 +2451,7 @@
       "Expected"
     ],
     "bannerClass": "from-slate-800 to-cyan-900",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.redfin.com/news/cpi-report-economist-commentary-december-2026/"
   },
   {
@@ -2467,7 +2470,7 @@
       "Pending"
     ],
     "bannerClass": "from-slate-800 to-cyan-900",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.redfin.com/news/housing-market-update-pending-home-sales-sink-to-new-low/"
   },
   {
@@ -2490,25 +2493,6 @@
     "url": "https://www.retailbankerinternational.com/news/otp-bank-discussed-profit-repatriation-russia/"
   },
   {
-    "id": "rss-banking-f9c002e7cbd3c3",
-    "title": "AIに「財布」を預ける時代へ 三菱UFJ銀行などが新たな決済の仕組みを検証 - CNET Japan",
-    "summary": "AIに「財布」を預ける時代へ 三菱UFJ銀行などが新たな決済の仕組みを検証 CNET Japan",
-    "sourceName": "個別行ニュース",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-08T10:56:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "AIに「財布」を預ける時代へ",
-      "三菱UFJ銀行などが新たな決済の仕組みを検証",
-      "CNET",
-      "Japan"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": false,
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96aVFaaFJUNlprazdUeVlndkItNnpBbjFqNXk0QkhQNmRObFZtRUlNSEFEc0hscl9xcHhna2pIRVlWZVYyUUZZLUlFWDlyM0t4c3c?oc=5",
-    "sortBoost": 4
-  },
-  {
     "id": "rss-banking-a40ff22cd5dc89",
     "title": "Citi begins consultations over Polish service-hub job cuts",
     "summary": "Bloomberg reported that the changes could eliminate as many as 600 positions at Citi’s solution centres in Warsaw and Olsztyn.",
@@ -2526,6 +2510,24 @@
     "bannerClass": "from-indigo-900 to-blue-950",
     "isNew": false,
     "url": "https://www.retailbankerinternational.com/news/citi-consultations-polish-service-hub-job-cuts/"
+  },
+  {
+    "id": "rss-banking-6e2a7b56a13c26",
+    "title": "【12/8開催】三井住友信託銀行が実践した、今後のシステム運用のあるべき姿と改善成功事例 - NEC",
+    "summary": "【12/8開催】三井住友信託銀行が実践した、今後のシステム運用のあるべき姿と改善成功事例 NEC",
+    "sourceName": "個別行ニュース",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-08T08:00:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "【12/8開催】三井住友信託銀行が実践した",
+      "今後のシステム運用のあるべき姿と改善成功事例",
+      "NEC"
+    ],
+    "bannerClass": "from-slate-900 to-indigo-950",
+    "isNew": false,
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xcGh1YktaWHdRRmtwSkZ6RTU2RUIyU0JjZHVvVHRiWEpDUEUzdFBwMVc3aHFCbVBNX1ZkQlp5ZFFCT3BKRUx2TlRaSUN3VW42R3QycXhGRVh3VXZkZFprYmNUTVdienRtblQyLTQ3R0Vxdkk?oc=5",
+    "sortBoost": 4
   },
   {
     "id": "rss-insurance-ded6113d8f1150",
@@ -2876,6 +2878,23 @@
     "isNew": false,
     "url": "https://www.housenews.jp/house/39014",
     "sortBoost": 4
+  },
+  {
+    "id": "rss-banking-096589f0d0cc52",
+    "title": "【メガバンクの定期預金】利上げ当日には上がらない？9月の利上げで1年ものが年0.7％になったのは約1カ月半後の11月2日 - Yahoo!ニュース",
+    "summary": "【メガバンクの定期預金】利上げ当日には上がらない？9月の利上げで1年ものが年0.7％になったのは約1カ月半後の11月2日 Yahoo!ニュース",
+    "sourceName": "銀行業界ニュース",
+    "sourceIcon": "🏦",
+    "publishedAt": "2026-12-07T10:30:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "【メガバンクの定期預金】利上げ当日には上がらない",
+      "Yahoo"
+    ],
+    "bannerClass": "from-indigo-950 to-slate-800",
+    "isNew": false,
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmOUtSYXU3WjNYWjlBaDBFQTVqdlhORE55bnpON00xSDNQVzZGUXVqcGFfWC1vLTh5TFk0SnhRQVRJTVBnd3Vmekc4MTJ2RF94Y25KNUdfOTk4d2NPNk1UOERfN2Qxdm10dFdVY3pZWjlNQUJOWWswNU5DaTlUOVk?oc=5",
+    "sortBoost": 5
   },
   {
     "id": "rss-housing-522769ac7e4ea8",
@@ -3368,24 +3387,6 @@
     "isNew": false,
     "url": "https://blog.livedoor.jp/yanaharu_yanaharu/archives/65992473.html",
     "sortBoost": 18
-  },
-  {
-    "id": "rss-banking-41a133478a8041",
-    "title": "三菱ＵＦＪなどメガバンクや地銀株が安い、米大手金融機関の決算発表後の株安が波及 - 株探",
-    "summary": "三菱ＵＦＪなどメガバンクや地銀株が安い、米大手金融機関の決算発表後の株安が波及 株探",
-    "sourceName": "銀行業界ニュース",
-    "sourceIcon": "🏦",
-    "publishedAt": "2026-10-14T07:00:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "三菱ＵＦＪなどメガバンクや地銀株が安い",
-      "米大手金融機関の決算発表後の株安が波及",
-      "株探"
-    ],
-    "bannerClass": "from-indigo-950 to-slate-800",
-    "isNew": false,
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Xel84RWF0Q0w2aVZGUlhJT0M1bmtDOWF2OXJYSWl6VDh6NUdpREZvYjJCeV8xeUlGSm5aQ3d4OXpBQW95Y0pETlRFaV9vbVZQY1U5dFFSMlpuY0gzT0tLVQ?oc=5",
-    "sortBoost": 5
   },
   {
     "id": "rss-insurance-b8036c9c21a84f",
