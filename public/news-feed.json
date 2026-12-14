@@ -1,5 +1,22 @@
 [
   {
+    "id": "rss-insurance-9f90ab74c332d0",
+    "title": "保険デイリーニュース(12/14)",
+    "summary": "本日の主なニュース ・SOMPO次期社長に田尻副社長 海外M&A「事業の多角化狙い案件発掘」 ・滋賀大とあいおいニッセイ同和損害保険、交通事故や渋滞予測で特許 ・金融庁 「インターネット取引サービスへの不正アクセス・不正取引にご注意ください」のページの更新 ・生命保険...",
+    "sourceName": "保険デイリーニュース（やなはる）",
+    "sourceIcon": "📎",
+    "publishedAt": "2026-12-13T15:00:21.000Z",
+    "category": "insurance",
+    "keywords": [
+      "保険デイリーニュース(1",
+      "ース(12/14)"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://blog.livedoor.jp/yanaharu_yanaharu/archives/65992915.html",
+    "sortBoost": 18
+  },
+  {
     "id": "rss-insurance-77c1059de02604",
     "title": "保険デイリーニュース(12/11)",
     "summary": "本日の主なニュース ・損保大手3社の純利益に明暗…なぜ東京海上だけが増益？「8つの指標」で徹底比較 ・東京海上、「サイバー防御」支援サービス参入へ…攻撃受けた際の「即時遮断」など中小事業者にノウハウ提供 ・サイバー保険の問い合わせが急増 不正アクセス受け「ニー...",
@@ -17,21 +34,319 @@
     "sortBoost": 18
   },
   {
-    "id": "rss-banking-a297e4d2151c9a",
-    "title": "発表！ヤバい会社大賞2026､銅メダルはタイムズカー､銀メダルはあのメガバンク､圧巻の金メダルは…？ - 東洋経済オンライン",
-    "summary": "発表！ヤバい会社大賞2026､銅メダルはタイムズカー､銀メダルはあのメガバンク､圧巻の金メダルは…？ 東洋経済オンライン",
+    "id": "rss-insurance-045c5c3b8d60e2",
+    "title": "共栄火災、富国生命、フコクしんらい生命、『第46回信用金庫PRコンクール』作品応募の受付を開始",
+    "summary": "共栄火災、富国生命、フコクしんらい生命は、信用金庫のイメージ・認知度のアップ、経営方針・営業内容の周知、利用者サービス等を目的とした信用金庫のPR活動を応援するため、『信用金庫PRコンクール』（主催：全国信栄懇話会）の運 …",
+    "sourceName": "シンニチ保険WEB（業界ニュース）",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-14T02:07:54.000Z",
+    "category": "insurance",
+    "keywords": [
+      "共栄火災",
+      "富国生命",
+      "フコクしんらい生命"
+    ],
+    "bannerClass": "from-slate-800 to-blue-950",
+    "isNew": true,
+    "url": "https://www.shinnihon-ins.co.jp/industry-news/industry-news-20261214-5/",
+    "sortBoost": 5
+  },
+  {
+    "id": "rss-insurance-1f2d155cf61951",
+    "title": "SOMPOホールディングス、田尻克至グループCFO・副社長が4月にグループCEO・社長に就任",
+    "summary": "SOMPOホールディングスは、12月11日に開催の取締役会にいて、2027年4月1日付の代表執行役および役員の異動等を決定した。田尻克至グループCFO・副社長がグループCEO・社長に就任する。奥村幹夫グループCEO・社長 …",
+    "sourceName": "シンニチ保険WEB（業界ニュース）",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-14T02:06:26.000Z",
+    "category": "insurance",
+    "keywords": [
+      "SOMPOホールディングス",
+      "田尻克至グループCFO",
+      "副社長が4月にグループCEO",
+      "社長に就任"
+    ],
+    "bannerClass": "from-slate-800 to-blue-950",
+    "isNew": true,
+    "url": "https://www.shinnihon-ins.co.jp/industry-news/industry-news-20261214-4/",
+    "sortBoost": 5
+  },
+  {
+    "id": "rss-insurance-70119101967b14",
+    "title": "あいおいニッセイ同和損保、米国子会社MOTER TechnologiesがNECと顔認証技術を活用したドライバー識別機能付きの運転リスク分析サービスを共同開発",
+    "summary": "あいおいニッセイ同和損保の米国子会社で保険ソフトウェアの開発などを行うMOTER Technologies,Inc.（以下「MOTER」）は、日本電気株式会社（以下「NEC」と、NECの顔認証技術とMOTERの車両データ …",
+    "sourceName": "シンニチ保険WEB（業界ニュース）",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-14T02:04:20.000Z",
+    "category": "insurance",
+    "keywords": [
+      "あいおいニッセイ同和損保",
+      "米国子会社MOTER"
+    ],
+    "bannerClass": "from-slate-800 to-blue-950",
+    "isNew": true,
+    "url": "https://www.shinnihon-ins.co.jp/industry-news/industry-news-20261214-3/",
+    "sortBoost": 5
+  },
+  {
+    "id": "rss-insurance-27dda88e638384",
+    "title": "損保協会、「中小企業におけるリスク意識・対策実態調査2026」を公表",
+    "summary": "損保協会は、中小企業の経営者と従業員1,050名を対象に、企業を取り巻くリスクに対する意識・対策実態調査を行った。 本調査は、リスクに対する中小企業の意識、実際の被害内容や被害額、損害保険への加入状況などについて調査した …",
+    "sourceName": "シンニチ保険WEB（業界ニュース）",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-14T02:02:29.000Z",
+    "category": "insurance",
+    "keywords": [
+      "損保協会",
+      "「中小企業におけるリスク意識",
+      "対策実態調査2026」を公表"
+    ],
+    "bannerClass": "from-slate-800 to-blue-950",
+    "isNew": true,
+    "url": "https://www.shinnihon-ins.co.jp/industry-news/industry-news-20261214-2/",
+    "sortBoost": 5
+  },
+  {
+    "id": "rss-insurance-c8b16ce8a4fa68",
+    "title": "明治安田生命、「明治安田新宿ビル」への投資をポジティブ・インパクト不動産投資に選定",
+    "summary": "明治安田生命は、2026年8月31日に竣工を迎えた「明治安田新宿ビル」への投資を、国連環境計画・金融イニシアティブ（UNEP FI）が提唱する「ポジティブ・インパクト不動産投資」（注1）に選定した。 同社は、優先課題(マ …",
+    "sourceName": "シンニチ保険WEB（業界ニュース）",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-14T01:55:26.000Z",
+    "category": "insurance",
+    "keywords": [
+      "明治安田生命",
+      "「明治安田新宿ビル」への投資をポジティブ",
+      "インパクト不動産投資に選定"
+    ],
+    "bannerClass": "from-slate-800 to-blue-950",
+    "isNew": true,
+    "url": "https://www.shinnihon-ins.co.jp/industry-news/industry-news-20261214/",
+    "sortBoost": 5
+  },
+  {
+    "id": "rss-banking-f73395578d35fb",
+    "title": "楽天銀行株が大幅反発 楽天証券が情報漏洩で記者会見、楽天Gも高い - 日本経済新聞",
+    "summary": "楽天銀行株が大幅反発 楽天証券が情報漏洩で記者会見、楽天Gも高い 日本経済新聞",
     "sourceName": "銀行業界ニュース",
     "sourceIcon": "🏦",
-    "publishedAt": "2026-12-13T07:00:00.000Z",
+    "publishedAt": "2026-12-14T01:45:12.000Z",
     "category": "banking",
     "keywords": [
-      "発表",
-      "東洋経済オンライン"
+      "楽天銀行株が大幅反発",
+      "楽天証券が情報漏洩で記者会見",
+      "楽天Gも高い",
+      "日本経済新聞"
     ],
     "bannerClass": "from-indigo-950 to-slate-800",
     "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wbGxGZm9ZR2llemJDNzUyTDVFWVRyX1U0VnZqMnBPU3phSEliVzlpempjZWlWT0kzNV84MVhSQWxRTzBtOUR2UmZ0TnNZb1VhME5wUDJ5SzB3VU00aFhN?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OMUt6MXlzRllXQmlUMk9GMS1NSURENmJnMjlvRFZwUXlsajYtNXVHWmZTUWlIV1poZTZ1RWU1Mk9iWVc0UUc4NkNHLWppTTB3SGRWNVZtRm1TLWhWVENvM0xvVHJtcXkyMEhDaw?oc=5",
     "sortBoost": 5
+  },
+  {
+    "id": "rss-banking-c9cca032707e28",
+    "title": "金利上昇したが銀行株20％下落…ウォール街に広がる「尋常でない市場のシグナル」（中央日報日本語版） - Yahoo!ニュース",
+    "summary": "金利上昇したが銀行株20％下落…ウォール街に広がる「尋常でない市場のシグナル」（中央日報日本語版） Yahoo!ニュース",
+    "sourceName": "銀行業界ニュース",
+    "sourceIcon": "🏦",
+    "publishedAt": "2026-12-14T00:09:43.000Z",
+    "category": "banking",
+    "keywords": [
+      "金利上昇したが銀行株20％下落",
+      "Yahoo"
+    ],
+    "bannerClass": "from-indigo-950 to-slate-800",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqRjhHQUtadktYWWx3SmpGMml0NnBYenV5dTlZazNncEw1ZjNQVG5iM2QtcUdjV21UdU0wZ2pfNmhpRUtzcVhVRmJ2OW16Q0Zwcm9GalViczRzakszaE4tRmM0LTZlSmtQV0EtLVpTbi1ic1U3Y2NMczlMY1MzNTQ?oc=5",
+    "sortBoost": 5
+  },
+  {
+    "id": "rss-banking-7408150cdd3cc4",
+    "title": "［ESG徹底予測2027］中小の環境・社会対応、地銀が相次ぎ支援 開示規制が後押し - 日経ビジネス電子版",
+    "summary": "［ESG徹底予測2027］中小の環境・社会対応、地銀が相次ぎ支援 開示規制が後押し 日経ビジネス電子版",
+    "sourceName": "銀行業界ニュース",
+    "sourceIcon": "🏦",
+    "publishedAt": "2026-12-13T20:00:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "［ESG徹底予測2027］中小の環境",
+      "社会対応",
+      "地銀が相次ぎ支援",
+      "開示規制が後押し",
+      "日経ビジネス電子版"
+    ],
+    "bannerClass": "from-indigo-950 to-slate-800",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qTWpHQms5WWU2am5CZjFSUGF4Qy1xNlMtRUQ3bmVqbFZxNUZ4dlVCTjU2S0hqbkMwMWIzWWlzSk9QWDRMVXRCMFhzVXo4UGhRVE9Wczk5czViUm5aOF83X2s5WTZVSjg?oc=5",
+    "sortBoost": 5
+  },
+  {
+    "id": "rss-banking-30b151400c677f",
+    "title": "三十三FG社長が明かす「経営統合破談」の内幕、あいちFGに求めた統合構想と「東海フィナンシャルグループ」の名称に反対した真意 - ダイヤモンド・オンライン",
+    "summary": "三十三FG社長が明かす「経営統合破談」の内幕、あいちFGに求めた統合構想と「東海フィナンシャルグループ」の名称に反対した真意 ダイヤモンド・オンライン",
+    "sourceName": "銀行業界ニュース",
+    "sourceIcon": "🏦",
+    "publishedAt": "2026-12-13T19:25:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "三十三FG社長が明かす「経営統合破談」の内幕",
+      "ダイヤモンド",
+      "オンライン"
+    ],
+    "bannerClass": "from-indigo-950 to-slate-800",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xT3lMNXFHVlFqSnRJOVdSTHRmem53V1lwRDNVbml2ZFFVNm9QajJOQmJsSTVUaEpXNl8wbWppQTB1SVFua1NlOW5nU0c?oc=5",
+    "sortBoost": 5
+  },
+  {
+    "id": "rss-banking-8b6695b719e643",
+    "title": "銀行株下落の背景、米２年５年金利逆転｜大橋ひろこ - note",
+    "summary": "銀行株下落の背景、米２年５年金利逆転｜大橋ひろこ note",
+    "sourceName": "銀行業界ニュース",
+    "sourceIcon": "🏦",
+    "publishedAt": "2026-12-13T19:04:07.000Z",
+    "category": "banking",
+    "keywords": [
+      "銀行株下落の背景",
+      "米２年５年金利逆転｜大橋ひろこ",
+      "note"
+    ],
+    "bannerClass": "from-indigo-950 to-slate-800",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96NnJmd2FnazJTRTF4ZktLbnVsakFUV0tWbXE5ZS0yNGJSN1JHc1RRSksyWHNPTERYbDFhandxUURSOHZVckVDbFFJdUZ1M0ZFdHltRzgxMU92dw?oc=5",
+    "sortBoost": 5
+  },
+  {
+    "id": "rss-banking-29efb7c0aee9b3",
+    "title": "2027年の地銀再編マップーー金利のある世界で統合する銀行株を、株式交換比率と預貸金利ざやで読む - note",
+    "summary": "2027年の地銀再編マップーー金利のある世界で統合する銀行株を、株式交換比率と預貸金利ざやで読む note",
+    "sourceName": "銀行業界ニュース",
+    "sourceIcon": "🏦",
+    "publishedAt": "2026-12-13T15:00:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "株式交換比率と預貸金利ざやで読む",
+      "note"
+    ],
+    "bannerClass": "from-indigo-950 to-slate-800",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJTkZjQkVsdmRJZW1FVjYtLVA2Y3JzRkVUdzJNT0Q1VXFCOWNnd2FCblF0LXNPdzVFXzRXdjQ5UHQ5QmRwNXd2ZlZWZ280VHBreHVmNW5aRkFxUnc?oc=5",
+    "sortBoost": 5
+  },
+  {
+    "id": "rss-banking-264576158b5c03",
+    "title": "前場コメント No.5 楽天銀行、アーキテクツＳＪ、倉元、ＡＤＲバイオ、丹青社、ＨＥＲＯＺ(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+    "summary": "前場コメント No.5 楽天銀行、アーキテクツＳＪ、倉元、ＡＤＲバイオ、丹青社、ＨＥＲＯＺ(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+    "sourceName": "個別行ニュース",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-14T02:31:06.000Z",
+    "category": "banking",
+    "keywords": [
+      "前場コメント",
+      "No.5",
+      "楽天銀行",
+      "アーキテクツＳＪ",
+      "倉元"
+    ],
+    "bannerClass": "from-slate-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdU1KYlBpc1hwUUZ6SzE1dDJ3THBkQVNyN2FrMHVSRkNjc0VXZ2Zuc3FoUXI0WE9oRlJwWUJMQTNrTmJiU3BSRnVwMVhTV2ltdzdKOFNWWDQ4MVhxZ1FpNHZQRU0wazRSZjNFS2ozdkRWTVpYNlhuMDVtVnF5Q1FFbHg2Z3h0TkU?oc=5",
+    "sortBoost": 4
+  },
+  {
+    "id": "rss-banking-c1a6f4af29175a",
+    "title": "楽天銀行が急反発､楽天証券が会見開き見舞金2000円と表明 - 四季報オンライン",
+    "summary": "楽天銀行が急反発､楽天証券が会見開き見舞金2000円と表明 四季報オンライン",
+    "sourceName": "個別行ニュース",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-14T01:58:01.000Z",
+    "category": "banking",
+    "keywords": [
+      "楽天銀行が急反発､楽天証",
+      "､楽天証券が会見開き見舞",
+      "開き見舞金2000円と表",
+      "0円と表明-四季報オンラ",
+      "報オンライン"
+    ],
+    "bannerClass": "from-slate-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGWHBkRWtwcFhTaU1lc3FqZXhtbEhjWDFoc1ZyNFY0ZzFfN29TcnRGWHlETjVzV0lVT2cwWXBpYVVEdXZjNnl3Q0cxUVF4WFA5RUc0RE9YNA?oc=5",
+    "sortBoost": 4
+  },
+  {
+    "id": "rss-banking-f73395578d35fb",
+    "title": "楽天銀行株が大幅反発 楽天証券が情報漏洩で記者会見、楽天Gも高い - 日本経済新聞",
+    "summary": "楽天銀行株が大幅反発 楽天証券が情報漏洩で記者会見、楽天Gも高い 日本経済新聞",
+    "sourceName": "個別行ニュース",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-14T01:45:12.000Z",
+    "category": "banking",
+    "keywords": [
+      "楽天銀行株が大幅反発",
+      "楽天証券が情報漏洩で記者会見",
+      "楽天Gも高い",
+      "日本経済新聞"
+    ],
+    "bannerClass": "from-slate-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OMUt6MXlzRllXQmlUMk9GMS1NSURENmJnMjlvRFZwUXlsajYtNXVHWmZTUWlIV1poZTZ1RWU1Mk9iWVc0UUc4NkNHLWppTTB3SGRWNVZtRm1TLWhWVENvM0xvVHJtcXkyMEhDaw?oc=5",
+    "sortBoost": 4
+  },
+  {
+    "id": "rss-banking-bd79eed07b2044",
+    "title": "「シンプル・カンタン！始めトク？ 定期預金キャンペーン」を開始 | 株式会社みずほ銀行のプレスリリース - PR TIMES",
+    "summary": "「シンプル・カンタン！始めトク？ 定期預金キャンペーン」を開始 | 株式会社みずほ銀行のプレスリリース PR TIMES",
+    "sourceName": "個別行ニュース",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-14T00:12:10.000Z",
+    "category": "banking",
+    "keywords": [
+      "「シンプル",
+      "カンタン",
+      "始めトク",
+      "定期預金キャンペーン」を開始",
+      "株式会社みずほ銀行のプレスリリース"
+    ],
+    "bannerClass": "from-slate-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jRHN4dlVyRHdTbm9mc0ptanppaGZJUXFDNHE2U2pPUDVSWlRVNWJZTWM3UzZ3bVVmV2RVc09VbXBaenNKZjIyaTc2OUpEbHpSUk4xalZaWkF5VDRyTVFGVWRZTkFfdU1jLUE?oc=5",
+    "sortBoost": 4
+  },
+  {
+    "id": "rss-banking-f90f95b1c1d1e7",
+    "title": "【銀行預金】三菱UFJ銀行が11月2日に金利を引き上げた後の11月、都市銀行の預金残高は前年比「2.2％増」、信用金庫は「0.2％減」に - LIMO | くらしとお金の経済メディア",
+    "summary": "【銀行預金】三菱UFJ銀行が11月2日に金利を引き上げた後の11月、都市銀行の預金残高は前年比「2.2％増」、信用金庫は「0.2％減」に LIMO | くらしとお金の経済メディア",
+    "sourceName": "個別行ニュース",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-13T22:07:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "都市銀行の預金残高は前年比「2.2％増」",
+      "信用金庫は「0.2％減」に",
+      "LIMO",
+      "くらしとお金の経済メディア"
+    ],
+    "bannerClass": "from-slate-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80YmJJMjRWbVpqQVpmeEdyZV9nS3dJdlRIaXAxcS1BbmhPVmJUTmhDckNqVnlKanFkbFgyZ3k0UF9Id196b3BHZ21XZkw?oc=5",
+    "sortBoost": 4
+  },
+  {
+    "id": "rss-housing-e34bd4a648e44f",
+    "title": "実広板金、外装・補修業から不動産業に参入=エリア絞りシェア獲得",
+    "summary": "実広板金(大阪府泉南市、実広敬太社長)は...",
+    "sourceName": "住宅産業新聞",
+    "sourceIcon": "🏠",
+    "publishedAt": "2026-12-13T21:10:36.000Z",
+    "category": "housing",
+    "keywords": [
+      "実広板金",
+      "外装",
+      "補修業から不動産業に参入=エリア絞りシェア獲得"
+    ],
+    "bannerClass": "from-cyan-950 to-slate-800",
+    "isNew": true,
+    "url": "https://www.housenews.jp/house/39087",
+    "sortBoost": 4
   },
   {
     "id": "rss-insurance-bb9a9f1c2b887f",
@@ -49,46 +364,6 @@
     "isNew": false,
     "url": "https://blog.livedoor.jp/yanaharu_yanaharu/archives/65992830.html",
     "sortBoost": 18
-  },
-  {
-    "id": "rss-banking-aeb895f4f261a5",
-    "title": "お年玉用の新札、三菱UFJ銀行で両替すると手数料はいくら？口座がある人は窓口で10枚まで無料、11枚からは何円（LIMO） - Yahoo!ニュース",
-    "summary": "お年玉用の新札、三菱UFJ銀行で両替すると手数料はいくら？口座がある人は窓口で10枚まで無料、11枚からは何円（LIMO） Yahoo!ニュース",
-    "sourceName": "個別行ニュース",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-13T10:01:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "お年玉用の新札",
-      "三菱UFJ銀行で両替すると手数料はいくら",
-      "口座がある人は窓口で10枚まで無料",
-      "11枚からは何円（LIMO）",
-      "Yahoo"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aUHFBUnBCc0RyeEI5ZXVYTTdCcGlZSWEzZUNCaVZPanVYaFZJUXdwYU04bmxhYks2Q0tIcTg5WHlrRHlrNUs2WUhEV0IySmlQUk5VYjlna1hDeHhDY3k4bEdnMnZZY3FOeGFDV3U3UEJXOUlkMkZwY0NqLVIyTkE?oc=5",
-    "sortBoost": 4
-  },
-  {
-    "id": "rss-banking-1b368b08855794",
-    "title": "お年玉の新札、三菱UFJ銀行の窓口は口座があれば10枚まで無料。11枚からは770円、口座がないと1枚でも550円 - LIMO | くらしとお金の経済メディア",
-    "summary": "お年玉の新札、三菱UFJ銀行の窓口は口座があれば10枚まで無料。11枚からは770円、口座がないと1枚でも550円 LIMO | くらしとお金の経済メディア",
-    "sourceName": "個別行ニュース",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-13T10:01:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "お年玉の新札",
-      "三菱UFJ銀行の窓口は口座があれば10枚まで無料",
-      "11枚からは770円",
-      "口座がないと1枚でも550円",
-      "LIMO"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lWjlYdG1CdGROdk1UeWdlZHhXbE41bW5mRmxNaHk2eW1KYlZScVRvY2EyWHdjNnZyNmdmMVRHMC1kVnZkakNOWFdRVm4?oc=5",
-    "sortBoost": 4
   },
   {
     "id": "rss-banking-f97b8e4210f4c6",
@@ -109,60 +384,846 @@
     "sortBoost": 5
   },
   {
-    "id": "rss-banking-bcccd307b72707",
-    "title": "三菱UFJ銀行「けしこみ超人」が2027年1月1日に利用規定を改定？手続き不要でも確認したいポイントをチェック - DXマガジン",
-    "summary": "三菱UFJ銀行「けしこみ超人」が2027年1月1日に利用規定を改定？手続き不要でも確認したいポイントをチェック DXマガジン",
-    "sourceName": "個別行ニュース",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-13T05:12:03.000Z",
-    "category": "banking",
-    "keywords": [
-      "手続き不要でも確認したいポイントをチェック",
-      "DXマガジン"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JN241Z2wzYWZyUXhRbks0bVNrSkwzNnJqenQwNnp3c202VzRJdjA1UE1JZXVtMmw5a1k2LS1XdXVpTFMtazhEa2NWMkgxS20tUDhtUw?oc=5",
-    "sortBoost": 4
-  },
-  {
-    "id": "rss-banking-e66bfb5b1fe312",
-    "title": "みずほ銀行、６か月物の定期預金金利を年１・６０％に引き上げ…申し込みは１４日からネット限定で - 読売新聞",
-    "summary": "みずほ銀行、６か月物の定期預金金利を年１・６０％に引き上げ…申し込みは１４日からネット限定で 読売新聞",
-    "sourceName": "個別行ニュース",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-12T14:30:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "みずほ銀行",
-      "６か月物の定期預金金利を年１",
-      "６０％に引き上げ",
-      "申し込みは１４日からネット限定で",
-      "読売新聞"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82SzAzTlJOTGRlczFtSjl4XzVCZmVGX1FIODB2MGxmeWZHWGVTSlU4LXVHSDh4aXFtbXpVNUoyZHhRLUhleTN1ZjJIZ0Y4dHg3dnE2ZFdWVzJBVEpXeU1VeUhjbGg?oc=5",
-    "sortBoost": 4
-  },
-  {
-    "id": "rss-banking-fc49559caf67f2",
-    "title": "北海道内の地銀、信金トップらが勢ぞろい 新産業育成で連携（朝日新聞） - Yahoo!ニュース",
-    "summary": "北海道内の地銀、信金トップらが勢ぞろい 新産業育成で連携（朝日新聞） Yahoo!ニュース",
+    "id": "rss-banking-76d34c3a213a93",
+    "title": "ありあけキャピタル・田中代表に聞く、地銀の今後 百五銀などの株取得「物言う株主」：ニュース - 中日BIZナビ",
+    "summary": "ありあけキャピタル・田中代表に聞く、地銀の今後 百五銀などの株取得「物言う株主」：ニュース 中日BIZナビ",
     "sourceName": "銀行業界ニュース",
     "sourceIcon": "🏦",
-    "publishedAt": "2026-12-12T01:00:01.000Z",
+    "publishedAt": "2026-12-11T18:02:27.000Z",
     "category": "banking",
     "keywords": [
-      "北海道内の地銀",
-      "信金トップらが勢ぞろい",
-      "新産業育成で連携（朝日新聞）",
-      "Yahoo"
+      "ありあけキャピタル",
+      "田中代表に聞く",
+      "地銀の今後",
+      "百五銀などの株取得「物言う株主」：ニュース",
+      "中日BIZナビ"
     ],
     "bannerClass": "from-indigo-950 to-slate-800",
-    "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZWGJ5SjR4V3h1ZWNuc0otSXhBMkhFVWNLWEI5MWdnZm0xdERnSVVfUS1udnYtOEpRM1ZONEtlYUp3TC0tV1lIVWxGX09RWW1FX0lDQnVabk1iUmcwMXcxNzR1cjNJZGpCVmY5RGhRWWtZQm5lZTVEaUEwNzhjaTQ?oc=5",
+    "isNew": false,
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11QXdsX00wMkJNLW45VGloS1F0V2ZPQ29zVzBQN292SjU1SDV3b2NHWC1jc3JFMVY5U3Yxblc1QURvRVRPVGRzNG9iYmt6cUpBVW9KUEJUT1dKNy14ZnVJ?oc=5",
     "sortBoost": 5
+  },
+  {
+    "id": "rss-insurance-2009252a5cd41d",
+    "title": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
+    "summary": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-14T02:52:00.652Z",
+    "category": "insurance",
+    "keywords": [
+      "破綻金融機関の処理のため",
+      "理のために講じた措置の内",
+      "措置の内容等に関する報告",
+      "する報告について公表しま",
+      "公表しました。"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html"
+  },
+  {
+    "id": "rss-insurance-58d8626947e60b",
+    "title": "「海外に所在する無登録業者によるＦＸ取引等の勧誘にご注意ください！」について注意喚起文等を更新しました。",
+    "summary": "「海外に所在する無登録業者によるＦＸ取引等の勧誘にご注意ください！」について注意喚起文等を更新しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-14T02:52:00.652Z",
+    "category": "insurance",
+    "keywords": [
+      "「海外に所在する無登録業",
+      "無登録業者によるＦＸ取引",
+      "ＦＸ取引等の勧誘にご注意",
+      "にご注意ください！」につ",
+      "！」について注意喚起文等"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/ordinary/kanyu/20090731.html"
+  },
+  {
+    "id": "rss-insurance-d99c03983eed18",
+    "title": "その他,2027年版EDINETタクソノミについて公表しました。",
+    "summary": "その他,2027年版EDINETタクソノミについて公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-14T02:52:00.652Z",
+    "category": "insurance",
+    "keywords": [
+      "その他,2027年版ED",
+      "年版EDINETタクソノ",
+      "タクソノミについて公表し",
+      "て公表しました。"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/search/20261211.html"
+  },
+  {
+    "id": "rss-insurance-b6dfeb992bd9ee",
+    "title": "企業会計審議会総会 議事次第について公表しました。",
+    "summary": "企業会計審議会総会 議事次第について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-14T02:52:00.652Z",
+    "category": "insurance",
+    "keywords": [
+      "企業会計審議会総会",
+      "議事次第について公表しました"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/singi/singi_kigyou/siryou/kaikei/20261211.html"
+  },
+  {
+    "id": "rss-insurance-7eaaa48674dc50",
+    "title": "「スルガ銀行アパマン問題の全面解決に向けて」について公表しました。",
+    "summary": "「スルガ銀行アパマン問題の全面解決に向けて」について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-14T02:52:00.652Z",
+    "category": "insurance",
+    "keywords": [
+      "「スルガ銀行アパマン問題",
+      "マン問題の全面解決に向け",
+      "決に向けて」について公表",
+      "いて公表しました。"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261210.html"
+  },
+  {
+    "id": "rss-insurance-28a8a9636e7b05",
+    "title": "公開買付者との契約締結者による（株）アイロムグループ株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
+    "summary": "公開買付者との契約締結者による（株）アイロムグループ株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-14T02:52:00.652Z",
+    "category": "insurance",
+    "keywords": [
+      "公開買付者との契約締結者",
+      "約締結者による（株）アイ",
+      "株）アイロムグループ株式",
+      "ープ株式に係る内部者取引",
+      "部者取引に対する課徴金納"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-01.html"
+  },
+  {
+    "id": "rss-insurance-512378a8da1c40",
+    "title": "公開買付者との契約締結交渉者従業員による（株）永谷園ホールディングス株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
+    "summary": "公開買付者との契約締結交渉者従業員による（株）永谷園ホールディングス株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-14T02:52:00.652Z",
+    "category": "insurance",
+    "keywords": [
+      "公開買付者との契約締結交",
+      "約締結交渉者従業員による",
+      "員による（株）永谷園ホー",
+      "谷園ホールディングス株式",
+      "グス株式に係る内部者取引"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-03.html"
+  },
+  {
+    "id": "rss-insurance-9c582e212e1578",
+    "title": "東邦亜鉛（株）従業員による内部者取引に対する課徴金納付命令の決定について公表しました。",
+    "summary": "東邦亜鉛（株）従業員による内部者取引に対する課徴金納付命令の決定について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-14T02:52:00.652Z",
+    "category": "insurance",
+    "keywords": [
+      "東邦亜鉛（株）従業員によ",
+      "業員による内部者取引に対",
+      "取引に対する課徴金納付命",
+      "金納付命令の決定について",
+      "について公表しました。"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-04.html"
+  },
+  {
+    "id": "rss-ai_theory-e9aaa9f5d438e8",
+    "title": "AIでアルツハイマー病の研究論文約1万4700本を調査したら著名な17の研究グループによる画像の使い回しが発覚",
+    "summary": "アルツハイマー病に関する約1万4700本の研究論文に掲載された約8万6000枚の画像をAIなどを用いて分析した結果、論文の被引用数を基準に選ばれた上位200の研究グループのうち17グループで画像の使い回しが見つかったと、NASAの元エンジニアで科学論文の検証に取り組む理論物理学者のケイシー・ハンドマー氏が報告しました。中には異なる患者や実験のデータとして同じ画像が掲載されていた事例もあったとのことです。 続きを読む...",
+    "sourceName": "GIGAZINE",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T02:30:00.000Z",
+    "category": "ai_theory",
+    "keywords": [
+      "AIでアルツハイマー病の",
+      "マー病の研究論文約1万4",
+      "約1万4700本を調査し",
+      "を調査したら著名な17の",
+      "な17の研究グループによ"
+    ],
+    "bannerClass": "from-fuchsia-950 to-violet-900",
+    "isNew": true,
+    "url": "https://gigazine.net/news/20261214-reused-data-alzheimers-papers/"
+  },
+  {
+    "id": "rss-economy-2e9b5a461a8e01",
+    "title": "楽天証券の大規模情報漏洩､発覚から｢25日後｣の会見で露呈したセキュリティーの甘さ以上に深刻なガバナンス不全 | ビジネス | 東洋経済オンライン",
+    "summary": "発覚から25日。とうとう「沈黙」が破られた。12月11日、楽天証券が不正アクセスによる情報漏洩に関する記者会見を開いた。漏洩を認識したのは11月16日。氏名や連絡先だけでなく、年収や金融資産など機微…",
+    "sourceName": "東洋経済オンライン",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T02:30:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "ビジネス",
+      "東洋経済オンライン"
+    ],
+    "bannerClass": "from-green-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://toyokeizai.net/articles/-/967472?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": "rss-economy-a3ba0890a6074b",
+    "title": "エヌビディア四半期報告書に埋め込まれた｢マテリアル･ウィークネス（重大な不備）｣という名の時限爆弾の破壊力 | 政治・経済・投資 | 東洋経済オンライン",
+    "summary": "四半期報告書には｢重大な不備｣が明記された。経営陣刷新や監査法人の判断が今後の命運を握る中､この世界的企業の未来を左右する要素とは何なのでしょうか。",
+    "sourceName": "東洋経済オンライン",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T02:30:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "政治",
+      "経済",
+      "投資",
+      "東洋経済オンライン"
+    ],
+    "bannerClass": "from-green-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://toyokeizai.net/articles/-/967462?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": "rss-ai_theory-dadc1e75f40849",
+    "title": "AppleはiPhone20周年を迎える2027年に過去最大の製品発表を計画している",
+    "summary": "AppleはiPhone発売20周年を記念して、2027年に過去最大規模の新製品発表を計画していると、Appleの内部情報に精通したBloombergのマーク・ガーマン記者が報じています。 続きを読む...",
+    "sourceName": "GIGAZINE",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T02:22:00.000Z",
+    "category": "ai_theory",
+    "keywords": [
+      "AppleはiPhone",
+      "hone20周年を迎える",
+      "を迎える2027年に過去",
+      "年に過去最大の製品発表を",
+      "品発表を計画している"
+    ],
+    "bannerClass": "from-fuchsia-950 to-violet-900",
+    "isNew": true,
+    "url": "https://gigazine.net/news/20261214-apple-2027-product-roadmap-iphone-20th/"
+  },
+  {
+    "id": "rss-economy-6409a54a6aa2ba",
+    "title": "ノーベル賞授賞式終えそ※合さん帰国 “大変よい経験だった”",
+    "summary": "ことしのノーベル化学賞を受賞した東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが、授賞式が行われたスウェーデンから14日朝に帰国し、「大変よい経験だった」と現地での日々を振り返りました。 …",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T02:16:28.000Z",
+    "category": "economy",
+    "keywords": [
+      "ノーベル賞授賞式終えそ※合さん帰国",
+      "“大変よい経験だった”"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91062"
+  },
+  {
+    "id": "rss-economy-9d663299a4313d",
+    "title": "中国で服役の邦人製薬社員が出所",
+    "summary": "中国で服役の邦人製薬社員が出所",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T02:16:03.000Z",
+    "category": "economy",
+    "keywords": [
+      "中国で服役の邦人製薬社員",
+      "製薬社員が出所"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://news.yahoo.co.jp/pickup/6606171?source=rss"
+  },
+  {
+    "id": "rss-economy-065bfd96296b77",
+    "title": "捨てられる食材 ビールに次々変身",
+    "summary": "捨てられる食材 ビールに次々変身",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T02:13:06.000Z",
+    "category": "economy",
+    "keywords": [
+      "捨てられる食材",
+      "ビールに次々変身"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://news.yahoo.co.jp/pickup/6606170?source=rss"
+  },
+  {
+    "id": "rss-economy-0c0d8ec775f76a",
+    "title": "日銀短観 大企業の製造業は7期連続の改善",
+    "summary": "日銀が14日発表した短観＝企業短期経済観測調査で、大企業の製造業の景気判断を示す指数は、プラス27ポイントと、前回の調査を3ポイント上回り、7期連続の改善となりました。",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T02:01:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "日銀短観",
+      "大企業の製造業は7期連続の改善"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91033"
+  },
+  {
+    "id": "rss-insurance-b7f1c790f60d38",
+    "title": "東京一極集中の背景：「東京圏生まれは、動かない」－都道府県・広域ブロック「出生人口定着ランキング」",
+    "summary": "■要旨 本稿では、国立社会保障・人口問題研究所の2016年と2023年の人口移動調査結果を用いて、東京都とその隣接エリアで生まれた赤ちゃんが、その人口ダムから「動かない」実態を紹介する。 人口移動調査は、東京圏からの「子育て世帯誘致」がいかに至難の業であるかを知ることが出来る、非常に貴重なエビデンスデータである。 地方創生において、「子育て世帯誘致」で地元にまとめて何人も呼び寄せようという発想は、統計的にみて実現可能性が極めて低い。 それよりも丁寧に、家族形成前の若者を地元に呼ぶ方策を地方創生政策担当者は考えるべきだろう。 ■目次 1――47都道府県出生人口の現住所地ランキングからの示唆 1｜生まれた子が地元に８割以上定着するのは、沖縄県・愛知県・北海道 2｜生まれた子が地元に６割定着しない、佐賀県と長崎県 3｜出生地を離れて暮らす先のトップ３は、東京都、神奈川県、埼玉県 2――東京圏生まれは、動かない。 1｜広域ブロック最強の東京圏 2｜大阪圏と京阪周辺という区分問題 3｜子育て支援・学校充実で一極集中解消はない本稿では、国⽴社会保障・⼈⼝問題研究所（以下、社人研と呼称）の「⼈⼝移動調査」を用いて、47都道府県ならびに広域ブロック（社人研「人口移動調査」における定義）で生まれた子どもが地元に残る定着率データについて解説したい。 同調査は、人口の居住地の移動歴、移動理由、移動の⾒通しなどを詳細に分析することを⽬的とした調査として、同所より紹介されている。第１回は1976 年、第２回は86年に実施された歴史ある調査で、第３回以降は５年毎に実施されている。ただし、本稿で用いる第９回⼈⼝移動調査（2023年）は、新型コロナウイルス感染症拡⼤の影響で、第８回調査（2016年）から７年目に実施されている。 2023年調査の有効回収世帯は２万8,",
+    "sourceName": "ニッセイ基礎研（保険）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T01:59:09.000Z",
+    "category": "insurance",
+    "keywords": [
+      "東京一極集中の背景：「東京圏生まれは",
+      "動かない」－都道府県",
+      "広域ブロック「出生人口定着ランキング」"
+    ],
+    "bannerClass": "from-teal-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87606?site=nli"
+  },
+  {
+    "id": "rss-insurance-b7f1c790f60d38",
+    "title": "東京一極集中の背景：「東京圏生まれは、動かない」－都道府県・広域ブロック「出生人口定着ランキング」",
+    "summary": "■要旨 本稿では、国立社会保障・人口問題研究所の2016年と2023年の人口移動調査結果を用いて、東京都とその隣接エリアで生まれた赤ちゃんが、その人口ダムから「動かない」実態を紹介する。 人口移動調査は、東京圏からの「子育て世帯誘致」がいかに至難の業であるかを知ることが出来る、非常に貴重なエビデンスデータである。 地方創生において、「子育て世帯誘致」で地元にまとめて何人も呼び寄せようという発想は、統計的にみて実現可能性が極めて低い。 それよりも丁寧に、家族形成前の若者を地元に呼ぶ方策を地方創生政策担当者は考えるべきだろう。 ■目次 1――47都道府県出生人口の現住所地ランキングからの示唆 1｜生まれた子が地元に８割以上定着するのは、沖縄県・愛知県・北海道 2｜生まれた子が地元に６割定着しない、佐賀県と長崎県 3｜出生地を離れて暮らす先のトップ３は、東京都、神奈川県、埼玉県 2――東京圏生まれは、動かない。 1｜広域ブロック最強の東京圏 2｜大阪圏と京阪周辺という区分問題 3｜子育て支援・学校充実で一極集中解消はない本稿では、国⽴社会保障・⼈⼝問題研究所（以下、社人研と呼称）の「⼈⼝移動調査」を用いて、47都道府県ならびに広域ブロック（社人研「人口移動調査」における定義）で生まれた子どもが地元に残る定着率データについて解説したい。 同調査は、人口の居住地の移動歴、移動理由、移動の⾒通しなどを詳細に分析することを⽬的とした調査として、同所より紹介されている。第１回は1976 年、第２回は86年に実施された歴史ある調査で、第３回以降は５年毎に実施されている。ただし、本稿で用いる第９回⼈⼝移動調査（2023年）は、新型コロナウイルス感染症拡⼤の影響で、第８回調査（2016年）から７年目に実施されている。 2023年調査の有効回収世帯は２万8,",
+    "sourceName": "ニッセイ基礎研（年金）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T01:59:09.000Z",
+    "category": "insurance",
+    "keywords": [
+      "東京一極集中の背景：「東京圏生まれは",
+      "動かない」－都道府県",
+      "広域ブロック「出生人口定着ランキング」"
+    ],
+    "bannerClass": "from-cyan-950 to-teal-900",
+    "isNew": true,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87606?site=nli"
+  },
+  {
+    "id": "rss-insurance-b7f1c790f60d38",
+    "title": "東京一極集中の背景：「東京圏生まれは、動かない」－都道府県・広域ブロック「出生人口定着ランキング」",
+    "summary": "■要旨 本稿では、国立社会保障・人口問題研究所の2016年と2023年の人口移動調査結果を用いて、東京都とその隣接エリアで生まれた赤ちゃんが、その人口ダムから「動かない」実態を紹介する。 人口移動調査は、東京圏からの「子育て世帯誘致」がいかに至難の業であるかを知ることが出来る、非常に貴重なエビデンスデータである。 地方創生において、「子育て世帯誘致」で地元にまとめて何人も呼び寄せようという発想は、統計的にみて実現可能性が極めて低い。 それよりも丁寧に、家族形成前の若者を地元に呼ぶ方策を地方創生政策担当者は考えるべきだろう。 ■目次 1――47都道府県出生人口の現住所地ランキングからの示唆 1｜生まれた子が地元に８割以上定着するのは、沖縄県・愛知県・北海道 2｜生まれた子が地元に６割定着しない、佐賀県と長崎県 3｜出生地を離れて暮らす先のトップ３は、東京都、神奈川県、埼玉県 2――東京圏生まれは、動かない。 1｜広域ブロック最強の東京圏 2｜大阪圏と京阪周辺という区分問題 3｜子育て支援・学校充実で一極集中解消はない本稿では、国⽴社会保障・⼈⼝問題研究所（以下、社人研と呼称）の「⼈⼝移動調査」を用いて、47都道府県ならびに広域ブロック（社人研「人口移動調査」における定義）で生まれた子どもが地元に残る定着率データについて解説したい。 同調査は、人口の居住地の移動歴、移動理由、移動の⾒通しなどを詳細に分析することを⽬的とした調査として、同所より紹介されている。第１回は1976 年、第２回は86年に実施された歴史ある調査で、第３回以降は５年毎に実施されている。ただし、本稿で用いる第９回⼈⼝移動調査（2023年）は、新型コロナウイルス感染症拡⼤の影響で、第８回調査（2016年）から７年目に実施されている。 2023年調査の有効回収世帯は２万8,",
+    "sourceName": "ニッセイ基礎研（社会保障）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T01:59:09.000Z",
+    "category": "insurance",
+    "keywords": [
+      "東京一極集中の背景：「東京圏生まれは",
+      "動かない」－都道府県",
+      "広域ブロック「出生人口定着ランキング」"
+    ],
+    "bannerClass": "from-emerald-950 to-green-900",
+    "isNew": true,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87606?site=nli"
+  },
+  {
+    "id": "rss-insurance-b7f1c790f60d38",
+    "title": "東京一極集中の背景：「東京圏生まれは、動かない」－都道府県・広域ブロック「出生人口定着ランキング」",
+    "summary": "■要旨 本稿では、国立社会保障・人口問題研究所の2016年と2023年の人口移動調査結果を用いて、東京都とその隣接エリアで生まれた赤ちゃんが、その人口ダムから「動かない」実態を紹介する。 人口移動調査は、東京圏からの「子育て世帯誘致」がいかに至難の業であるかを知ることが出来る、非常に貴重なエビデンスデータである。 地方創生において、「子育て世帯誘致」で地元にまとめて何人も呼び寄せようという発想は、統計的にみて実現可能性が極めて低い。 それよりも丁寧に、家族形成前の若者を地元に呼ぶ方策を地方創生政策担当者は考えるべきだろう。 ■目次 1――47都道府県出生人口の現住所地ランキングからの示唆 1｜生まれた子が地元に８割以上定着するのは、沖縄県・愛知県・北海道 2｜生まれた子が地元に６割定着しない、佐賀県と長崎県 3｜出生地を離れて暮らす先のトップ３は、東京都、神奈川県、埼玉県 2――東京圏生まれは、動かない。 1｜広域ブロック最強の東京圏 2｜大阪圏と京阪周辺という区分問題 3｜子育て支援・学校充実で一極集中解消はない本稿では、国⽴社会保障・⼈⼝問題研究所（以下、社人研と呼称）の「⼈⼝移動調査」を用いて、47都道府県ならびに広域ブロック（社人研「人口移動調査」における定義）で生まれた子どもが地元に残る定着率データについて解説したい。 同調査は、人口の居住地の移動歴、移動理由、移動の⾒通しなどを詳細に分析することを⽬的とした調査として、同所より紹介されている。第１回は1976 年、第２回は86年に実施された歴史ある調査で、第３回以降は５年毎に実施されている。ただし、本稿で用いる第９回⼈⼝移動調査（2023年）は、新型コロナウイルス感染症拡⼤の影響で、第８回調査（2016年）から７年目に実施されている。 2023年調査の有効回収世帯は２万8,",
+    "sourceName": "ニッセイ基礎研（金融・為替）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T01:59:09.000Z",
+    "category": "insurance",
+    "keywords": [
+      "東京一極集中の背景：「東京圏生まれは",
+      "動かない」－都道府県",
+      "広域ブロック「出生人口定着ランキング」"
+    ],
+    "bannerClass": "from-blue-950 to-indigo-950",
+    "isNew": true,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87606?site=nli"
+  },
+  {
+    "id": "rss-ai_theory-7febd8f677eeb2",
+    "title": "GoogleのAI生成コンテンツ検出ツール「SynthID Detector」がC2PAに対応、画像や動画の作成元・編集履歴も確認可能に",
+    "summary": "Googleが2026年12月10日、AIで生成されたコンテンツを検出するツール「SynthID Detector」をアップデートしました。従来の電子透かしによるAI生成コンテンツの検出に加え、画像・動画・音声の作成元や編集履歴などを記録する国際規格「C2PA」に対応し、コンテンツがどのように作られたのかをより詳しく調べられるようになりました。 続きを読む...",
+    "sourceName": "GIGAZINE",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T01:50:00.000Z",
+    "category": "ai_theory",
+    "keywords": [
+      "Detector」がC2PAに対応",
+      "画像や動画の作成元",
+      "編集履歴も確認可能に"
+    ],
+    "bannerClass": "from-fuchsia-950 to-violet-900",
+    "isNew": true,
+    "url": "https://gigazine.net/news/20261214-contents-credentials-google-synthid-detector/"
+  },
+  {
+    "id": "rss-economy-38dd5de81e627c",
+    "title": "ボーナスに不満で退職 どう防ぐ",
+    "summary": "ボーナスに不満で退職 どう防ぐ",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T01:30:24.000Z",
+    "category": "economy",
+    "keywords": [
+      "ボーナスに不満で退職",
+      "どう防ぐ"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://news.yahoo.co.jp/pickup/6606167?source=rss"
+  },
+  {
+    "id": "rss-insurance-ab284d43c10d43",
+    "title": "マンションは「立体長屋」か－リストラやサービス残業に見る言葉の力",
+    "summary": "■要旨 マンション、住宅ローン、クレーマー、サービス残業など、身近な言葉を例に、呼称が物事の印象や責任の所在の捉え方に及ぼす影響を考える。 リストラや人的資本経営を通じ、言葉に込められた評価や理念と実態との関係を考察する。戦時用語やジョージ・オーウェルの著作から、言葉と思考の関係にも触れる。 ■目次 1――はじめに 2――言葉が変える印象と判断－マンションと住宅ローン 3――言葉が変える問題の所在－クレーマーとサービス残業 4――経営用語に込められた価値判断－リストラと人的資本経営 5――現実を覆う言葉－戦時用語とオーウェルの『1984年』 6――おわりに－言葉を選び直す筆者はマンションに住んでいる。英語のmansionには大邸宅という意味がある⁠1が、筆者の住まいはとてもそう呼べる代物ではない。むしろ「立体長屋」と呼ぶ方が実態に即しているように思う。 マンションと立体長屋。同じ住まいを指しているのに、随分と印象が異なる。普段何気なく使う言葉にも、誰かの価値判断が紛れ込み、いつしか私たち自身の物事の見方になっていることがあるのではないか。ジョージ・オーウェルの作品にも触れながら、いくつかの事例を手掛かりに考えてみたい。 1 Oxford Advanced Learner's Dictionary, “mansion”の項（第１義及び第２義）。https://www.oxfordlearnersdictionaries.co.uk/definition/english/mansion。 2――言葉が変える印象と判断－マンションと住宅ローン もっとも、英国でも集合住宅の名称に複数形のMansionsが用いられてきた。19世紀後半、不動産業者が中上流階級に集合住宅を受け入れてもらうため、高級感を演出する目的で使い始めたという⁠2。 1949",
+    "sourceName": "ニッセイ基礎研（保険）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T01:24:56.000Z",
+    "category": "insurance",
+    "keywords": [
+      "マンションは「立体長屋」",
+      "体長屋」か－リストラやサ",
+      "トラやサービス残業に見る",
+      "業に見る言葉の力"
+    ],
+    "bannerClass": "from-teal-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87614?site=nli"
+  },
+  {
+    "id": "rss-insurance-ab284d43c10d43",
+    "title": "マンションは「立体長屋」か－リストラやサービス残業に見る言葉の力",
+    "summary": "■要旨 マンション、住宅ローン、クレーマー、サービス残業など、身近な言葉を例に、呼称が物事の印象や責任の所在の捉え方に及ぼす影響を考える。 リストラや人的資本経営を通じ、言葉に込められた評価や理念と実態との関係を考察する。戦時用語やジョージ・オーウェルの著作から、言葉と思考の関係にも触れる。 ■目次 1――はじめに 2――言葉が変える印象と判断－マンションと住宅ローン 3――言葉が変える問題の所在－クレーマーとサービス残業 4――経営用語に込められた価値判断－リストラと人的資本経営 5――現実を覆う言葉－戦時用語とオーウェルの『1984年』 6――おわりに－言葉を選び直す筆者はマンションに住んでいる。英語のmansionには大邸宅という意味がある⁠1が、筆者の住まいはとてもそう呼べる代物ではない。むしろ「立体長屋」と呼ぶ方が実態に即しているように思う。 マンションと立体長屋。同じ住まいを指しているのに、随分と印象が異なる。普段何気なく使う言葉にも、誰かの価値判断が紛れ込み、いつしか私たち自身の物事の見方になっていることがあるのではないか。ジョージ・オーウェルの作品にも触れながら、いくつかの事例を手掛かりに考えてみたい。 1 Oxford Advanced Learner's Dictionary, “mansion”の項（第１義及び第２義）。https://www.oxfordlearnersdictionaries.co.uk/definition/english/mansion。 2――言葉が変える印象と判断－マンションと住宅ローン もっとも、英国でも集合住宅の名称に複数形のMansionsが用いられてきた。19世紀後半、不動産業者が中上流階級に集合住宅を受け入れてもらうため、高級感を演出する目的で使い始めたという⁠2。 1949",
+    "sourceName": "ニッセイ基礎研（年金）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T01:24:56.000Z",
+    "category": "insurance",
+    "keywords": [
+      "マンションは「立体長屋」",
+      "体長屋」か－リストラやサ",
+      "トラやサービス残業に見る",
+      "業に見る言葉の力"
+    ],
+    "bannerClass": "from-cyan-950 to-teal-900",
+    "isNew": true,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87614?site=nli"
+  },
+  {
+    "id": "rss-insurance-ab284d43c10d43",
+    "title": "マンションは「立体長屋」か－リストラやサービス残業に見る言葉の力",
+    "summary": "■要旨 マンション、住宅ローン、クレーマー、サービス残業など、身近な言葉を例に、呼称が物事の印象や責任の所在の捉え方に及ぼす影響を考える。 リストラや人的資本経営を通じ、言葉に込められた評価や理念と実態との関係を考察する。戦時用語やジョージ・オーウェルの著作から、言葉と思考の関係にも触れる。 ■目次 1――はじめに 2――言葉が変える印象と判断－マンションと住宅ローン 3――言葉が変える問題の所在－クレーマーとサービス残業 4――経営用語に込められた価値判断－リストラと人的資本経営 5――現実を覆う言葉－戦時用語とオーウェルの『1984年』 6――おわりに－言葉を選び直す筆者はマンションに住んでいる。英語のmansionには大邸宅という意味がある⁠1が、筆者の住まいはとてもそう呼べる代物ではない。むしろ「立体長屋」と呼ぶ方が実態に即しているように思う。 マンションと立体長屋。同じ住まいを指しているのに、随分と印象が異なる。普段何気なく使う言葉にも、誰かの価値判断が紛れ込み、いつしか私たち自身の物事の見方になっていることがあるのではないか。ジョージ・オーウェルの作品にも触れながら、いくつかの事例を手掛かりに考えてみたい。 1 Oxford Advanced Learner's Dictionary, “mansion”の項（第１義及び第２義）。https://www.oxfordlearnersdictionaries.co.uk/definition/english/mansion。 2――言葉が変える印象と判断－マンションと住宅ローン もっとも、英国でも集合住宅の名称に複数形のMansionsが用いられてきた。19世紀後半、不動産業者が中上流階級に集合住宅を受け入れてもらうため、高級感を演出する目的で使い始めたという⁠2。 1949",
+    "sourceName": "ニッセイ基礎研（社会保障）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T01:24:56.000Z",
+    "category": "insurance",
+    "keywords": [
+      "マンションは「立体長屋」",
+      "体長屋」か－リストラやサ",
+      "トラやサービス残業に見る",
+      "業に見る言葉の力"
+    ],
+    "bannerClass": "from-emerald-950 to-green-900",
+    "isNew": true,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87614?site=nli"
+  },
+  {
+    "id": "rss-insurance-ab284d43c10d43",
+    "title": "マンションは「立体長屋」か－リストラやサービス残業に見る言葉の力",
+    "summary": "■要旨 マンション、住宅ローン、クレーマー、サービス残業など、身近な言葉を例に、呼称が物事の印象や責任の所在の捉え方に及ぼす影響を考える。 リストラや人的資本経営を通じ、言葉に込められた評価や理念と実態との関係を考察する。戦時用語やジョージ・オーウェルの著作から、言葉と思考の関係にも触れる。 ■目次 1――はじめに 2――言葉が変える印象と判断－マンションと住宅ローン 3――言葉が変える問題の所在－クレーマーとサービス残業 4――経営用語に込められた価値判断－リストラと人的資本経営 5――現実を覆う言葉－戦時用語とオーウェルの『1984年』 6――おわりに－言葉を選び直す筆者はマンションに住んでいる。英語のmansionには大邸宅という意味がある⁠1が、筆者の住まいはとてもそう呼べる代物ではない。むしろ「立体長屋」と呼ぶ方が実態に即しているように思う。 マンションと立体長屋。同じ住まいを指しているのに、随分と印象が異なる。普段何気なく使う言葉にも、誰かの価値判断が紛れ込み、いつしか私たち自身の物事の見方になっていることがあるのではないか。ジョージ・オーウェルの作品にも触れながら、いくつかの事例を手掛かりに考えてみたい。 1 Oxford Advanced Learner's Dictionary, “mansion”の項（第１義及び第２義）。https://www.oxfordlearnersdictionaries.co.uk/definition/english/mansion。 2――言葉が変える印象と判断－マンションと住宅ローン もっとも、英国でも集合住宅の名称に複数形のMansionsが用いられてきた。19世紀後半、不動産業者が中上流階級に集合住宅を受け入れてもらうため、高級感を演出する目的で使い始めたという⁠2。 1949",
+    "sourceName": "ニッセイ基礎研（金融・為替）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T01:24:56.000Z",
+    "category": "insurance",
+    "keywords": [
+      "マンションは「立体長屋」",
+      "体長屋」か－リストラやサ",
+      "トラやサービス残業に見る",
+      "業に見る言葉の力"
+    ],
+    "bannerClass": "from-blue-950 to-indigo-950",
+    "isNew": true,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87614?site=nli"
+  },
+  {
+    "id": "rss-ai_theory-4e5f82e776acd5",
+    "title": "NVIDIA製AIサーバー「B300」の価格が中国の闇市場で高騰し4億円台に、アメリカによる規制の影響を受け",
+    "summary": "中国への輸出が制限されているNVIDIA製のAI用途向けサーバー・B300が、アメリカによる規制の影響を受けて入手が難しくなり、闇市場で270万ドル(約4億3500万円)もの高値に達していると報じられています。 続きを読む...",
+    "sourceName": "GIGAZINE",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T01:14:00.000Z",
+    "category": "ai_theory",
+    "keywords": [
+      "NVIDIA製AIサーバ",
+      "Iサーバー「B300」の",
+      "00」の価格が中国の闇市",
+      "国の闇市場で高騰し4億円",
+      "し4億円台に、アメリカに"
+    ],
+    "bannerClass": "from-fuchsia-950 to-violet-900",
+    "isNew": true,
+    "url": "https://gigazine.net/news/20261214-nvidia-chip-prices-in-china-black-market/"
+  },
+  {
+    "id": "rss-economy-91e6f449044af6",
+    "title": "熊本 九州道下り宮原SA付近で車6台の事故 5人搬送",
+    "summary": "14日、熊本県氷川町の九州自動車道で車6台が関係する事故があり、警察によりますとこれまでに5人が病院に搬送されました。いずれも搬送時に意識はあったということで、警察が事故の詳しい状況を調べています。",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T01:13:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "熊本",
+      "九州道下り宮原SA付近で車6台の事故",
+      "5人搬送"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91045"
+  },
+  {
+    "id": "rss-economy-ae4814b5c9a26f",
+    "title": "セルビアで工場爆発 献血に長い列",
+    "summary": "セルビアで工場爆発 献血に長い列",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T01:02:52.000Z",
+    "category": "economy",
+    "keywords": [
+      "セルビアで工場爆発",
+      "献血に長い列"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://news.yahoo.co.jp/pickup/6606164?source=rss"
+  },
+  {
+    "id": "rss-economy-218cf5428efe3f",
+    "title": "釣りに向かったボート転覆 死亡",
+    "summary": "釣りに向かったボート転覆 死亡",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T01:01:23.000Z",
+    "category": "economy",
+    "keywords": [
+      "釣りに向かったボート転覆",
+      "死亡"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://news.yahoo.co.jp/pickup/6606161?source=rss"
+  },
+  {
+    "id": "rss-ai-a42ad09c4d23fc",
+    "title": "PR： 「深さ」を武器に、AIには代われない信頼をつくる",
+    "summary": "生成AIや自律型のAIエージェントが広がり、「ネットワーク技術者の専門性は薄れるのではないか」と不安を抱く読者もいるだろう。だが現実は逆だ。AIがトラフィックの量も形も変えつつある今、ネットワーク技術を深く理解する人材の価値はむしろ高まっている。",
+    "sourceName": "ITmedia AI",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T01:00:00.000Z",
+    "category": "ai",
+    "keywords": [
+      "PR：",
+      "「深さ」を武器に",
+      "AIには代われない信頼をつくる"
+    ],
+    "bannerClass": "from-sky-900 to-slate-800",
+    "isNew": true,
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news012.html"
+  },
+  {
+    "id": "rss-economy-626d0e6e93f282",
+    "title": "小池都知事も本腰､商用FCV5000台とパイプライン計画。なぜ今､日本は｢水素大動脈｣を急ぐのか？ | ビジネス | 東洋経済オンライン",
+    "summary": "水素社会の実現へ向けて､東京都が打ち出した｢東京モデル｣。しかし､これまで日本は技術革新と社会実装の｢死の谷｣を越えられず､欧州や中国との差が開いている。大量普及の壁を乗り越え､競争力を維持できるの…",
+    "sourceName": "東洋経済オンライン",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T01:00:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "なぜ今､日本は｢水素大動脈｣を急ぐのか",
+      "ビジネス",
+      "東洋経済オンライン"
+    ],
+    "bannerClass": "from-green-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://toyokeizai.net/articles/-/967217?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": "rss-ai-67f6cef1487b0c",
+    "title": "JTBが「SSIDが乱立」「無線LANがそもそも使えない」問題を解消 オフィス移転で何を変えた？",
+    "summary": "複数の事業会社を再統合したJTBでは、各社が個別に運用していたネットワークが残り、無線LANの利用に支障があった。東京・大阪のオフィス移転を機に、ネットワークの設計や運用をどう見直したのか。",
+    "sourceName": "ITmedia AI",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T00:45:00.000Z",
+    "category": "ai",
+    "keywords": [
+      "JTBが「SSIDが乱立",
+      "Dが乱立」「無線LANが",
+      "LANがそもそも使えない",
+      "使えない」問題を解消オフ",
+      "解消オフィス移転で何を変"
+    ],
+    "bannerClass": "from-sky-900 to-slate-800",
+    "isNew": true,
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news022.html"
+  },
+  {
+    "id": "rss-economy-e69828f36fc9f3",
+    "title": "無理に\"アクティブなシニア\"を目指す必要なんてない! 年老いてからの｢心の不調｣を整える《地に足のついた筋道》 | ライフ | 東洋経済オンライン",
+    "summary": "｢アクティブシニア｣という理想像にとらわれない､自分に合った生き方や心のケアはどうあるべきなのでしょうか。無理に活動的でいる必要はなく､小さなつながりや身近な支援が心を支える力になります。年老いてか…",
+    "sourceName": "東洋経済オンライン",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T00:30:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "ライフ",
+      "東洋経済オンライン"
+    ],
+    "bannerClass": "from-green-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://toyokeizai.net/articles/-/965383?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": "rss-insurance-8829927cc40701",
+    "title": "Maryland Declares Emergency as Cyberattacks Target Government Agencies",
+    "summary": "Maryland Gov. Wes Moore declared a state of emergency Friday over the cyberattacks that touched off shutdowns of government web portals in states across the U.S. over the past week. Attacks have impacted the unemployment or payment systems — and …",
+    "sourceName": "Insurance Journal",
+    "sourceIcon": "🛡️",
+    "publishedAt": "2026-12-14T00:27:44.000Z",
+    "category": "insurance",
+    "keywords": [
+      "Maryland",
+      "Declares",
+      "Emergency",
+      "Cyberattacks",
+      "Target"
+    ],
+    "bannerClass": "from-slate-800 via-slate-700 to-amber-900/90",
+    "isNew": true,
+    "url": "https://www.insurancejournal.com/news/east/2026/12/13/895642.htm",
+    "summaryJa": "メリーランド州のウェス・ムーア知事は金曜日、先週全米の州で政府のウェブポータルが閉鎖されたサイバー攻撃を理由に非常事態を宣言した。攻撃は失業や支払いシステムに影響を与えています - そして…"
+  },
+  {
+    "id": "rss-economy-bd8766659b7bf4",
+    "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+    "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+    "sourceName": "BBC Business",
+    "sourceIcon": "¥",
+    "publishedAt": "2026-12-14T00:01:45.000Z",
+    "category": "economy",
+    "keywords": [
+      "stigma",
+      "asking",
+      "split",
+      "cost",
+      "Christmas"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+    "summaryJa": "費用を分担することで経済的な負担は軽減されますが、ゲストにチップをお願いするのは気まずいかもしれません。"
+  },
+  {
+    "id": "rss-banking-70c0b444c1c64a",
+    "title": "Canadian fintech hires David Merriby as CEO of future Koho Bank",
+    "summary": "Canadian fintech Koho has put together an executive team, led by American Express and Capital One veteran David Merriby, for its planned future bank.",
+    "sourceName": "Finextra",
+    "sourceIcon": "💳",
+    "publishedAt": "2026-12-14T00:01:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "Canadian",
+      "fintech",
+      "hires",
+      "David",
+      "Merriby"
+    ],
+    "bannerClass": "from-indigo-900 to-blue-950",
+    "isNew": true,
+    "url": "https://www.finextra.com/newsarticle/48891/canadian-fintech-hires-david-merriby-as-ceo-of-future-koho-bank?utm_medium=rssfinextra&utm_source=finextrafeed"
+  },
+  {
+    "id": "rss-economy-9c9e6d147c7878",
+    "title": "東大合格者に共通する《完璧主義を捨てる》思考…鉄緑会が教える､｢膨大なタスク｣の中で優先順位をつける能力 | キャリア・教育 | 東洋経済オンライン",
+    "summary": "受験勉強を\"6年間の長距離走\"と捉え､精神論に頼らず目的意識や反復学習で着実に力をつける方法とは？",
+    "sourceName": "東洋経済オンライン",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "東大合格者に共通する《完璧主義を捨てる》思考",
+      "キャリア",
+      "教育",
+      "東洋経済オンライン"
+    ],
+    "bannerClass": "from-green-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://toyokeizai.net/articles/-/966804?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": "rss-economy-52ed6f9206b353",
+    "title": "米マイアミでG20開幕へ 高市首相到着 AIやエネルギーなど議論",
+    "summary": "G20＝主要20か国の首脳会議が、アメリカ南部フロリダ州のマイアミで14日から開かれ、AIやエネルギーのほか、ウクライナ情勢などをめぐっても外交上の駆け引きが繰り広げられる見通しです。",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T23:50:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "米マイアミでG20開幕へ",
+      "高市首相到着",
+      "AIやエネルギーなど議論"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90971"
+  },
+  {
+    "id": "rss-economy-354e588c3df788",
+    "title": "Should India's bank customers be worried about their money?",
+    "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+    "sourceName": "BBC Business",
+    "sourceIcon": "¥",
+    "publishedAt": "2026-12-13T23:34:11.000Z",
+    "category": "economy",
+    "keywords": [
+      "India",
+      "bank",
+      "customers",
+      "worried",
+      "money"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+    "summaryJa": "金融機関が安全対策を強化する一方で、世界的な攻撃が顧客の不安を煽っている。"
+  },
+  {
+    "id": "rss-market-b1772a3f368391",
+    "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+    "summary": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses the stock market and efforts to address the “Korea discount.”",
+    "sourceName": "CNBC",
+    "sourceIcon": "📈",
+    "publishedAt": "2026-12-13T23:00:01.000Z",
+    "category": "market",
+    "keywords": [
+      "South",
+      "Korea",
+      "president",
+      "tells",
+      "CNBC"
+    ],
+    "bannerClass": "from-indigo-950 to-blue-800",
+    "isNew": true,
+    "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+    "summaryJa": "CNBCのリサ・キムとの独占インタビューで、韓国のイ・ジェミョン大統領は株式市場と「韓国ディスカウント」に対処する取り組みについて語った。"
+  },
+  {
+    "id": "rss-market-f11f8eaf392cd5",
+    "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+    "summary": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG.",
+    "sourceName": "CNBC",
+    "sourceIcon": "📈",
+    "publishedAt": "2026-12-13T23:00:01.000Z",
+    "category": "market",
+    "keywords": [
+      "South",
+      "Korean",
+      "president",
+      "tells",
+      "CNBC"
+    ],
+    "bannerClass": "from-indigo-950 to-blue-800",
+    "isNew": true,
+    "url": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+    "summaryJa": "韓国のイ・ジェミョン大統領はCNBCのリサ・キムとの独占インタビューで、非核化、トランプ・金会談の可能性、そしてアラスカLNGについて語った。"
+  },
+  {
+    "id": "rss-ai-783add9c3c0216",
+    "title": "2026年、FDE（Forward Deployed Engineer）の求人が44倍に急伸 ITエンジニア14職種の年収相場は？",
+    "summary": "LAPRASは、ITエンジニア14職種の求人数と提示年収の推移調査を公開した。FDEが約44倍に急伸した他、推進・マネジメント領域やプラットフォーム・品質領域の高年収相場などが明らかになった。",
+    "sourceName": "ITmedia AI",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T23:00:00.000Z",
+    "category": "ai",
+    "keywords": [
+      "2026年",
+      "FDE（Forward",
+      "Deployed",
+      "Engineer）の求人が44倍に急伸",
+      "ITエンジニア14職種の年収相場は"
+    ],
+    "bannerClass": "from-sky-900 to-slate-800",
+    "isNew": true,
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news021.html"
+  },
+  {
+    "id": "rss-market-771ec4af19fd03",
+    "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+    "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+    "sourceName": "CNBC",
+    "sourceIcon": "📈",
+    "publishedAt": "2026-12-13T22:47:31.000Z",
+    "category": "market",
+    "keywords": [
+      "Fed",
+      "Warsh",
+      "able",
+      "avoid",
+      "Cook"
+    ],
+    "bannerClass": "from-indigo-950 to-blue-800",
+    "isNew": true,
+    "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+    "summaryJa": "リサ・クック事件はジェローム・パウエルを試した。そろそろケビン・ウォーシュの番だ。"
+  },
+  {
+    "id": "rss-economy-8098434f3e1e14",
+    "title": "消費税減税法案 きょう本会議で採決 野党は“異例”と反発",
+    "summary": "食料品の消費税減税関連法案は、国会の会期が延長されたことを受け、14日に参議院本会議で採決が行われます。 与党側が野党や無所属議員の賛同を得て成立を目指しているのに対し、野党側は、委員会で否決された…",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T22:20:26.000Z",
+    "category": "economy",
+    "keywords": [
+      "消費税減税法案",
+      "きょう本会議で採決",
+      "野党は“異例”と反発"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90974"
+  },
+  {
+    "id": "rss-ai_theory-02ff21e85a2df4",
+    "title": "10000Wのサブウーファーシステムを超スローモーションで見ると「爆音は目に見える」ことがよく分かる",
+    "summary": "ハイスピードカメラを使ってさまざまな瞬間を超スローモーションで撮影するYouTubeチャンネルのThe Slow Mo Guysが、1万Wのサブウーファーシステムが周囲の空気や環境にどれくらいの衝撃を響かせているのかの撮影を試みたムービーを公開しています。 続きを読む...",
+    "sourceName": "GIGAZINE",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T22:00:00.000Z",
+    "category": "ai_theory",
+    "keywords": [
+      "10000Wのサブウーフ",
+      "ブウーファーシステムを超",
+      "テムを超スローモーション",
+      "ーションで見ると「爆音は",
+      "「爆音は目に見える」こと"
+    ],
+    "bannerClass": "from-fuchsia-950 to-violet-900",
+    "isNew": true,
+    "url": "https://gigazine.net/news/20261214-loud-sound/"
   },
   {
     "id": "rss-banking-28d9d714b11866",
@@ -185,62 +1246,234 @@
     "sortBoost": 5
   },
   {
-    "id": "rss-banking-2aaf760eab5615",
-    "title": "北海道のGX・AI産業支援、地銀2行と全20信金が連携協定 - 日本経済新聞",
-    "summary": "北海道のGX・AI産業支援、地銀2行と全20信金が連携協定 日本経済新聞",
-    "sourceName": "銀行業界ニュース",
-    "sourceIcon": "🏦",
-    "publishedAt": "2026-12-11T09:36:39.000Z",
-    "category": "banking",
+    "id": "rss-ai-7d9bd49f7a3238",
+    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+    "sourceName": "TechCrunch",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-13T21:51:05.000Z",
+    "category": "ai",
     "keywords": [
-      "北海道のGX",
-      "AI産業支援",
-      "地銀2行と全20信金が連携協定",
-      "日本経済新聞"
+      "2027",
+      "Apple",
+      "launch",
+      "smart",
+      "glasses"
     ],
-    "bannerClass": "from-indigo-950 to-slate-800",
-    "isNew": false,
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLNXl4bDFGQkdOQUdYLVlTRkpjMVJaNW1QS1JPYTlkd2piajBBUjJFTDZ0ZUpTYjNHaGNyWkhvTlg1ZFpiRXhSLVFNdjJiY29HZHhDWnEybEE2bXlTelYxMzI3WnQxa1RUcEVjbA?oc=5",
-    "sortBoost": 5
+    "bannerClass": "from-slate-800 to-slate-600",
+    "isNew": true,
+    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "summaryJa": "AppleはiPhoneの20周年を記念して、新製品を次々と発表する予定だ。"
   },
   {
-    "id": "rss-banking-4011b1c6f9965c",
-    "title": "日銀の利上げペースが株式市場に与える影響 目先は銀行株にプラス、不動産株にマイナスか 野村證券ストラテジストが解説 - 野村證券",
-    "summary": "日銀の利上げペースが株式市場に与える影響 目先は銀行株にプラス、不動産株にマイナスか 野村證券ストラテジストが解説 野村證券",
+    "id": "rss-ai-5d47c46e1ad6bb",
+    "title": "The best apps to make new friends right now",
+    "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+    "sourceName": "TechCrunch",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-13T20:00:00.000Z",
+    "category": "ai",
+    "keywords": [
+      "best",
+      "apps",
+      "friends",
+      "right"
+    ],
+    "bannerClass": "from-slate-800 to-slate-600",
+    "isNew": true,
+    "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+    "summaryJa": "BFF のような友達発見プラットフォームから Timeleft のようなイベントに焦点を当てたものまで、友情アプリのリストをまとめました。"
+  },
+  {
+    "id": "rss-ai-db01e34cb3b79f",
+    "title": "AIがコードを書く時代に、Rubyは必要か？ 人間は必要か？ まつもとゆきひろの答えは「イエス」",
+    "summary": "「Spinelのコードは、1行も書いていないんです」――Rubyの父 まつもとゆきひろ氏は、AIだけで新しいRuby処理系を作り上げた。AIがコードを書く時代に、Rubyは、そして人間は必要なのか。自らを「バイオコーディングの大家」と称するまつもと氏が示した、2つの答えとは。",
+    "sourceName": "ITmedia AI",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T20:00:00.000Z",
+    "category": "ai",
+    "keywords": [
+      "AIがコードを書く時代に",
+      "Rubyは必要か",
+      "人間は必要か",
+      "まつもとゆきひろの答えは「イエス」"
+    ],
+    "bannerClass": "from-sky-900 to-slate-800",
+    "isNew": true,
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news009.html"
+  },
+  {
+    "id": "rss-ai-26d6fc4166b493",
+    "title": "多重下請け構造は「10年持たない」 AIが破壊するSIerの序列とエンジニアの価値",
+    "summary": "AIは開発現場を変えるだけではなく、SIerの稼ぎ方も、エンジニアの価値も、IT業界の序列すら変える可能性がある。ITRの甲元宏明氏は多重下請け構造について「10年は持たない」と警告した。人月ビジネスにしがみつく企業はどうなるのか。2030年に向けた業界再編のシナリオを読み解く。",
+    "sourceName": "ITmedia AI",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-13T20:00:00.000Z",
+    "category": "ai",
+    "keywords": [
+      "多重下請け構造は「10年持たない」",
+      "AIが破壊するSIerの序列とエンジニアの価値"
+    ],
+    "bannerClass": "from-sky-900 to-slate-800",
+    "isNew": true,
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news007.html"
+  },
+  {
+    "id": "rss-banking-2ce7f029b03f2c",
+    "title": "金利上昇でもメガバンク株足踏み&地銀株高値パターン 日本株は一進一退後に上振れる傾向 野村證券ストラテジストが解説 - 野村證券",
+    "summary": "金利上昇でもメガバンク株足踏み&地銀株高値パターン 日本株は一進一退後に上振れる傾向 野村證券ストラテジストが解説 野村證券",
     "sourceName": "銀行業界ニュース",
     "sourceIcon": "🏦",
     "publishedAt": "2026-12-11T08:00:00.000Z",
     "category": "banking",
     "keywords": [
-      "日銀の利上げペースが株式市場に与える影響",
-      "目先は銀行株にプラス",
-      "不動産株にマイナスか",
+      "日本株は一進一退後に上振れる傾向",
       "野村證券ストラテジストが解説",
       "野村證券"
     ],
     "bannerClass": "from-indigo-950 to-slate-800",
     "isNew": false,
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwY0Q3T0lSemxfX1Y3MVZ6U0o5czNMVld1QW1hT2pjZ1hqYWw1M1pVRW9uN0x5dFNXRjl2SXVwcVB4bnZibGRCYkVVU0pWZ2xvRC16OGxKRHktRjdBajFZ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UallOd0h2ZVl0X1ZxMkhLUmtDaGVYM0UybzVCUUZPUTBnWmRvUV9Ya0Z6dGh5Y2tkUlZvaG5naTBOV3VqUFd1Vzg4dWV5UFBLV24wVXJDQmtyTFBfcXc4?oc=5",
     "sortBoost": 5
   },
   {
-    "id": "rss-banking-f30b499900d33d",
-    "title": "ＧＸ、ＡＩ産業支援で連携 北海道の２地銀と全２０信金 - 時事ドットコム",
-    "summary": "ＧＸ、ＡＩ産業支援で連携 北海道の２地銀と全２０信金 時事ドットコム",
-    "sourceName": "銀行業界ニュース",
-    "sourceIcon": "🏦",
-    "publishedAt": "2026-12-11T02:20:00.000Z",
-    "category": "banking",
+    "id": "rss-ai-147ee710fd9342",
+    "title": "Claude users’ biggest request is AI safety",
+    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "sourceName": "TechCrunch",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-13T19:33:17.000Z",
+    "category": "ai",
     "keywords": [
-      "ＧＸ",
-      "ＡＩ産業支援で連携",
-      "北海道の２地銀と全２０信金",
-      "時事ドットコム"
+      "Claude",
+      "users",
+      "biggest",
+      "request",
+      "safety"
     ],
-    "bannerClass": "from-indigo-950 to-slate-800",
-    "isNew": false,
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkT3Zrc2FpMjJBcHdFTmllUmtVOGtXckJvWUJmeUMwa1MwY3kyellCMHBJU1JsY2Z2SWRkZDh5X3h3OE14LVM5RHVGZ2RfVmkzMjU5d0VGM0hSOEs3SldRTXUwaw?oc=5",
-    "sortBoost": 5
+    "bannerClass": "from-slate-800 to-slate-600",
+    "isNew": true,
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "summaryJa": "Anthropic は、490,074 人のクロードとクロード コードのユーザーに、AI が彼らの生活にどのような影響を与えているか、そして彼らが会社に何を求めているかについて質問しました。"
+  },
+  {
+    "id": "rss-ai-b653e8db96ca94",
+    "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+    "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+    "sourceName": "TechCrunch",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-13T18:46:34.000Z",
+    "category": "ai",
+    "keywords": [
+      "quiet",
+      "outfit",
+      "helped",
+      "crack",
+      "open"
+    ],
+    "bannerClass": "from-slate-800 to-slate-600",
+    "isNew": true,
+    "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+    "summaryJa": "60人からなるDCグループがメガスピードの解明に協力したが、スタートアップのように同社を運営するそのリーダーは、チップ密輸問題は人々が認識しているよりもはるかに大きいと語る。"
+  },
+  {
+    "id": "rss-insurance-c832cb9db4759d",
+    "title": "Trump Signs Spending Bill to Avoid Shutdown; Extends Flood Insurance Program",
+    "summary": "President Donald Trump on Saturday signed a last-minute spending bill to avert a government shutdown. On Dec. 11 the Senate overwhelmingly voted in favor of the bill, which was earlier passed in the House of Representatives. Now, most government agencies, …",
+    "sourceName": "Insurance Journal",
+    "sourceIcon": "🛡️",
+    "publishedAt": "2026-12-13T17:57:07.000Z",
+    "category": "insurance",
+    "keywords": [
+      "Trump",
+      "Signs",
+      "Spending",
+      "Bill",
+      "Avoid"
+    ],
+    "bannerClass": "from-slate-800 via-slate-700 to-amber-900/90",
+    "isNew": true,
+    "url": "https://www.insurancejournal.com/news/national/2026/12/13/895622.htm",
+    "summaryJa": "ドナルド・トランプ大統領は土曜日、政府閉鎖を回避するために土壇場で支出法案に署名した。 12月11日、上院はこの法案に圧倒的多数で賛成票を投じ、先に下院で可決された。現在、ほとんどの政府機関は…"
+  },
+  {
+    "id": "rss-market-da064fff8f6374",
+    "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+    "summary": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
+    "sourceName": "CNBC",
+    "sourceIcon": "📈",
+    "publishedAt": "2026-12-13T17:39:45.000Z",
+    "category": "market",
+    "keywords": [
+      "Voters",
+      "concerned",
+      "corruption",
+      "Trump",
+      "admin"
+    ],
+    "bannerClass": "from-indigo-950 to-blue-800",
+    "isNew": true,
+    "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+    "summaryJa": "民主党は、大統領の前例のない大量の株式取引を含む、トランプ大統領とその家族の金融取引に焦点を当てている。"
+  },
+  {
+    "id": "rss-ai-4a6b048d4518ed",
+    "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+    "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+    "sourceName": "TechCrunch",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-13T17:05:00.000Z",
+    "category": "ai",
+    "keywords": [
+      "TechCrunch",
+      "Mobility",
+      "Rivian",
+      "big",
+      "autonomy"
+    ],
+    "bannerClass": "from-slate-800 to-slate-600",
+    "isNew": true,
+    "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+    "summaryJa": "TechCrunch Mobility へようこそ。未来の交通機関、そしてその中で AI がこれまで以上に重要な役割を果たしているハブです。"
+  },
+  {
+    "id": "rss-market-1ff2d24641ae4d",
+    "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+    "summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
+    "sourceName": "CNBC",
+    "sourceIcon": "📈",
+    "publishedAt": "2026-12-13T15:46:31.000Z",
+    "category": "market",
+    "keywords": [
+      "Anthropic",
+      "CEO",
+      "Amodei",
+      "technology",
+      "unpredictable"
+    ],
+    "bannerClass": "from-indigo-950 to-blue-800",
+    "isNew": true,
+    "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+    "summaryJa": "アンスロピックのダリオ・アモデイ最高経営責任者（CEO）は、ジェンセン・ファン氏やマーク・ザッカーバーグ氏のようなチップ業界やソフトウェア業界の人々はAIシステムの性質を理解していないと述べた。"
+  },
+  {
+    "id": "rss-housing-e67d03c647e6e3",
+    "title": "Why your 2027 business plan needs more granular housing data",
+    "summary": "HousingWire Data reveals how inventory, pricing and pending sales vary within a single metro and why those differences matter",
+    "sourceName": "HousingWire",
+    "sourceIcon": "🏘️",
+    "publishedAt": "2026-12-13T15:08:21.000Z",
+    "category": "housing",
+    "keywords": [
+      "2027",
+      "plan",
+      "needs",
+      "granular",
+      "housing"
+    ],
+    "bannerClass": "from-sky-950 to-cyan-950",
+    "isNew": true,
+    "url": "https://www.housingwire.com/articles/granular-housing-data-2027/"
   },
   {
     "id": "rss-insurance-0003bd2faf4d6f",
@@ -334,334 +1567,23 @@
     "sortBoost": 5
   },
   {
-    "id": "rss-insurance-2009252a5cd41d",
-    "title": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
-    "summary": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
-    "sourceName": "金融庁（新着情報）",
+    "id": "rss-banking-e371ce86806d43",
+    "title": "楽天銀行(株)【5838】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+    "summary": "楽天銀行(株)【5838】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+    "sourceName": "個別行ニュース",
     "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-13T10:45:43.092Z",
-    "category": "insurance",
+    "publishedAt": "2026-12-11T08:00:00.000Z",
+    "category": "banking",
     "keywords": [
-      "破綻金融機関の処理のため",
-      "理のために講じた措置の内",
-      "措置の内容等に関する報告",
-      "する報告について公表しま",
-      "公表しました。"
+      "楽天銀行(株)【5838】：株価",
+      "株式情報（夜間PTS含む）",
+      "Yahoo",
+      "ファイナンス"
     ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html"
-  },
-  {
-    "id": "rss-insurance-58d8626947e60b",
-    "title": "「海外に所在する無登録業者によるＦＸ取引等の勧誘にご注意ください！」について注意喚起文等を更新しました。",
-    "summary": "「海外に所在する無登録業者によるＦＸ取引等の勧誘にご注意ください！」について注意喚起文等を更新しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-13T10:45:43.092Z",
-    "category": "insurance",
-    "keywords": [
-      "「海外に所在する無登録業",
-      "無登録業者によるＦＸ取引",
-      "ＦＸ取引等の勧誘にご注意",
-      "にご注意ください！」につ",
-      "！」について注意喚起文等"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/ordinary/kanyu/20090731.html"
-  },
-  {
-    "id": "rss-insurance-d99c03983eed18",
-    "title": "その他,2027年版EDINETタクソノミについて公表しました。",
-    "summary": "その他,2027年版EDINETタクソノミについて公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-13T10:45:43.092Z",
-    "category": "insurance",
-    "keywords": [
-      "その他,2027年版ED",
-      "年版EDINETタクソノ",
-      "タクソノミについて公表し",
-      "て公表しました。"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/search/20261211.html"
-  },
-  {
-    "id": "rss-insurance-b6dfeb992bd9ee",
-    "title": "企業会計審議会総会 議事次第について公表しました。",
-    "summary": "企業会計審議会総会 議事次第について公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-13T10:45:43.092Z",
-    "category": "insurance",
-    "keywords": [
-      "企業会計審議会総会",
-      "議事次第について公表しました"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/singi/singi_kigyou/siryou/kaikei/20261211.html"
-  },
-  {
-    "id": "rss-insurance-7eaaa48674dc50",
-    "title": "「スルガ銀行アパマン問題の全面解決に向けて」について公表しました。",
-    "summary": "「スルガ銀行アパマン問題の全面解決に向けて」について公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-13T10:45:43.092Z",
-    "category": "insurance",
-    "keywords": [
-      "「スルガ銀行アパマン問題",
-      "マン問題の全面解決に向け",
-      "決に向けて」について公表",
-      "いて公表しました。"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261210.html"
-  },
-  {
-    "id": "rss-insurance-28a8a9636e7b05",
-    "title": "公開買付者との契約締結者による（株）アイロムグループ株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
-    "summary": "公開買付者との契約締結者による（株）アイロムグループ株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-13T10:45:43.092Z",
-    "category": "insurance",
-    "keywords": [
-      "公開買付者との契約締結者",
-      "約締結者による（株）アイ",
-      "株）アイロムグループ株式",
-      "ープ株式に係る内部者取引",
-      "部者取引に対する課徴金納"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-01.html"
-  },
-  {
-    "id": "rss-insurance-512378a8da1c40",
-    "title": "公開買付者との契約締結交渉者従業員による（株）永谷園ホールディングス株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
-    "summary": "公開買付者との契約締結交渉者従業員による（株）永谷園ホールディングス株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-13T10:45:43.092Z",
-    "category": "insurance",
-    "keywords": [
-      "公開買付者との契約締結交",
-      "約締結交渉者従業員による",
-      "員による（株）永谷園ホー",
-      "谷園ホールディングス株式",
-      "グス株式に係る内部者取引"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-03.html"
-  },
-  {
-    "id": "rss-insurance-9c582e212e1578",
-    "title": "東邦亜鉛（株）従業員による内部者取引に対する課徴金納付命令の決定について公表しました。",
-    "summary": "東邦亜鉛（株）従業員による内部者取引に対する課徴金納付命令の決定について公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-13T10:45:43.092Z",
-    "category": "insurance",
-    "keywords": [
-      "東邦亜鉛（株）従業員によ",
-      "業員による内部者取引に対",
-      "取引に対する課徴金納付命",
-      "金納付命令の決定について",
-      "について公表しました。"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-04.html"
-  },
-  {
-    "id": "rss-economy-04865ea1b24123",
-    "title": "飛鳥IIが一時漂流 怖かったと乗客",
-    "summary": "飛鳥IIが一時漂流 怖かったと乗客",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T10:34:29.000Z",
-    "category": "economy",
-    "keywords": [
-      "飛鳥IIが一時漂流",
-      "怖かったと乗客"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6606112?source=rss"
-  },
-  {
-    "id": "rss-economy-e6cac2be7c11c6",
-    "title": "南岸低気圧 九州南部と伊豆諸島で非常に激しい雨のおそれ",
-    "summary": "本州の南岸を進む前線を伴った低気圧の影響で、九州南部と奄美地方、それに伊豆諸島では14日にかけて局地的に非常に激しい雨が降るおそれがあります。土砂災害などに十分注意してください。",
-    "sourceName": "NHKニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T10:23:22.000Z",
-    "category": "economy",
-    "keywords": [
-      "南岸低気圧",
-      "九州南部と伊豆諸島で非常に激しい雨のおそれ"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90928"
-  },
-  {
-    "id": "rss-economy-242b0bf95676e8",
-    "title": "墜落 カメラに「人影らしきもの」",
-    "summary": "墜落 カメラに「人影らしきもの」",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T10:13:55.000Z",
-    "category": "economy",
-    "keywords": [
-      "墜落",
-      "カメラに「人影らしきもの」"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6606110?source=rss"
-  },
-  {
-    "id": "rss-economy-16f827f6ceaadf",
-    "title": "臨時国会延長 高市政権の先行きは",
-    "summary": "臨時国会延長 高市政権の先行きは",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T10:08:14.000Z",
-    "category": "economy",
-    "keywords": [
-      "臨時国会延長",
-      "高市政権の先行きは"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6606111?source=rss"
-  },
-  {
-    "id": "rss-economy-d836d30187c93f",
-    "title": "イスラエルで新政権への抗議集会 一部で混乱も",
-    "summary": "4年ぶりに政権が交代したイスラエルで新政権に抗議する集会が行われ、退任したばかりのネタニヤフ前首相は「ともにイスラエルを救おう」と呼びかけ、政権奪還を目指す姿勢を改めて強調しました。",
-    "sourceName": "NHKニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T09:46:16.000Z",
-    "category": "economy",
-    "keywords": [
-      "イスラエルで新政権への抗議集会",
-      "一部で混乱も"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90909"
-  },
-  {
-    "id": "rss-economy-41026ecd0d3a74",
-    "title": "事故で6人けが ひき逃げ疑い逮捕",
-    "summary": "事故で6人けが ひき逃げ疑い逮捕",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T09:33:39.000Z",
-    "category": "economy",
-    "keywords": [
-      "事故で6人けが",
-      "ひき逃げ疑い逮捕"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6606107?source=rss"
-  },
-  {
-    "id": "rss-economy-365c12129f3c39",
-    "title": "佐田岬沖 小型機墜落 水中カメラ調査「機内に人影らしきもの」",
-    "summary": "大分空港を離陸した小型機が愛媛県の佐田岬の沖合に墜落し、搭乗していた3人の行方が分からなくなっている事故で、小型機の運航会社が手配した水中カメラの調査で海中の機内に人影らしきものが映っていたと海上保安…",
-    "sourceName": "NHKニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T09:05:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "佐田岬沖",
-      "小型機墜落",
-      "水中カメラ調査「機内に人影らしきもの」"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90901"
-  },
-  {
-    "id": "rss-ai_theory-cf6b6ef74bd14d",
-    "title": "変形するにつれて硬化し続けるチタン合金を3Dプリンターで作製することに成功",
-    "summary": "チタンおよびその合金は軽量かつ丈夫であるため様々な分野で広く利用されている大変有用な金属ですが、加工が難しいという欠点がありました。香港科学技術大学(HKUST)の研究者たちにより開発された「変形するにつれて硬化し続けるチタン合金の3Dプリント技術」が、チタン合金の欠点を克服する可能性があります。 続きを読む...",
-    "sourceName": "GIGAZINE",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T09:00:00.000Z",
-    "category": "ai_theory",
-    "keywords": [
-      "変形するにつれて硬化し続",
-      "硬化し続けるチタン合金を",
-      "ン合金を3Dプリンターで",
-      "ンターで作製することに成",
-      "ことに成功"
-    ],
-    "bannerClass": "from-fuchsia-950 to-violet-900",
-    "isNew": true,
-    "url": "https://gigazine.net/news/20261213-3d-print-titanium-alloy/"
-  },
-  {
-    "id": "rss-economy-ee98e8aba74903",
-    "title": "相続人なき国庫帰属の財産1285億円 2年連続で1200億円超に",
-    "summary": "亡くなった人が残した財産のうち相続人がいないために国庫に納められた昨年度（2025年度）の金額が2年連続で1200億円を超えたことがわかりました。",
-    "sourceName": "NHKニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T08:49:47.000Z",
-    "category": "economy",
-    "keywords": [
-      "相続人なき国庫帰属の財産1285億円",
-      "2年連続で1200億円超に"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90787"
-  },
-  {
-    "id": "rss-ai_theory-0525555068f710",
-    "title": "前川恭子調教師がジーティーマイカで阪神JFを制しJRA女性調教師として初のGⅠ制覇を達成",
-    "summary": "2026年12月13日(日)に阪神競馬場で開催されたGⅠ・第78回阪神ジュベナイルフィリーズ(JF)を1枠1番・ジーティーマイカが制しました。調教師の前川恭子師はJRA初の女性調教師であり、「JRAの女性調教師として初のGⅠの制覇」の達成となりました。また、鞍上の松山弘平騎手にとってはJRA通算1500勝の区切りにもなりました。 続きを読む...",
-    "sourceName": "GIGAZINE",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T08:24:00.000Z",
-    "category": "ai_theory",
-    "keywords": [
-      "前川恭子調教師がジーティ",
-      "ジーティーマイカで阪神J",
-      "で阪神JFを制しJRA女",
-      "JRA女性調教師として初",
-      "として初のGⅠ制覇を達成"
-    ],
-    "bannerClass": "from-fuchsia-950 to-violet-900",
-    "isNew": true,
-    "url": "https://gigazine.net/news/20261213-kyoko-maekawa-wins-hanshin-jf/"
-  },
-  {
-    "id": "rss-economy-25d9ca0bfce8f6",
-    "title": "NYで中国系移民死亡 全米で抗議",
-    "summary": "NYで中国系移民死亡 全米で抗議",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T08:08:59.000Z",
-    "category": "economy",
-    "keywords": [
-      "NYで中国系移民死亡",
-      "全米で抗議"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6606095?source=rss"
+    "bannerClass": "from-slate-900 to-indigo-950",
+    "isNew": false,
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwWWwwaEhrME9lMFd0aTdjREsyWVhnU1RNd0wweXpLem9tRVpXV3RSQnhWZk5tak4yNVprVGJJczAxd1FrblFYUjN6OE1QX1BnWnc?oc=5",
+    "sortBoost": 4
   },
   {
     "id": "rss-banking-72940328c7697f",
@@ -681,40 +1603,6 @@
     "isNew": false,
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DTmNGNlhPdndpZXNxODNiMW10SkwxWWp1dHdtakROS0ZFVDM3WkYycENuazJfdUtKbGV1OVp4TWVJOHBYaFhfbWJyR0pBQWxvVENIb1Bn?oc=5",
     "sortBoost": 5
-  },
-  {
-    "id": "rss-economy-e378f73450ad42",
-    "title": "アメリカ中間選挙 下院は民主党 1990年以来の大勝で確定",
-    "summary": "先月行われたアメリカの中間選挙で、連邦議会下院のすべての議席が確定し、野党・民主党が1990年以来となる260議席を獲得しました。今後、トランプ政権への圧力を強める構えです。",
-    "sourceName": "NHKニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T07:14:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "アメリカ中間選挙",
-      "下院は民主党",
-      "1990年以来の大勝で確定"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90845"
-  },
-  {
-    "id": "rss-economy-5f64bd1de5db8a",
-    "title": "発表！ヤバい会社大賞2026､銅メダルはタイムズカー､銀メダルはあのメガバンク､圧巻の金メダルは…？ | ビジネス | 東洋経済オンライン",
-    "summary": "サイバー攻撃が相次ぎ､企業の情報漏洩が日常茶飯事となった現代､資産や個人情報は本当に守られているのでしょうか。情報漏洩､貸金庫窃盗､さらには公的資金の無駄遣い――ヤバい会社大賞2026をお届けします。",
-    "sourceName": "東洋経済オンライン",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T07:00:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "発表",
-      "ビジネス",
-      "東洋経済オンライン"
-    ],
-    "bannerClass": "from-green-950 to-emerald-900",
-    "isNew": true,
-    "url": "https://toyokeizai.net/articles/-/967211?utm_source=rss&utm_medium=http&utm_campaign=link_back"
   },
   {
     "id": "rss-economy-747cdf060e57df",
@@ -737,139 +1625,6 @@
     "summaryJa": "宮殿はアンドリュー元王子のビジネス関係者に関する情報を外国政府に伝えた。"
   },
   {
-    "id": "rss-market-e098a56657dc73",
-    "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
-    "summary": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
-    "sourceName": "CNBC",
-    "sourceIcon": "📈",
-    "publishedAt": "2026-12-13T06:00:01.000Z",
-    "category": "market",
-    "keywords": [
-      "weathered",
-      "takeover",
-      "talk",
-      "investors",
-      "want"
-    ],
-    "bannerClass": "from-indigo-950 to-blue-800",
-    "isNew": true,
-    "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
-    "summaryJa": "投資家はBPがイラン戦争で得た利益をどのように展開するかに注目しており、さらなる債務削減、成長への投資、自社株買い再開の可能性などを検討している。"
-  },
-  {
-    "id": "rss-market-7b072e9114d4e7",
-    "title": "Auto industry slump gives booming defense sector a hiring boost",
-    "summary": "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC.",
-    "sourceName": "CNBC",
-    "sourceIcon": "📈",
-    "publishedAt": "2026-12-13T06:00:01.000Z",
-    "category": "market",
-    "keywords": [
-      "Auto",
-      "industry",
-      "slump",
-      "gives",
-      "booming"
-    ],
-    "bannerClass": "from-indigo-950 to-blue-800",
-    "isNew": true,
-    "url": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
-    "summaryJa": "戦車変速機メーカーRENKの最高経営責任者（CEO）はCNBCに対し、ドイツの自動車不況が防衛企業の生産拡大を急ぐ中、熟練労働者の確保に役立っていると語った。"
-  },
-  {
-    "id": "rss-ai_theory-fb255390580e23",
-    "title": "Googleが「中国AI企業へのデータ提供疑惑」のデータラベリングスタートアップ・Mercorとの業務提携を一時停止",
-    "summary": "大手AI企業のGoogleが、AIの学習・評価用データを提供する「Mercor」との業務提携を一時停止したことが明らかになりました。この背景にはMercorが中国の主要AI研究所にもデータを販売しているという疑惑があります。 続きを読む...",
-    "sourceName": "GIGAZINE",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T06:00:00.000Z",
-    "category": "ai_theory",
-    "keywords": [
-      "Googleが「中国AI",
-      "中国AI企業へのデータ提",
-      "データ提供疑惑」のデータ",
-      "のデータラベリングスター",
-      "グスタートアップ・Mer"
-    ],
-    "bannerClass": "from-fuchsia-950 to-violet-900",
-    "isNew": true,
-    "url": "https://gigazine.net/news/20261213-google-paused-work-with-mercor/"
-  },
-  {
-    "id": "rss-banking-bdd063f9ab997e",
-    "title": "サグリ、京都市・三菱UFJ銀行らが進める「食の資源循環プロジェクト」に参画 - 日本農業新聞",
-    "summary": "サグリ、京都市・三菱UFJ銀行らが進める「食の資源循環プロジェクト」に参画 日本農業新聞",
-    "sourceName": "個別行ニュース",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-11T03:04:54.000Z",
-    "category": "banking",
-    "keywords": [
-      "サグリ",
-      "京都市",
-      "日本農業新聞"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": false,
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4ZDdMOTR3NTNYaW5YbHNFN1R1cURQQWNKRzkzZmk2bHBHOTBWVlM3QUJPMFk2LVNhZ0pjT0pCcjBsUHFoaC1wckNXRlhtWlRYaUtMZXI2UFZtQQ?oc=5",
-    "sortBoost": 4
-  },
-  {
-    "id": "rss-ai_theory-2aacb323170943",
-    "title": "無料でMicrosoft Exchangeの代替として使えるメールサーバー「Stalwart」、IMAP・JMAP・SMTP・CalDAV・CardDAV・WebDAVに対応しセルフホスト可能",
-    "summary": "オンプレミス版Microsoft Exchangeのサポート状況やクラウド移行への懸念から代替サーバーを探す際、既存のOutlookや共有予定表などの業務環境の維持が壁になります。そこでメール・予定・連絡先・ファイル共有を統合し、無料でExchangeの代替として使え、IMAP・JMAP・SMTP・CalDAV・CardDAV・WebDAVにも対応してセルフホストできるメールサーバーが「Stalwart」です。 続きを読む...",
-    "sourceName": "GIGAZINE",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T03:00:00.000Z",
-    "category": "ai_theory",
-    "keywords": [
-      "無料でMicrosoft",
-      "IMAP",
-      "JMAP",
-      "SMTP",
-      "CalDAV"
-    ],
-    "bannerClass": "from-fuchsia-950 to-violet-900",
-    "isNew": true,
-    "url": "https://gigazine.net/news/20261213-stalwart/"
-  },
-  {
-    "id": "rss-economy-037d5a973849fd",
-    "title": "110番に電話をかけて｢少林寺じゃー！｣と叫ぶだけ…大人には意味不明な《迷惑動画》が中学生を駆り立てるワケ | ライフ | 東洋経済オンライン",
-    "summary": "｢バズ｣を狙い､SNSの再生数や注目を集めたい子供たちが､交番への迷惑行為を動画撮影し投稿する――今やその映像は模倣と拡散を呼び､大人には理解しがたい過激な流行となっています。なぜSNSは子供の行動…",
-    "sourceName": "東洋経済オンライン",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T03:00:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "110番に電話をかけて｢少林寺じゃー",
-      "｣と叫ぶだけ",
-      "ライフ",
-      "東洋経済オンライン"
-    ],
-    "bannerClass": "from-green-950 to-emerald-900",
-    "isNew": true,
-    "url": "https://toyokeizai.net/articles/-/966799?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-  },
-  {
-    "id": "rss-economy-15eb001433551e",
-    "title": "セールスフォースの四半期売上高が1.8兆円に拡大 スラックは協業ツールから｢エージェントのインフラ｣へ | 政治・経済・投資 | 東洋経済オンライン",
-    "summary": "セールスフォースが12月2日、2026年8〜10月期の決算を発表。売上高は116億ドル（前年比13%増、約1.8兆円）で、四半期として初めて110億ドルを超えました。売上高、cRPO（今後12カ月以…",
-    "sourceName": "東洋経済オンライン",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T02:30:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "セールスフォースの四半期売上高が1.8兆円に拡大",
-      "政治",
-      "経済",
-      "投資",
-      "東洋経済オンライン"
-    ],
-    "bannerClass": "from-green-950 to-emerald-900",
-    "isNew": true,
-    "url": "https://toyokeizai.net/articles/-/966923?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-  },
-  {
     "id": "rss-economy-92367cd45d189f",
     "title": "How to keep your parcels safe from thieves ahead of Christmas",
     "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
@@ -888,43 +1643,6 @@
     "isNew": true,
     "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
     "summaryJa": "専門家が、玄関先での小包の盗難を防ぐ方法と、小包が盗まれた場合の対処法についてのヒントを共有します。"
-  },
-  {
-    "id": "rss-ai_theory-e3686b87d555d7",
-    "title": "「自転車に乗って移動する人は認知症になる可能性が低い」という研究結果",
-    "summary": "自転車移動は日常的に無理なく行える運動のひとつであり、「健康のためにバスや電車ではなく自転車で通勤・通学している」という人もいるはず。約48万人の被験者を13年間追跡した研究では、「自転車に乗って移動する人は認知症になる可能性が低い」という結果が示されています。 続きを読む...",
-    "sourceName": "GIGAZINE",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T01:00:00.000Z",
-    "category": "ai_theory",
-    "keywords": [
-      "「自転車に乗って移動する",
-      "移動する人は認知症になる",
-      "症になる可能性が低い」と",
-      "低い」という研究結果",
-      "結果"
-    ],
-    "bannerClass": "from-fuchsia-950 to-violet-900",
-    "isNew": true,
-    "url": "https://gigazine.net/news/20261213-cycling-linked-lower-risk-dementia/"
-  },
-  {
-    "id": "rss-economy-e96ff4fe9db15d",
-    "title": "豊臣秀長が52歳で死ななければ｢朝鮮出兵｣｢秀次事件｣はどうなっていたか？《豊臣家の良心の死》が変えた日本の未来 | キャリア・教育 | 東洋経済オンライン",
-    "summary": "連載｢秀吉を天下人にした男､豊臣秀長の実像｣の最終回となる第52回は､もしも秀長が秀吉より長生きしていたならば､どんな未来があり得たか。真山知幸氏が解説します。",
-    "sourceName": "東洋経済オンライン",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T01:00:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "《豊臣家の良心の死》が変えた日本の未来",
-      "キャリア",
-      "教育",
-      "東洋経済オンライン"
-    ],
-    "bannerClass": "from-green-950 to-emerald-900",
-    "isNew": true,
-    "url": "https://toyokeizai.net/articles/-/966949?utm_source=rss&utm_medium=http&utm_campaign=link_back"
   },
   {
     "id": "rss-economy-db0148a0d52be3",
@@ -947,40 +1665,6 @@
     "summaryJa": "マレーシア航空の旅客機は 2014 年に消息を絶ちました。たとえ残骸が今日発見されたとしても、何が起こったのかについて何かが分かるでしょうか?"
   },
   {
-    "id": "rss-economy-14c8d1d1bb376f",
-    "title": "｢新規客が増えない…｣と嘆く企業PRに朗報→中小企業の新規開拓は｢既存のお客様から｣と言い切れる奥深い理由 | ライフ | 東洋経済オンライン",
-    "summary": "新規顧客開拓だけが成長戦略だと思い込んでいませんか？ 実は既存顧客に改めて価値を伝えることで､大きなビジネスチャンスが生まれます。畳業界の取り組みを例に､PRのプロが､ブランドを育てる｢言葉の力｣を…",
-    "sourceName": "東洋経済オンライン",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-13T00:00:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "｢新規客が増えない",
-      "ライフ",
-      "東洋経済オンライン"
-    ],
-    "bannerClass": "from-green-950 to-emerald-900",
-    "isNew": true,
-    "url": "https://toyokeizai.net/articles/-/964313?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-  },
-  {
-    "id": "rss-ai-d8d568b269383f",
-    "title": "退会者情報も、テスト環境の顧客データも狙われる AI時代に開発者が捨てるべき「安全神話」",
-    "summary": "退会した顧客の情報が残っている。本番データをテスト環境にコピーしている。開発現場では珍しくないこうした判断が、情報漏えいの被害を拡大させています。AIによる攻撃が効率化される今、「見つからない」「使わないから大丈夫」という発想は通用しません。相次ぐ情報漏えい事例から、開発者が見直すべき設計と実装の盲点を探ります。",
-    "sourceName": "ITmedia AI",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-12T23:00:00.000Z",
-    "category": "ai",
-    "keywords": [
-      "退会者情報も",
-      "テスト環境の顧客データも狙われる",
-      "AI時代に開発者が捨てるべき「安全神話」"
-    ],
-    "bannerClass": "from-sky-900 to-slate-800",
-    "isNew": true,
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/13/news004.html"
-  },
-  {
     "id": "rss-housing-5f7d5edb8c01bc",
     "title": "Did a small decline in rates really push housing demand higher last week?",
     "summary": "Weekly pending home sales data hit a three-year high, but take that data in context",
@@ -998,46 +1682,6 @@
     "bannerClass": "from-sky-950 to-cyan-950",
     "isNew": true,
     "url": "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/"
-  },
-  {
-    "id": "rss-ai-98d7f9046c5e9d",
-    "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-    "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
-    "sourceName": "TechCrunch",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-12T22:10:44.000Z",
-    "category": "ai",
-    "keywords": [
-      "Brooklyn",
-      "Pioneer",
-      "Works",
-      "deeply",
-      "sorry"
-    ],
-    "bannerClass": "from-slate-800 to-slate-600",
-    "isNew": true,
-    "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
-    "summaryJa": "Pioneer Works は、Palantir のホリデー パーティーを主催したことによる影響への対処を続けています。"
-  },
-  {
-    "id": "rss-market-64b0bb31fce7a3",
-    "title": "Trump signs funding bill to avoid government shutdown",
-    "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
-    "sourceName": "CNBC",
-    "sourceIcon": "📈",
-    "publishedAt": "2026-12-12T22:01:53.000Z",
-    "category": "market",
-    "keywords": [
-      "Trump",
-      "signs",
-      "funding",
-      "bill",
-      "avoid"
-    ],
-    "bannerClass": "from-indigo-950 to-blue-800",
-    "isNew": true,
-    "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-    "summaryJa": "ドナルド・トランプ大統領は、3月中旬まで多くの政府機関に資金を提供する応急措置に署名した。"
   },
   {
     "id": "rss-housing-1568105737d359",
@@ -1074,295 +1718,6 @@
     "isNew": false,
     "url": "https://www.housenews.jp/house/39083",
     "sortBoost": 4
-  },
-  {
-    "id": "rss-ai-448c1ad557ea83",
-    "title": "Google may have paused its work with data labeling startup Mercor",
-    "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-    "sourceName": "TechCrunch",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-12T20:50:56.000Z",
-    "category": "ai",
-    "keywords": [
-      "Google",
-      "paused",
-      "work",
-      "data",
-      "labeling"
-    ],
-    "bannerClass": "from-slate-800 to-slate-600",
-    "isNew": true,
-    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-    "summaryJa": "このニュースは表向き、メルコールの中国事業に関する告発とは無関係である。"
-  },
-  {
-    "id": "rss-banking-02753214e7d021",
-    "title": "横浜銀行、神奈川のＮＰＯ６団体に助成金 子どもや若者支援を後押し - カナロコ",
-    "summary": "横浜銀行、神奈川のＮＰＯ６団体に助成金 子どもや若者支援を後押し カナロコ",
-    "sourceName": "個別行ニュース",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-10T20:40:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "横浜銀行",
-      "神奈川のＮＰＯ６団体に助成金",
-      "子どもや若者支援を後押し",
-      "カナロコ"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": false,
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9adXlHYnZRaGxFQWt6Vy1BX1pLSmRfOFpfNGRid3B5U1pWLVd0MXNsOG12NFBJYWNjdmlUZngtQmwyRDN1RTdJSTZ0cHJ2OGlOal9sNnhTbFZqVFRPb0lpM3lNNkJxOTBY?oc=5",
-    "sortBoost": 4
-  },
-  {
-    "id": "rss-market-513e327c49b618",
-    "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-    "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
-    "sourceName": "CNBC",
-    "sourceIcon": "📈",
-    "publishedAt": "2026-12-12T20:28:14.000Z",
-    "category": "market",
-    "keywords": [
-      "Trump",
-      "expected",
-      "sign",
-      "Vietnam",
-      "trade"
-    ],
-    "bannerClass": "from-indigo-950 to-blue-800",
-    "isNew": true,
-    "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-    "summaryJa": "ドナルド・トランプ大統領は月曜日にフロリダで開催されるG20サミットでベトナムとの通商協定に署名する予定だ。"
-  },
-  {
-    "id": "rss-ai-1e4261bd29f863",
-    "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-    "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-    "sourceName": "TechCrunch",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-12T20:00:00.000Z",
-    "category": "ai",
-    "keywords": [
-      "Done",
-      "obsessing",
-      "Spotify",
-      "Wrapped",
-      "Meet"
-    ],
-    "bannerClass": "from-slate-800 to-slate-600",
-    "isNew": true,
-    "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-    "summaryJa": "Spotify Wrapped 2026 とその謎のオーディオ ツインに夢中になったら、チェックすべき他の模倣品を紹介します。"
-  },
-  {
-    "id": "rss-ai-d8100d9f3731ef",
-    "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-    "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
-    "sourceName": "TechCrunch",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-12T18:06:17.000Z",
-    "category": "ai",
-    "keywords": [
-      "Rivian",
-      "adventurous",
-      "spirit",
-      "survive",
-      "robotaxi"
-    ],
-    "bannerClass": "from-slate-800 to-slate-600",
-    "isNew": true,
-    "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
-    "summaryJa": "Rivian のアウトドア ブランドは、同社の新しい自動運転 Uber、D2 のアンチテーゼです。それがどのように進化するかは次のとおりです。"
-  },
-  {
-    "id": "rss-market-3f4388b9a43c50",
-    "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-    "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
-    "sourceName": "CNBC",
-    "sourceIcon": "📈",
-    "publishedAt": "2026-12-12T18:00:01.000Z",
-    "category": "market",
-    "keywords": [
-      "crawl",
-      "desk",
-      "situation",
-      "Janus",
-      "Henderson"
-    ],
-    "bannerClass": "from-indigo-950 to-blue-800",
-    "isNew": true,
-    "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-    "summaryJa": "ヤナス・ヘンダーソン・インベスターズのマイケル・コントポロス氏は、連邦準備制度理事会にジレンマが生じている可能性があると警告している。"
-  },
-  {
-    "id": "rss-ai-fc7346e1d133e0",
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-    "sourceName": "TechCrunch",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-12T18:00:00.000Z",
-    "category": "ai",
-    "keywords": [
-      "Ex-OpenAI",
-      "Anthropic",
-      "safety",
-      "insiders",
-      "turn"
-    ],
-    "bannerClass": "from-slate-800 to-slate-600",
-    "isNew": true,
-    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "summaryJa": "OpenAIとAnthropicの安全性の元従業員らは、研究所内の競争圧力がAIの安全性を確保する取り組みを弱体化させているとの懸念を理由に、最先端のAI開発を遅らせる法案の制定を求めている。"
-  },
-  {
-    "id": "rss-banking-69de02cae0df49",
-    "title": "三菱UFJなど銀行株の上値重い 米利上げ継続観測で買いも - 日本経済新聞",
-    "summary": "三菱UFJなど銀行株の上値重い 米利上げ継続観測で買いも 日本経済新聞",
-    "sourceName": "銀行業界ニュース",
-    "sourceIcon": "🏦",
-    "publishedAt": "2026-12-10T02:34:28.000Z",
-    "category": "banking",
-    "keywords": [
-      "三菱UFJなど銀行株の上値重い",
-      "米利上げ継続観測で買いも",
-      "日本経済新聞"
-    ],
-    "bannerClass": "from-indigo-950 to-slate-800",
-    "isNew": false,
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0V2VsQmczcVdITmE0MUlzTVNjRGFRdFVZSk1QcGRfNGR4UzFtS0owWEdkRkhxenpmaWRxdU1CcEJDVm1wdTZVNzJlYjFxM3llTl9jc2R4cFJiZ01Ga3YzamFhX19abEYtTFI5Vw?oc=5",
-    "sortBoost": 5
-  },
-  {
-    "id": "rss-insurance-a9a843e371db0a",
-    "title": "MS＆ADホールディングス、令和8年度「東京都スポーツ推進企業」の認定",
-    "summary": "三井住友海上あいおい生命は、このたび「令和8年度 東京都スポーツ推進企業」に認定された。 またMS＆ADホールディングスおよび三井住友海上は、令和7年度に認定を受け今年度も認定を継続し※1、さらに、あいおいニッセイ同和損 …",
-    "sourceName": "シンニチ保険WEB（業界ニュース）",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-10T01:27:09.000Z",
-    "category": "insurance",
-    "keywords": [
-      "MS＆ADホールディングス",
-      "令和8年度「東京都スポーツ推進企業」の認定"
-    ],
-    "bannerClass": "from-slate-800 to-blue-950",
-    "isNew": false,
-    "url": "https://www.shinnihon-ins.co.jp/industry-news/industry-news-20261210-7/",
-    "sortBoost": 5
-  },
-  {
-    "id": "rss-insurance-7693411125f8f7",
-    "title": "PGF生命、『おとなの親子』の生活調査2026を実施",
-    "summary": "PGF生命は、2026年10月8日（木）～10月13日（火）の6日間、70歳以上の実の親がいる40～69歳の男女を対象にしたインターネットリサーチ「『おとなの親子』の生活調査2026」（有効サンプル2,000名）を実施し …",
-    "sourceName": "シンニチ保険WEB（業界ニュース）",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-10T01:25:54.000Z",
-    "category": "insurance",
-    "keywords": [
-      "PGF生命",
-      "『おとなの親子』の生活調査2026を実施"
-    ],
-    "bannerClass": "from-slate-800 to-blue-950",
-    "isNew": false,
-    "url": "https://www.shinnihon-ins.co.jp/industry-news/industry-news-20261210-6/",
-    "sortBoost": 5
-  },
-  {
-    "id": "rss-insurance-7fa16a7d7d734a",
-    "title": "T＆Dフィナンシャル生命、土屋祐輝選手が第21回冬季デフリンピック競技大会日本選手団選出",
-    "summary": "T＆Dフィナンシャル生命は、一般社団法人日本ろう者サッカー協会とオフィシャルパートナー協定を締結している。 この度、同社所属の土屋祐輝選手がオーストリア（インスブルック）で開催される『第21回冬季デフリンピック競技大会』 …",
-    "sourceName": "シンニチ保険WEB（業界ニュース）",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-10T01:23:13.000Z",
-    "category": "insurance",
-    "keywords": [
-      "T＆Dフィナンシャル生命",
-      "ャル生命、土屋祐輝選手が",
-      "輝選手が第21回冬季デフ",
-      "冬季デフリンピック競技大",
-      "ク競技大会日本選手団選出"
-    ],
-    "bannerClass": "from-slate-800 to-blue-950",
-    "isNew": false,
-    "url": "https://www.shinnihon-ins.co.jp/industry-news/industry-news-20261210-5/",
-    "sortBoost": 5
-  },
-  {
-    "id": "rss-insurance-565a304c23271b",
-    "title": "太陽生命、「埼玉県」が発行する「埼玉県いきいきシニア債（ソーシャルボンド）」への投資を実施",
-    "summary": "太陽生命は、サステナブル投融資の一環として、埼玉県が発行する「埼玉県いきいきシニア債（ソーシャルボンド）」（以下「本債券」）の全額を購入した。 埼玉県は、後期高齢者の急速な増加が見込まれており、医療・介護ニーズの増大など …",
-    "sourceName": "シンニチ保険WEB（業界ニュース）",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-10T01:21:29.000Z",
-    "category": "insurance",
-    "keywords": [
-      "太陽生命、「埼玉県」が発",
-      "県」が発行する「埼玉県い",
-      "埼玉県いきいきシニア債（",
-      "ニア債（ソーシャルボンド",
-      "ルボンド）」への投資を実"
-    ],
-    "bannerClass": "from-slate-800 to-blue-950",
-    "isNew": false,
-    "url": "https://www.shinnihon-ins.co.jp/industry-news/industry-news-20261210-4/",
-    "sortBoost": 5
-  },
-  {
-    "id": "rss-insurance-d817c206a05a29",
-    "title": "朝日生命、緑のトラスト保全第1号地「見沼田圃周辺斜面林」にて環境保全活動を実施",
-    "summary": "朝日生命は、環境保全、特に生物多様性への貢献のため、環境省の「自然共生サイト※」に認定されている緑のトラスト保全第1号地「見沼田圃周辺斜面林」（埼玉県さいたま市）において、環境・生物多様性の保全活動を行った。 同社は、サ …",
-    "sourceName": "シンニチ保険WEB（業界ニュース）",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-10T01:19:48.000Z",
-    "category": "insurance",
-    "keywords": [
-      "朝日生命、緑のトラスト保",
-      "ラスト保全第1号地「見沼",
-      "地「見沼田圃周辺斜面林」",
-      "斜面林」にて環境保全活動",
-      "保全活動を実施"
-    ],
-    "bannerClass": "from-slate-800 to-blue-950",
-    "isNew": false,
-    "url": "https://www.shinnihon-ins.co.jp/industry-news/industry-news-20261210-3/",
-    "sortBoost": 5
-  },
-  {
-    "id": "rss-banking-a1de939f49fdbe",
-    "title": "みずほＦＧなど銀行株堅調、ＦＯＭＣ通過し一旦ショートカバーの流れ - 株探",
-    "summary": "みずほＦＧなど銀行株堅調、ＦＯＭＣ通過し一旦ショートカバーの流れ 株探",
-    "sourceName": "銀行業界ニュース",
-    "sourceIcon": "🏦",
-    "publishedAt": "2026-12-10T01:06:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "みずほＦＧなど銀行株堅調",
-      "ＦＯＭＣ通過し一旦ショートカバーの流れ",
-      "株探"
-    ],
-    "bannerClass": "from-indigo-950 to-slate-800",
-    "isNew": false,
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vSlJuSEJHMVpfdFNITWtLeVVtb25raTdxUnJJMFhiUVRYc0tUUlRuMVhhM3ZldXNuTGZHcXYtdWdfa2hLdkRCOF81d1NhaGhJVDJkSFhTR0VGc05UNXVDbA?oc=5",
-    "sortBoost": 5
-  },
-  {
-    "id": "rss-economy-d3d12ce9908fa3",
-    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-    "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-    "sourceName": "BBC Business",
-    "sourceIcon": "¥",
-    "publishedAt": "2026-12-12T11:14:55.000Z",
-    "category": "economy",
-    "keywords": [
-      "Ryanair",
-      "Jet2",
-      "hit",
-      "data",
-      "breach"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-    "summaryJa": "ライアンエアは、データ侵害は約50万人の乗客に及んだと発表したが、ジェット2は7万5000人の顧客が「限定的な個人データ」に影響を受けたと発表した"
   },
   {
     "id": "rss-housing-3a0f83c6bc1015",
@@ -1423,22 +1778,6 @@
     "sortBoost": 4
   },
   {
-    "id": "rss-ai-038cb4e9e576db",
-    "title": "「損保ジャパンはなぜ“脱COBOL”しなかった？」「チャッピーに聞く、ググるよりも知識が身に付く情報源とは」――温故知新のIT知識",
-    "summary": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
-    "sourceName": "ITmedia AI",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-11T23:00:00.000Z",
-    "category": "ai",
-    "keywords": [
-      "「損保ジャパンはなぜ“脱COBOL”しなかった",
-      "」「チャッピーに聞く"
-    ],
-    "bannerClass": "from-sky-900 to-slate-800",
-    "isNew": true,
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/12/news006.html"
-  },
-  {
     "id": "rss-banking-f9267a4ce1e02a",
     "title": "American Banker discovered a cyberattack on Velera’s website",
     "summary": "Hundreds of pages on Velera's site targeted Juniper Payments and client portals. Velera says it has no evidence client data or portals were compromised.",
@@ -1454,7 +1793,7 @@
       "Velera"
     ],
     "bannerClass": "from-blue-950 to-indigo-900",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.americanbanker.com/news/american-banker-cyberattack-on-velera-website"
   },
   {
@@ -1473,28 +1812,8 @@
       "push"
     ],
     "bannerClass": "from-blue-950 to-indigo-900",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.americanbanker.com/news/new-york-bank-makes-deal-to-push-further-upstate"
-  },
-  {
-    "id": "rss-economy-d37307f71a2ad6",
-    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-    "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-    "sourceName": "BBC Business",
-    "sourceIcon": "¥",
-    "publishedAt": "2026-12-11T21:49:15.000Z",
-    "category": "economy",
-    "keywords": [
-      "Jensen",
-      "Huang",
-      "unsure",
-      "security",
-      "clearance"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-    "summaryJa": "Nvidia社長の米国議員への証言により、国家安全保障問題に対する同社長のアプローチに対するさらなる疑問が生じている。"
   },
   {
     "id": "rss-banking-f2f3133af4a3a6",
@@ -1512,7 +1831,7 @@
       "servicers"
     ],
     "bannerClass": "from-blue-950 to-indigo-900",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.americanbanker.com/news/final-reg-x-rule-frees-servicers-but-clashes-with-state-laws"
   },
   {
@@ -1531,7 +1850,7 @@
       "hikes"
     ],
     "bannerClass": "from-blue-950 to-indigo-900",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.americanbanker.com/news/cook-fed-still-needs-two-or-three-hikes-to-curb-inflation"
   },
   {
@@ -1549,7 +1868,7 @@
       "HECMs"
     ],
     "bannerClass": "from-sky-950 to-cyan-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.housingwire.com/articles/shutdown-fha-hecm-endorsements/"
   },
   {
@@ -1568,7 +1887,7 @@
       "Beginnings"
     ],
     "bannerClass": "from-sky-950 to-cyan-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.housingwire.com/articles/brands-integra-acquires-new-beginnings/"
   },
   {
@@ -1587,7 +1906,7 @@
       "didn"
     ],
     "bannerClass": "from-blue-950 to-indigo-900",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.americanbanker.com/news/fed-s-waller-says-trump-email-didn-t-change-rate-outlook"
   },
   {
@@ -1606,7 +1925,7 @@
       "Security"
     ],
     "bannerClass": "from-sky-950 to-cyan-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.housingwire.com/articles/social-security-secured-improved-act-merkley-high-earner-taxes/"
   },
   {
@@ -1625,7 +1944,7 @@
       "agricultural"
     ],
     "bannerClass": "from-blue-950 to-indigo-900",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.americanbanker.com/news/aba-appoints-horder-svp-for-agricultural-and-rural-banking"
   },
   {
@@ -1644,27 +1963,8 @@
       "pipeline"
     ],
     "bannerClass": "from-sky-950 to-cyan-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.housingwire.com/articles/rebuild-real-estate-pipeline-slow-market/"
-  },
-  {
-    "id": "rss-housing-902ed45e0e54d2",
-    "title": "Quality over quantity: Brokerages raise the bar on agent production",
-    "summary": "Firms cite projections under 3.7 million existing home sales in 2027 as they shift to productivity and training",
-    "sourceName": "HousingWire",
-    "sourceIcon": "🏘️",
-    "publishedAt": "2026-12-11T20:14:51.000Z",
-    "category": "housing",
-    "keywords": [
-      "Quality",
-      "quantity",
-      "Brokerages",
-      "raise",
-      "bar"
-    ],
-    "bannerClass": "from-sky-950 to-cyan-950",
-    "isNew": true,
-    "url": "https://www.housingwire.com/articles/minimum-agent-production-standards/"
   },
   {
     "id": "rss-housing-45d3929d9c6761",
@@ -1682,7 +1982,7 @@
       "Head"
     ],
     "bannerClass": "from-teal-950 to-cyan-900",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.mortgagenewsdaily.com/news/12112026-existing-home-sales-nar-inventory-prices-appr",
     "summaryJa": "中古住宅販売は11月にさらに大幅に後退し、2010年7月以来の年率換算で最低のペースに落ち込んだ。価格も2か月連続で前年同月比マイナス圏に陥ったものの、減少幅は依然として緩やかだ。 National Association of REALTORS® (NAR) は、前月比 6.2% 減、前年比 14.7% 減と報告し、季節調整後の年間販売率はわずか 349 万件となりました。 １０月の数字は３７２万人に修正された。在庫は年間ベースで逆方向に推移し（これは販売が減少している場合によくあることです）、住宅在庫の合計は150万戸に達しました。"
   },
@@ -1702,14 +2002,14 @@
       "Refinance"
     ],
     "bannerClass": "from-teal-950 to-cyan-900",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.mortgagenewsdaily.com/news/12112026-mortgage-applications-mba",
     "summaryJa": "先週の住宅ローン申請件数は、借り換え活動の回復が購入需要のさらなる減少によって相殺され、若干減少した。住宅ローン銀行協会 (MBA) は、2026 年 12 月 4 日までの週の総申請量が 0.8% 減少したと報告しました。借り換え申請は前週から 8% 増加し、前回のレポートで失われた分の一部を取り戻しました。それでもなお、借り換え指数は依然として前年の水準を 58% 下回っています。購入申し込みは逆に動き、前年同週と比べて4％減、18％減となった。 MBAのジョエル・カン氏は、今週中に住宅ローン金利が上昇したと指摘した。"
   },
   {
     "id": "rss-banking-09548cc2baf6ef",
     "title": "Goldman Sachs hits $750B sustainable finance goal early",
-    "summary": "The bank exceeded the 2030 financing goal focused on the climate transition and supporting underserved communities by roughly $10 billion, according to its latest sustainability report.",
+    "summary": "The bank has facilitated roughly $760 billion toward the climate transition and supporting underserved communities, according to a sustainability report issued Thursday.",
     "sourceName": "Banking Dive",
     "sourceIcon": "🏛️",
     "publishedAt": "2026-12-11T17:36:00.000Z",
@@ -1722,7 +2022,7 @@
       "sustainable"
     ],
     "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.bankingdive.com/news/goldman-sachs-hits-750-billion-sustainable-finance-goal-early/877115/"
   },
   {
@@ -1741,7 +2041,7 @@
       "finalizes"
     ],
     "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.bankingdive.com/news/fdic-budget-staff-cuts-stablecoin-hill-consolidation-large-bank-supervision/877109/"
   },
   {
@@ -1760,7 +2060,7 @@
       "warrant"
     ],
     "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.bankingdive.com/news/banking-cannabis-doesnt-always-warrant-a-sar-fincen-says/877112/"
   },
   {
@@ -1779,7 +2079,7 @@
       "2026-2"
     ],
     "bannerClass": "from-violet-950 via-purple-900 to-indigo-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.artemis.bm/news/td-insurance-secures-c200m-mmifs-re-2026-2-per-occurrence-catastrophe-bond/?utm_source=rss&utm_medium=rss&utm_campaign=td-insurance-secures-c200m-mmifs-re-2026-2-per-occurrence-catastrophe-bond",
     "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示しないでください。そうでない場合は、侵害が発生します。カナダの金融サービスグル​​ープTD銀行の一部であるTD保険は現在、最新の災害債券スポンサーシップの価格設定と最終決定を行っており、MMIFS Re Ltd.（シリーズ2026-2）の発行により資本市場から目標の2億カナダドルの発生ごとの再保険を確保することに成功したことが本紙の報道で判明した。これは、3 番目で現在最大の災害債券でもあります […] TD 保険、2 億カナダドルを確保 MMIFS Re 2026-2 発生ごとの災害債券の発行元: www.Artemis.bm 災害債券取引ディレクトリ"
   },
@@ -1799,7 +2099,7 @@
       "Illinois"
     ],
     "bannerClass": "from-slate-800 via-slate-700 to-amber-900/90",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.insurancejournal.com/news/midwest/2026/12/11/895576.htm",
     "summaryJa": "AMベストは、長期発行体信用格付け（長期ICR）の見通しを安定からプラスに修正し、独立系相互火災保険の財務体力格付け（FSR）がB++（良好）、長期ICRが「bbb」（良好）であることを確認した。"
   },
@@ -1819,7 +2119,7 @@
       "Alleging"
     ],
     "bannerClass": "from-slate-800 via-slate-700 to-amber-900/90",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.insurancejournal.com/news/midwest/2026/12/11/895573.htm",
     "summaryJa": "ミズーリ州司法長官は水曜日、世界最大手の肥料生産会社数社を告訴し、これらの肥料生産会社が価格を固定し、食料価格の高騰につながっている計画で農家から搾取するカルテルとして機能していると主張した。連邦政府は…"
   },
@@ -1839,49 +2139,9 @@
       "Hurt"
     ],
     "bannerClass": "from-slate-800 via-slate-700 to-amber-900/90",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.insurancejournal.com/news/southcentral/2026/12/11/895568.htm",
-    "summaryJa": "先月、テキサスに青い波が押し寄せたとき、デントンに本拠を置くTHC飲料メーカー、ワイルド・リバイバル社の創設者兼共同所有者であるマイク・ウィリアムズ氏は楽観的だと感じた。ウィリアムズ氏とヘンプ業界の他の人々は、州の新たな方針を期待していました…"
-  },
-  {
-    "id": "rss-insurance-7325e73fbb40c6",
-    "title": "Most Data Centers Planned for Texas Don’t Yet Have Customers",
-    "summary": "Two-thirds of the data-center projects seeking to hook up to Texas’ power supplies don’t yet have a customer, according to the state’s grid operator, highlighting the uncertainty over the pace of the AI buildout. Of the 429 facilities seeking a …",
-    "sourceName": "Insurance Journal",
-    "sourceIcon": "🛡️",
-    "publishedAt": "2026-12-11T16:11:23.000Z",
-    "category": "insurance",
-    "keywords": [
-      "Data",
-      "Centers",
-      "Planned",
-      "Texas",
-      "Don"
-    ],
-    "bannerClass": "from-slate-800 via-slate-700 to-amber-900/90",
-    "isNew": true,
-    "url": "https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm",
-    "summaryJa": "テキサス州の送電事業者によると、テキサス州の電力供給に接続しようとしているデータセンタープロジェクトの3分の2にはまだ顧客がいないということで、AI構築のペースの不確実性が浮き彫りになっている。募集中の429施設のうち…"
-  },
-  {
-    "id": "rss-insurance-d8ca8efd19db26",
-    "title": "People Moves: HCI Group Names Cerio, McKenzie to Executive Spots",
-    "summary": "Tampa-based HCI Group, which now includes four insurance companies, an Insurtech, a claims adjusting firm and a reinsurer, has named two well-known industry veterans to its leadership suite. Tim Cerio, who in January will step down as Citizens Property Insurance …",
-    "sourceName": "Insurance Journal",
-    "sourceIcon": "🛡️",
-    "publishedAt": "2026-12-11T16:01:53.000Z",
-    "category": "insurance",
-    "keywords": [
-      "People",
-      "Moves",
-      "HCI",
-      "Group",
-      "Names"
-    ],
-    "bannerClass": "from-slate-800 via-slate-700 to-amber-900/90",
-    "isNew": true,
-    "url": "https://www.insurancejournal.com/news/southeast/2026/12/11/895560.htm",
-    "summaryJa": "タンパに本拠を置くHCIグループは現在、保険会社4社、インシュアテック、保険金請求調整会社、再保険会社1社を擁しており、業界の著名なベテラン2名を同社のリーダーシップスイートに任命した。ティム・セリオ氏は1月に市民財産保険を辞任する予定…"
+    "summaryJa": "先月テキサスに青い波が押し寄せたとき、デントンに本拠を置くTHC飲料メーカー、ワイルド・リバイバル社の創設者兼共同所有者であるマイク・ウィリアムズ氏は楽観的だと感じた。ウィリアムズ氏とヘンプ業界の他の人々は、州の新たな方針を期待していました…"
   },
   {
     "id": "rss-banking-20bf318a23a620",
@@ -1899,7 +2159,7 @@
       "FDIC"
     ],
     "bannerClass": "from-indigo-900 to-blue-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.finextra.com/newsarticle/48890/bnpl-provider-affirm-gets-fdic-approval-to-establish-a-bank?utm_medium=rssfinextra&utm_source=finextrafeed"
   },
   {
@@ -1918,7 +2178,7 @@
       "head"
     ],
     "bannerClass": "from-violet-950 via-purple-900 to-indigo-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.artemis.bm/news/ascot-promotes-third-party-capital-head-craigs-to-head-of-reinsurance-bermuda/?utm_source=rss&utm_medium=rss&utm_campaign=ascot-promotes-third-party-capital-head-craigs-to-head-of-reinsurance-bermuda",
     "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示しないでください。そうでない場合は、侵害が発生します。世界的な再・保険引受専門会社であるアスコット・グループは、第三者資本責任者のチャールズ・クレイグス氏をバミューダ再保険責任者に昇進させ、同氏は新たにアスコット・バミューダ・リミテッドの最高経営責任者に任命されたマイケル・ワトキンス氏の直属となる。クレイグス氏は新たな役職で、不動産を含むアスコットのバミューダ再保険事業を率いることになる[…] アスコット、第三者資本責任者のクレイグス氏をバミューダ再保険責任者に昇進"
   },
@@ -1938,7 +2198,7 @@
       "FDIC"
     ],
     "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.bankingdive.com/news/affirm-fdic-bank-charter-approval-nevada/877102/"
   },
   {
@@ -1957,7 +2217,7 @@
       "data"
     ],
     "bannerClass": "from-indigo-900 to-blue-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.finextra.com/newsarticle/48889/visa-picks-france-for-new-european-data-centre?utm_medium=rssfinextra&utm_source=finextrafeed"
   },
   {
@@ -1993,7 +2253,7 @@
       "100m"
     ],
     "bannerClass": "from-violet-950 via-purple-900 to-indigo-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.artemis.bm/news/pelagos-insurance-capital-targets-100m-herbie-re-2027-1-catastrophe-bond/?utm_source=rss&utm_medium=rss&utm_campaign=pelagos-insurance-capital-targets-100m-herbie-re-2027-1-catastrophe-bond",
     "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示しないでください。そうでない場合は、侵害が発生します。ペラゴス・インシュアランス・キャピタルは、ハービー・リー社（シリーズ2027-1）の提供による遡及再保険保護総額1億ドル以上を目標として、この一連の取引の9回目の発行を後援するために大惨事債券市場に参入していることがアルテミスの情報で分かった。これは、ペラゴス・インシュアランス・キャピタル以来、ハービー再保険シリーズの最初の大災害債券です […] ペラゴス保険キャピタルは、1億ドルを目標としています ハービー再保険 2027-1 災害債券の発行元: www.Artemis.bm 災害債券取引ディレクトリ 当社の無料毎週メールニュース"
   },
@@ -2013,7 +2273,7 @@
       "gain"
     ],
     "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.bankingdive.com/news/citi-ally-charles-schwab-gain-value-ai-investments/877063/"
   },
   {
@@ -2032,7 +2292,7 @@
       "Find"
     ],
     "bannerClass": "from-slate-800 to-cyan-900",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.redfin.com/news/we-studied-how-homebuyers-and-sellers-actually-find-each-other/"
   },
   {
@@ -2051,7 +2311,7 @@
       "stablecoins"
     ],
     "bannerClass": "from-indigo-900 to-blue-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.finextra.com/newsarticle/48888/mesh-buys-aurex-to-connect-stablecoins-and-pix-in-brazil?utm_medium=rssfinextra&utm_source=finextrafeed"
   },
   {
@@ -2070,7 +2330,7 @@
       "Sellers"
     ],
     "bannerClass": "from-slate-800 to-cyan-900",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.redfin.com/news/white-paper-buyer-seller-match/"
   },
   {
@@ -2089,7 +2349,7 @@
       "site"
     ],
     "bannerClass": "from-indigo-900 to-blue-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.finextra.com/newsarticle/48887/reserve-bank-of-new-zealand-takes-site-offline-to-fix-potential-vulnerabilities?utm_medium=rssfinextra&utm_source=finextrafeed"
   },
   {
@@ -2108,7 +2368,7 @@
       "bond"
     ],
     "bannerClass": "from-violet-950 via-purple-900 to-indigo-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.artemis.bm/news/hiscox-targets-its-largest-cat-bond-sponsorship-yet-with-425m-ocelot-re-2027-1/?utm_source=rss&utm_medium=rss&utm_campaign=hiscox-targets-its-largest-cat-bond-sponsorship-yet-with-425m-ocelot-re-2027-1",
     "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示しないでください。そうでない場合は、侵害が発生します。 Hiscox Group は大災害債券市場に復帰し、これまでで最大となる大惨事債券のスポンサーを目指しており、オセロット Re Ltd. (シリーズ 2027-1) 発行の当初目標は 4 億 2,500 万ドルで、頻度と大規模な単一業界の損失イベントの両方に広範なピークリスクの遡及を提供するように設計されています。発行者: www.Artemis.bm 災害債券取引ディレクトリは、こちらの無料の週刊電子メール ニュースレターでご確認いただけます。"
   },
@@ -2128,7 +2388,7 @@
       "prioritize"
     ],
     "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.bankingdive.com/news/jpmorgan-wells-fargo-bofa-capital-one-cyber-defenses-spending-ai/877049/"
   },
   {
@@ -2147,7 +2407,7 @@
       "allocating"
     ],
     "bannerClass": "from-violet-950 via-purple-900 to-indigo-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.artemis.bm/news/florida-state-board-starts-allocating-to-lloyds-strategy-said-a-new-manager-relationship/?utm_source=rss&utm_medium=rss&utm_campaign=florida-state-board-starts-allocating-to-lloyds-strategy-said-a-new-manager-relationship",
     "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示しないでください。そうでない場合は、侵害が発生します。保険関連証券とフロリダ退職制度年金制度の再保険に投資しているフロリダ州管理委員会は、今四半期に予想されるロイズ市場投資戦略への配分を開始したようで、これは新たな管理者関係であると言われている。以前、私たちはフロリダ州管理委員会と[…]フロリダ州委員会がロイズの戦略に割り当てを開始し、新しいマネージャー関係が次のサイトで公開されたと報告しました: www.Artemis.bm 災害債券取引"
   },
@@ -2167,7 +2427,7 @@
       "bank"
     ],
     "bannerClass": "from-indigo-900 to-blue-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.retailbankerinternational.com/comment/new-technology-same-manual-work-where-bank-efficiency-lost/"
   },
   {
@@ -2186,7 +2446,7 @@
       "capital"
     ],
     "bannerClass": "from-indigo-900 to-blue-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.retailbankerinternational.com/news/us-banks-capital-relief-rules/"
   },
   {
@@ -2205,7 +2465,7 @@
       "digital"
     ],
     "bannerClass": "from-indigo-900 to-blue-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.retailbankerinternational.com/news/mambu-trustfull-digital-risk-banking/"
   },
   {
@@ -2249,113 +2509,6 @@
     "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示しないでください。そうでない場合は、侵害が発生します。アメリカン・ファミリー・ミューチュアル・インシュアランス・カンパニー（AmFam）は、フォー・レイクス・リ・リミテッド（シリーズ2026-1）の新規キャット債発行により、目標の2億7,500万ドルの多重危険米国大災害再保険保護を確保し、現在、3つのトランシェ債すべての価格が引き下げガイダンスの下限に設定されているとアルテミス氏は理解している。この価格設定は、大惨事への訪問が再び成功したことを示している […] AmFam、フォー・レイクス再発行 2026-1 キャット債券 2 億 7,500 万ドルをローエンドの価格設定で確保 発行元: www.Artemis.bm 大惨事債券取引ディレクトリ 当社の無料週刊電子メール"
   },
   {
-    "id": "rss-ai-a06e194ef5da66",
-    "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
-    "summary": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。",
-    "sourceName": "ITmedia AI",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-11T09:00:00.000Z",
-    "category": "ai",
-    "keywords": [
-      "日本含め提供開始",
-      "仕事のやり方はどう変わる"
-    ],
-    "bannerClass": "from-sky-900 to-slate-800",
-    "isNew": false,
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html"
-  },
-  {
-    "id": "rss-ai-bb314de70d9c93",
-    "title": "アイリスオーヤマも悩んだ「無線LANがつながりにくい」問題 何を変えて解決した？",
-    "summary": "Web会議の利用拡大で、無線LANによる安定した通信の確保が課題となっていたアイリスオーヤマ。同社は全国24拠点の無線LANをどのように見直し、通信品質を改善したのか。",
-    "sourceName": "ITmedia AI",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-11T08:30:00.000Z",
-    "category": "ai",
-    "keywords": [
-      "アイリスオーヤマも悩んだ",
-      "も悩んだ「無線LANがつ",
-      "ANがつながりにくい」問",
-      "くい」問題何を変えて解決",
-      "えて解決した？"
-    ],
-    "bannerClass": "from-sky-900 to-slate-800",
-    "isNew": false,
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news040.html"
-  },
-  {
-    "id": "rss-insurance-ab284d43c10d43",
-    "title": "マンションは「立体長屋」か－リストラやサービス残業に見る言葉の力",
-    "summary": "■要旨 マンション、住宅ローン、クレーマー、サービス残業など、身近な言葉を例に、呼称が物事の印象や責任の所在の捉え方に及ぼす影響を考える。 リストラや人的資本経営を通じ、言葉に込められた評価や理念と実態との関係を考察する。戦時用語やジョージ・オーウェルの著作から、言葉と思考の関係にも触れる。 ■目次 1――はじめに 2――言葉が変える印象と判断－マンションと住宅ローン 3――言葉が変える問題の所在－クレーマーとサービス残業 4――経営用語に込められた価値判断－リストラと人的資本経営 5――現実を覆う言葉－戦時用語とオーウェルの『1984年』 6――おわりに－言葉を選び直す筆者はマンションに住んでいる。英語のmansionには大邸宅という意味がある⁠1が、筆者の住まいはとてもそう呼べる代物ではない。むしろ「立体長屋」と呼ぶ方が実態に即しているように思う。 マンションと立体長屋。同じ住まいを指しているのに、随分と印象が異なる。普段何気なく使う言葉にも、誰かの価値判断が紛れ込み、いつしか私たち自身の物事の見方になっていることがあるのではないか。ジョージ・オーウェルの作品にも触れながら、いくつかの事例を手掛かりに考えてみたい。 1 Oxford Advanced Learner's Dictionary, “mansion”の項（第１義及び第２義）。https://www.oxfordlearnersdictionaries.co.uk/definition/english/mansion。 2――言葉が変える印象と判断－マンションと住宅ローン もっとも、英国でも集合住宅の名称に複数形のMansionsが用いられてきた。19世紀後半、不動産業者が中上流階級に集合住宅を受け入れてもらうため、高級感を演出する目的で使い始めたという⁠2。 1949",
-    "sourceName": "ニッセイ基礎研（保険）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-11T07:17:16.000Z",
-    "category": "insurance",
-    "keywords": [
-      "マンションは「立体長屋」",
-      "体長屋」か－リストラやサ",
-      "トラやサービス残業に見る",
-      "業に見る言葉の力"
-    ],
-    "bannerClass": "from-teal-950 to-emerald-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87614?site=nli"
-  },
-  {
-    "id": "rss-insurance-ab284d43c10d43",
-    "title": "マンションは「立体長屋」か－リストラやサービス残業に見る言葉の力",
-    "summary": "■要旨 マンション、住宅ローン、クレーマー、サービス残業など、身近な言葉を例に、呼称が物事の印象や責任の所在の捉え方に及ぼす影響を考える。 リストラや人的資本経営を通じ、言葉に込められた評価や理念と実態との関係を考察する。戦時用語やジョージ・オーウェルの著作から、言葉と思考の関係にも触れる。 ■目次 1――はじめに 2――言葉が変える印象と判断－マンションと住宅ローン 3――言葉が変える問題の所在－クレーマーとサービス残業 4――経営用語に込められた価値判断－リストラと人的資本経営 5――現実を覆う言葉－戦時用語とオーウェルの『1984年』 6――おわりに－言葉を選び直す筆者はマンションに住んでいる。英語のmansionには大邸宅という意味がある⁠1が、筆者の住まいはとてもそう呼べる代物ではない。むしろ「立体長屋」と呼ぶ方が実態に即しているように思う。 マンションと立体長屋。同じ住まいを指しているのに、随分と印象が異なる。普段何気なく使う言葉にも、誰かの価値判断が紛れ込み、いつしか私たち自身の物事の見方になっていることがあるのではないか。ジョージ・オーウェルの作品にも触れながら、いくつかの事例を手掛かりに考えてみたい。 1 Oxford Advanced Learner's Dictionary, “mansion”の項（第１義及び第２義）。https://www.oxfordlearnersdictionaries.co.uk/definition/english/mansion。 2――言葉が変える印象と判断－マンションと住宅ローン もっとも、英国でも集合住宅の名称に複数形のMansionsが用いられてきた。19世紀後半、不動産業者が中上流階級に集合住宅を受け入れてもらうため、高級感を演出する目的で使い始めたという⁠2。 1949",
-    "sourceName": "ニッセイ基礎研（年金）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-11T07:17:16.000Z",
-    "category": "insurance",
-    "keywords": [
-      "マンションは「立体長屋」",
-      "体長屋」か－リストラやサ",
-      "トラやサービス残業に見る",
-      "業に見る言葉の力"
-    ],
-    "bannerClass": "from-cyan-950 to-teal-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87614?site=nli"
-  },
-  {
-    "id": "rss-insurance-ab284d43c10d43",
-    "title": "マンションは「立体長屋」か－リストラやサービス残業に見る言葉の力",
-    "summary": "■要旨 マンション、住宅ローン、クレーマー、サービス残業など、身近な言葉を例に、呼称が物事の印象や責任の所在の捉え方に及ぼす影響を考える。 リストラや人的資本経営を通じ、言葉に込められた評価や理念と実態との関係を考察する。戦時用語やジョージ・オーウェルの著作から、言葉と思考の関係にも触れる。 ■目次 1――はじめに 2――言葉が変える印象と判断－マンションと住宅ローン 3――言葉が変える問題の所在－クレーマーとサービス残業 4――経営用語に込められた価値判断－リストラと人的資本経営 5――現実を覆う言葉－戦時用語とオーウェルの『1984年』 6――おわりに－言葉を選び直す筆者はマンションに住んでいる。英語のmansionには大邸宅という意味がある⁠1が、筆者の住まいはとてもそう呼べる代物ではない。むしろ「立体長屋」と呼ぶ方が実態に即しているように思う。 マンションと立体長屋。同じ住まいを指しているのに、随分と印象が異なる。普段何気なく使う言葉にも、誰かの価値判断が紛れ込み、いつしか私たち自身の物事の見方になっていることがあるのではないか。ジョージ・オーウェルの作品にも触れながら、いくつかの事例を手掛かりに考えてみたい。 1 Oxford Advanced Learner's Dictionary, “mansion”の項（第１義及び第２義）。https://www.oxfordlearnersdictionaries.co.uk/definition/english/mansion。 2――言葉が変える印象と判断－マンションと住宅ローン もっとも、英国でも集合住宅の名称に複数形のMansionsが用いられてきた。19世紀後半、不動産業者が中上流階級に集合住宅を受け入れてもらうため、高級感を演出する目的で使い始めたという⁠2。 1949",
-    "sourceName": "ニッセイ基礎研（社会保障）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-11T07:17:16.000Z",
-    "category": "insurance",
-    "keywords": [
-      "マンションは「立体長屋」",
-      "体長屋」か－リストラやサ",
-      "トラやサービス残業に見る",
-      "業に見る言葉の力"
-    ],
-    "bannerClass": "from-emerald-950 to-green-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87614?site=nli"
-  },
-  {
-    "id": "rss-insurance-ab284d43c10d43",
-    "title": "マンションは「立体長屋」か－リストラやサービス残業に見る言葉の力",
-    "summary": "■要旨 マンション、住宅ローン、クレーマー、サービス残業など、身近な言葉を例に、呼称が物事の印象や責任の所在の捉え方に及ぼす影響を考える。 リストラや人的資本経営を通じ、言葉に込められた評価や理念と実態との関係を考察する。戦時用語やジョージ・オーウェルの著作から、言葉と思考の関係にも触れる。 ■目次 1――はじめに 2――言葉が変える印象と判断－マンションと住宅ローン 3――言葉が変える問題の所在－クレーマーとサービス残業 4――経営用語に込められた価値判断－リストラと人的資本経営 5――現実を覆う言葉－戦時用語とオーウェルの『1984年』 6――おわりに－言葉を選び直す筆者はマンションに住んでいる。英語のmansionには大邸宅という意味がある⁠1が、筆者の住まいはとてもそう呼べる代物ではない。むしろ「立体長屋」と呼ぶ方が実態に即しているように思う。 マンションと立体長屋。同じ住まいを指しているのに、随分と印象が異なる。普段何気なく使う言葉にも、誰かの価値判断が紛れ込み、いつしか私たち自身の物事の見方になっていることがあるのではないか。ジョージ・オーウェルの作品にも触れながら、いくつかの事例を手掛かりに考えてみたい。 1 Oxford Advanced Learner's Dictionary, “mansion”の項（第１義及び第２義）。https://www.oxfordlearnersdictionaries.co.uk/definition/english/mansion。 2――言葉が変える印象と判断－マンションと住宅ローン もっとも、英国でも集合住宅の名称に複数形のMansionsが用いられてきた。19世紀後半、不動産業者が中上流階級に集合住宅を受け入れてもらうため、高級感を演出する目的で使い始めたという⁠2。 1949",
-    "sourceName": "ニッセイ基礎研（金融・為替）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-11T07:17:16.000Z",
-    "category": "insurance",
-    "keywords": [
-      "マンションは「立体長屋」",
-      "体長屋」か－リストラやサ",
-      "トラやサービス残業に見る",
-      "業に見る言葉の力"
-    ],
-    "bannerClass": "from-blue-950 to-indigo-950",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87614?site=nli"
-  },
-  {
     "id": "rss-banking-da850895c984d6",
     "title": "三井住友信託銀行「5年ルール」など取りやめ 来年6月以降の新融資分から大手5行では初 - テレ朝NEWS",
     "summary": "三井住友信託銀行「5年ルール」など取りやめ 来年6月以降の新融資分から大手5行では初 テレ朝NEWS",
@@ -2374,42 +2527,23 @@
     "sortBoost": 4
   },
   {
-    "id": "rss-ai-dede7501896349",
-    "title": "富士通でもNTTデータでもない “180ランクごぼう抜き”したインターンで人気のIT企業は？",
-    "summary": "みん就が発表した2028年卒のインターンシップ人気企業ランキングでは、SIer各社の順位上昇が目立った。中でも前年の197位から17位へと180ランク急上昇した企業があったという。それはどこなのか。",
-    "sourceName": "ITmedia AI",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-11T04:00:00.000Z",
-    "category": "ai",
-    "keywords": [
-      "富士通でもNTTデータで",
-      "データでもない“180ラ",
-      "180ランクごぼう抜き”",
-      "う抜き”したインターンで",
-      "ターンで人気のIT企業は"
-    ],
-    "bannerClass": "from-sky-900 to-slate-800",
-    "isNew": false,
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news038.html"
-  },
-  {
-    "id": "rss-banking-29bdea671f7ba2",
-    "title": "Rogo raises $400m for financial services AI OS",
-    "summary": "Rogo has raised $400 million at a $3.75 billion valuation to build out its AI operating system for financial services.",
-    "sourceName": "Finextra",
-    "sourceIcon": "💳",
-    "publishedAt": "2026-12-11T00:01:00.000Z",
+    "id": "rss-banking-c0a1820abdabc6",
+    "title": "三菱UFJ銀行、エージェンティックコマース分野で7社協業 NTTデータなど - 日経クロステック",
+    "summary": "三菱UFJ銀行、エージェンティックコマース分野で7社協業 NTTデータなど 日経クロステック",
+    "sourceName": "個別行ニュース",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-09T01:00:00.000Z",
     "category": "banking",
     "keywords": [
-      "Rogo",
-      "raises",
-      "400m",
-      "financial",
-      "services"
+      "三菱UFJ銀行",
+      "エージェンティックコマース分野で7社協業",
+      "NTTデータなど",
+      "日経クロステック"
     ],
-    "bannerClass": "from-indigo-900 to-blue-950",
+    "bannerClass": "from-slate-900 to-indigo-950",
     "isNew": false,
-    "url": "https://www.finextra.com/newsarticle/48886/rogo-raises-400m-for-financial-services-ai-os?utm_medium=rssfinextra&utm_source=finextrafeed"
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ST3hwalNQOWR1Q2NqWi01SU9tT0dCQURYNEVaX3RqYXhSQmN5VC1zVzFjTXBzYXVabTRjeHBxQkgyN1VMWmhXMW5Ob2xES2UzM1VIT3Q1WUZiM0VRV1NkOS1DX01iaXc?oc=5",
+    "sortBoost": 4
   },
   {
     "id": "rss-banking-5939c71dcf1532",
@@ -2631,26 +2765,6 @@
     "bannerClass": "from-blue-950 to-indigo-950",
     "isNew": false,
     "url": "https://www.nli-research.co.jp/topics_detail1/id=87567?site=nli"
-  },
-  {
-    "id": "rss-banking-e318561818b8b9",
-    "title": "三菱UFJ銀行など5社、AIエージェントに購買と決済を任せるための認証・権限管理の仕組みを検証 - IT Leaders",
-    "summary": "三菱UFJ銀行など5社、AIエージェントに購買と決済を任せるための認証・権限管理の仕組みを検証 IT Leaders",
-    "sourceName": "個別行ニュース",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-08T05:30:01.000Z",
-    "category": "banking",
-    "keywords": [
-      "三菱UFJ銀行など5社",
-      "AIエージェントに購買と決済を任せるための認証",
-      "権限管理の仕組みを検証",
-      "IT",
-      "Leaders"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": false,
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ROXZhTnNEalhfdURETkg3bW1GdXZGeFBfVlNtX0dxd2FtT0RDZHdGVGp1cWZEbWVESTNRUjZLdHBBcGktdkxMWS1wMGhhOFI2dUhR?oc=5",
-    "sortBoost": 4
   },
   {
     "id": "rss-insurance-c1a7a50b3cd3dc",
@@ -2954,63 +3068,6 @@
     "url": "https://www.nli-research.co.jp/topics_detail1/id=87534?site=nli"
   },
   {
-    "id": "rss-insurance-33f7aa3ce5efaa",
-    "title": "米国経済の見通し－ＡＩ関連投資をけん引役に27年も底堅い成長を維持、28年は減速へ",
-    "summary": "■要旨 米国の26年7－9月期の実質ＧＤＰ成長率（前期比年率）は+4.3％と前期（+2.2％）から大幅に加速した。純輸出が成長率を大幅に押し下げたものの、個人消費やＡＩ関連を中心とする設備投資の伸びが加速するなど、民間国内最終需要は堅調を維持した。 米国経済はトランプ政権の高関税政策や中東情勢の緊迫化に伴うエネルギー価格の上昇にもかかわらず、ＡＩ関連投資や株高による富裕層消費を背景に底堅さを維持している。また、堅調な年末商戦が見込まれており、10－12月期も個人消費は底堅いとみられる。 27年以降は分割政府への移行に伴い拡張的な財政政策が制約されるものの、ＡＩ関連投資や個人消費が引き続き景気を下支えしよう。実質ＧＤＰ成長率（前年比）は26年が+2.5％、27年が+2.4％と底堅い成長を予想する。28年はＡＩ関連投資の伸び鈍化などから+2.0％に減速する見通しだ。 物価は関税やエネルギー価格上昇の影響が緩和することから、27年以降はインフレ率の低下を予想する。金融政策はＰＣＥ価格指数でみたインフレ率が目標の2％を上回る状況が続くほか、景気も底堅さを維持することから、ＦＲＢは26年12月に追加利上げを実施した後、27年中は政策金利を据え置くと予想する。28年は2回の利下げを見込む。 リスク要因として、ＡＩ関連投資の採算性悪化や電力供給制約などを背景とした投資の減速、株価の大幅な調整に伴う富裕層消費の減速が挙げられる。このほか、中東情勢の再緊迫化やトランプ政権の通商政策の先鋭化、分割政府下での政府閉鎖や債務上限問題などの財政リスクにも注意が必要だ。 ■目次 １．経済概況・見通し （経済概況）7－9月期の成長率は前期から大幅に加速、ＡＩ関連投資と個人消費が景気をけん引 （経済見通し）成長率（前年比）は26年見込みが+2.5％、27年が+2.4",
-    "sourceName": "ニッセイ基礎研（年金）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-09T06:18:42.000Z",
-    "category": "insurance",
-    "keywords": [
-      "米国経済の見通し－ＡＩ関",
-      "－ＡＩ関連投資をけん引役",
-      "けん引役に27年も底堅い",
-      "も底堅い成長を維持、28",
-      "持、28年は減速へ"
-    ],
-    "bannerClass": "from-cyan-950 to-teal-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87534?site=nli"
-  },
-  {
-    "id": "rss-insurance-33f7aa3ce5efaa",
-    "title": "米国経済の見通し－ＡＩ関連投資をけん引役に27年も底堅い成長を維持、28年は減速へ",
-    "summary": "■要旨 米国の26年7－9月期の実質ＧＤＰ成長率（前期比年率）は+4.3％と前期（+2.2％）から大幅に加速した。純輸出が成長率を大幅に押し下げたものの、個人消費やＡＩ関連を中心とする設備投資の伸びが加速するなど、民間国内最終需要は堅調を維持した。 米国経済はトランプ政権の高関税政策や中東情勢の緊迫化に伴うエネルギー価格の上昇にもかかわらず、ＡＩ関連投資や株高による富裕層消費を背景に底堅さを維持している。また、堅調な年末商戦が見込まれており、10－12月期も個人消費は底堅いとみられる。 27年以降は分割政府への移行に伴い拡張的な財政政策が制約されるものの、ＡＩ関連投資や個人消費が引き続き景気を下支えしよう。実質ＧＤＰ成長率（前年比）は26年が+2.5％、27年が+2.4％と底堅い成長を予想する。28年はＡＩ関連投資の伸び鈍化などから+2.0％に減速する見通しだ。 物価は関税やエネルギー価格上昇の影響が緩和することから、27年以降はインフレ率の低下を予想する。金融政策はＰＣＥ価格指数でみたインフレ率が目標の2％を上回る状況が続くほか、景気も底堅さを維持することから、ＦＲＢは26年12月に追加利上げを実施した後、27年中は政策金利を据え置くと予想する。28年は2回の利下げを見込む。 リスク要因として、ＡＩ関連投資の採算性悪化や電力供給制約などを背景とした投資の減速、株価の大幅な調整に伴う富裕層消費の減速が挙げられる。このほか、中東情勢の再緊迫化やトランプ政権の通商政策の先鋭化、分割政府下での政府閉鎖や債務上限問題などの財政リスクにも注意が必要だ。 ■目次 １．経済概況・見通し （経済概況）7－9月期の成長率は前期から大幅に加速、ＡＩ関連投資と個人消費が景気をけん引 （経済見通し）成長率（前年比）は26年見込みが+2.5％、27年が+2.4",
-    "sourceName": "ニッセイ基礎研（社会保障）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-09T06:18:42.000Z",
-    "category": "insurance",
-    "keywords": [
-      "米国経済の見通し－ＡＩ関",
-      "－ＡＩ関連投資をけん引役",
-      "けん引役に27年も底堅い",
-      "も底堅い成長を維持、28",
-      "持、28年は減速へ"
-    ],
-    "bannerClass": "from-emerald-950 to-green-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87534?site=nli"
-  },
-  {
-    "id": "rss-insurance-33f7aa3ce5efaa",
-    "title": "米国経済の見通し－ＡＩ関連投資をけん引役に27年も底堅い成長を維持、28年は減速へ",
-    "summary": "■要旨 米国の26年7－9月期の実質ＧＤＰ成長率（前期比年率）は+4.3％と前期（+2.2％）から大幅に加速した。純輸出が成長率を大幅に押し下げたものの、個人消費やＡＩ関連を中心とする設備投資の伸びが加速するなど、民間国内最終需要は堅調を維持した。 米国経済はトランプ政権の高関税政策や中東情勢の緊迫化に伴うエネルギー価格の上昇にもかかわらず、ＡＩ関連投資や株高による富裕層消費を背景に底堅さを維持している。また、堅調な年末商戦が見込まれており、10－12月期も個人消費は底堅いとみられる。 27年以降は分割政府への移行に伴い拡張的な財政政策が制約されるものの、ＡＩ関連投資や個人消費が引き続き景気を下支えしよう。実質ＧＤＰ成長率（前年比）は26年が+2.5％、27年が+2.4％と底堅い成長を予想する。28年はＡＩ関連投資の伸び鈍化などから+2.0％に減速する見通しだ。 物価は関税やエネルギー価格上昇の影響が緩和することから、27年以降はインフレ率の低下を予想する。金融政策はＰＣＥ価格指数でみたインフレ率が目標の2％を上回る状況が続くほか、景気も底堅さを維持することから、ＦＲＢは26年12月に追加利上げを実施した後、27年中は政策金利を据え置くと予想する。28年は2回の利下げを見込む。 リスク要因として、ＡＩ関連投資の採算性悪化や電力供給制約などを背景とした投資の減速、株価の大幅な調整に伴う富裕層消費の減速が挙げられる。このほか、中東情勢の再緊迫化やトランプ政権の通商政策の先鋭化、分割政府下での政府閉鎖や債務上限問題などの財政リスクにも注意が必要だ。 ■目次 １．経済概況・見通し （経済概況）7－9月期の成長率は前期から大幅に加速、ＡＩ関連投資と個人消費が景気をけん引 （経済見通し）成長率（前年比）は26年見込みが+2.5％、27年が+2.4",
-    "sourceName": "ニッセイ基礎研（金融・為替）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-09T06:18:42.000Z",
-    "category": "insurance",
-    "keywords": [
-      "米国経済の見通し－ＡＩ関",
-      "－ＡＩ関連投資をけん引役",
-      "けん引役に27年も底堅い",
-      "も底堅い成長を維持、28",
-      "持、28年は減速へ"
-    ],
-    "bannerClass": "from-blue-950 to-indigo-950",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87534?site=nli"
-  },
-  {
     "id": "rss-insurance-401890ebef0798",
     "title": "食をめぐる関係－食物網が教えてくれること",
     "summary": "■要旨 本稿では、食物網について基本構造から応用まで整理した。食物網は、栄養段階や相互作用の強さ、雑食性が絡み合う複雑なネットワークである。その複雑さは、キーストーン種や栄養カスケードを通じて生態系の安定性に影響を与える。また、攪乱、外来種の侵入、気候変動によって、食物網は絶えず再編されている。こうした知見は、キーストーン種の優先保全や、生態系ベースの資源管理、保護区設計などに応用されている。一方で、データ不足や相互作用の定量化の難しさから、正確なモデル化には課題も残る。環境DNAなどの新技術との組み合わせにより、今後さらなる理解の深化が期待される。 ■目次 1――はじめに 2――食物網の基本構造 1｜栄養段階と流れ 2｜相互作用の強さ 3｜雑食性とネットワークの複雑さ 3――食物網の安定性 1｜複雑さは安定性？ 2｜キーストーン種の役割 3｜捕食者の増減が引き起こす連鎖的な変化―栄養カスケード 4――食物網の動態と変化 1｜攪乱に対する食物網の反応 2｜在来種を脅かす外来種 3｜気候変動による影響 5――食物網研究の応用 1｜保全への応用 2｜生態系管理への応用 3｜モデル化の課題と展望 6――おわりに （私見） 私たちの身のまわりには、たくさんの生き物がいる。植物は光合成で栄養をつくる。その植物を虫や草食動物が食べる。そして、その虫や草食動物を、鳥や肉食動物が食べる。こうした「食べる・食べられる」の関係を、鎖のようにつなげたものが「食物連鎖」である。 でも、実際の自然の中では、一つの生き物が一種類の生き物だけを食べているわけではない。例えば、あるキツネは、ネズミも食べるし、ウサギも食べるし、時には果実も食べる。つまり、食べる・食べられるの関係は、単純な一本の鎖ではなく、網の目のように複雑に絡み合っている。この網の目状のつながりを「",
@@ -3026,24 +3083,6 @@
     "bannerClass": "from-teal-950 to-emerald-900",
     "isNew": false,
     "url": "https://www.nli-research.co.jp/topics_detail1/id=87533?site=nli"
-  },
-  {
-    "id": "rss-insurance-bc5aafd3d04bf6",
-    "title": "中国の物価関連統計（26年11月）～食品・原油安を背景に、CPI・PPIとも前月比で下落",
-    "summary": "・中国国家統計局が2026年12月9日に26年11月の物価統計を発表した。消費者物価指数（CPI）は前年同月比＋0.6％となった（前月は同＋0.7％）（図表1）。前月比では▲0.2％となった（前月は0.0％）。コアCPIは前年同月比＋0.8％と前月と同じ伸びだった（図表2）。前月比では▲0.1％となった（前月は0.0％）。中国国家統計局は前月比の下落要因として、豚肉や生鮮野菜、ガソリンの値下がりや、連休後の旅行需要の減少に伴う宿泊料などの下落を挙げている。 ・前年同月比を項目別にみると、自動車等燃料やサービスの上昇率が高まった一方、食品では生鮮野菜や豚肉などの下落幅が拡大した（図表3）。その他財・サービスは下落に転じた。・26年11月の生産者物価指数（PPI）は、前年同月比＋5.3％となった（前月は同＋5.7％）（図表4）。前月比では▲0.3％となった（前月は＋0.7％）。中国国家統計局は、国際原油・非鉄金属価格の下落を受け、石油採掘や非鉄金属の製錬・圧延で価格が下落したほか、供給逼迫の緩和で石炭関連の価格も下落したと説明している。一方、非金属鉱物製品製造や集積回路製造では価格が上昇した。 ・前年同月比を項目別にみると、鉱業・採石業や加工業で伸びが鈍化し、生産財の上昇率が低下した（図表5）。消費財は▲0.4％と下落幅が拡大した。食品の下落幅が拡大し、耐久消費財の伸びも鈍化した一方、一般日用品の下落幅は縮小した。 【関連レポート】 中国：2026～28年の成長率見通し－党大会を控え、構造改革を優先しつつ景気を下支え、緩やかに減速 中国の貿易統計（26年11月）～輸出は高い伸びながら減速、輸入は4割増を維持 中国の不動産関連統計（26年10月）～販売の落ち込みが縮小、在庫は緩やかに減少 中国：26年7～9月期GDPの評価－内需の悪化に歯止",
-    "sourceName": "ニッセイ基礎研（保険）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-09T02:52:38.000Z",
-    "category": "insurance",
-    "keywords": [
-      "中国の物価関連統計（26年11月）～食品",
-      "原油安を背景に",
-      "CPI",
-      "PPIとも前月比で下落"
-    ],
-    "bannerClass": "from-teal-950 to-emerald-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87532?site=nli"
   },
   {
     "id": "rss-housing-9c2c904b246283",
@@ -3106,23 +3145,6 @@
     "sortBoost": 4
   },
   {
-    "id": "rss-housing-54edd90d0ac408",
-    "title": "アリアフィーナ、ショールームを開設=IH新ブランド先行展示も",
-    "summary": "レンジフードを展開するARIAFINA(...",
-    "sourceName": "住宅産業新聞",
-    "sourceIcon": "🏠",
-    "publishedAt": "2026-12-06T21:00:38.000Z",
-    "category": "housing",
-    "keywords": [
-      "アリアフィーナ",
-      "ショールームを開設=IH新ブランド先行展示も"
-    ],
-    "bannerClass": "from-cyan-950 to-slate-800",
-    "isNew": false,
-    "url": "https://www.housenews.jp/equipment/38994",
-    "sortBoost": 4
-  },
-  {
     "id": "rss-insurance-ae592d301f2aeb",
     "title": "保険デイリーニュース(11/30)",
     "summary": "本日の主なニュース ・東京海上だけ増益、SOMPOは4割減…損保3社決算で見えた「政策株ゼロ」後の残酷な選別 ・東京海上、顧客の管理番号など2800件漏洩か 委託先に不正アクセス ・委託先経由の漏洩、ソニー損保で約95万件 大手損保に被害広がる ・【独自】損保協、次期会長は...",
@@ -3157,24 +3179,6 @@
     "sortBoost": 18
   },
   {
-    "id": "rss-banking-b5a88a426607d8",
-    "title": "（社説）相次ぐ地銀統合 地域が活気づいてこそ - 朝日新聞",
-    "summary": "（社説）相次ぐ地銀統合 地域が活気づいてこそ 朝日新聞",
-    "sourceName": "銀行業界ニュース",
-    "sourceIcon": "🏦",
-    "publishedAt": "2026-12-02T08:00:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "（社説）相次ぐ地銀統合",
-      "地域が活気づいてこそ",
-      "朝日新聞"
-    ],
-    "bannerClass": "from-indigo-950 to-slate-800",
-    "isNew": false,
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sUTdrS0JsZU9JRUlvay1TVGdBSFVxWGo0U0pCdnpwS0NSUHpjcXRYcFZMQkQ3eFM3dlRGZjBoZVduZHJPaWtwMzdNdkVUdzJUWTRic2ZJaktXM0Jn?oc=5",
-    "sortBoost": 5
-  },
-  {
     "id": "rss-housing-74919f5aa67c21",
     "title": "Mortgage Applications Retreat as Refinancing Slows",
     "summary": "Mortgage applications pulled back last week, with refinancing accounting for most of the decline. The Thanksgiving holiday complicates the week-over-week comparison, but even after seasonal and holiday adjustments, overall activity declined. The Mortgage Bankers Association (MBA) reported a 3.6% decrease in total application volume for the week ending November 27, 2026. Purchase applications provided a small bright spot, rising 2% on a seasonally adjusted basis. Refinancing applications declined 13% , leaving the index 55% below year-ago levels. MBA's Joel Kan said mortgage rates declined during the week, with the average 30-year fixed rate falling to 7.28%, its lowest level in three weeks. Even so, the improvement wasn't enough to generate a meaningful increase in dema",
@@ -3192,7 +3196,7 @@
     "bannerClass": "from-teal-950 to-cyan-900",
     "isNew": false,
     "url": "https://www.mortgagenewsdaily.com/news/12042026-mortgage-applications-mba",
-    "summaryJa": "住宅ローンの申し込みは先週減少し、借り換えが減少の大半を占めた。感謝祭の休日のせいで前週比の比較が複雑になっていますが、季節調整や休日調整後であっても、全体的な活動は減少しました。住宅ローン銀行協会（MBA）は、2026年11月27日までの週の総申請量が3.6%減少したと報告した。購入申請は季節調整済みベースで2%増加し、小さな明るい材料となった。借り換え申請は 13% 減少し、指数は前年の水準を 55% 下回りました。 MBAのジョエル・カン氏は、今週中に住宅ローン金利が低下し、30年の平均金利は低下したと述べた。"
+    "summaryJa": "住宅ローンの申し込みは先週減少し、借り換えが減少の大半を占めた。感謝祭の休暇のせいで前週比の比較が複雑になっていますが、季節や祝日の調整後であっても、全体的な活動は減少しました。住宅ローン銀行協会（MBA）は、2026年11月27日までの週の総申請量が3.6%減少したと報告した。購入申請は季節調整済みベースで2%増加し、小さな明るい材料となった。借り換え申請は 13% 減少し、指数は前年の水準を 55% 下回りました。 MBAのジョエル・カン氏は、今週中に住宅ローン金利が低下し、30年の平均金利は低下したと述べた。"
   },
   {
     "id": "rss-insurance-6458fa48582e53",
@@ -3351,23 +3355,6 @@
     "bannerClass": "from-amber-900 to-orange-950",
     "isNew": false,
     "url": "https://blog.livedoor.jp/yanaharu_yanaharu/archives/65992510.html",
-    "sortBoost": 18
-  },
-  {
-    "id": "rss-insurance-2243820636c9f1",
-    "title": "保険デイリーニュース(11/10)",
-    "summary": "本日の主なニュース ・MS&AD系で新たに29.6万件の顧客情報流出、計100万件に ・三井ダイレクト損保で23.4万件漏えい、全手続き停止のまま…MS＆AD系で相次ぐ被害 ・金融庁 「経済価値ベースのソルベンシー規制に関する告示の一部改正（案）」の公表 ・住友生命Vitalityの約8...",
-    "sourceName": "保険デイリーニュース（やなはる）",
-    "sourceIcon": "📎",
-    "publishedAt": "2026-11-09T15:00:16.000Z",
-    "category": "insurance",
-    "keywords": [
-      "保険デイリーニュース(1",
-      "ース(11/10)"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": false,
-    "url": "https://blog.livedoor.jp/yanaharu_yanaharu/archives/65992473.html",
     "sortBoost": 18
   },
   {
