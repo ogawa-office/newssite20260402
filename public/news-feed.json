@@ -1,5 +1,22 @@
 [
   {
+    "id": "rss-insurance-e388c97855d831",
+    "title": "保険デイリーニュース(12/17)",
+    "summary": "本日の主なニュース ・損保大手のSOMPOでトップ交代…奥村CEOが在任わずか3年で身を引いた「けじめ」と ・日本損害保険協会の資格情報システムが不正アクセス被害を受け最大2万868件の情報を取得される ・金融庁 令和8年9月中間期 損保決算概況について ・住友生命、AWSと...",
+    "sourceName": "保険デイリーニュース（やなはる）",
+    "sourceIcon": "📎",
+    "publishedAt": "2026-12-16T15:00:56.000Z",
+    "category": "insurance",
+    "keywords": [
+      "保険デイリーニュース(1",
+      "ース(12/17)"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://blog.livedoor.jp/yanaharu_yanaharu/archives/65992948.html",
+    "sortBoost": 18
+  },
+  {
     "id": "rss-insurance-5bf1ea41c64b22",
     "title": "保険デイリーニュース(12/16)",
     "summary": "本日の主なニュース ・損保協、損保社員や保険販売員の個人情報が2万件漏洩 ・タマホーム“保険金不正請求” 金融庁と関東財務局が報告徴求命令 ・金融庁 損害保険会社等の合併の公表（AIG損害保険株式会社、アメリカンホーム医療・損害保険株式会社及び ... ＜損保関連＞ ...",
@@ -51,20 +68,77 @@
     "sortBoost": 18
   },
   {
-    "id": "rss-banking-efb25b07556256",
-    "title": "メガバンク・積水ハウス･･･資産1億円を築いた投資家が見る「金利のある世界」の高配当株の選び方 - みんかぶ（マガジン）",
-    "summary": "メガバンク・積水ハウス･･･資産1億円を築いた投資家が見る「金利のある世界」の高配当株の選び方 みんかぶ（マガジン）",
+    "id": "rss-banking-1060cf0a7254d4",
+    "title": "【3メガバンク対決】みずほの絶好調決算に潜む“金利ある世界”の死角、三菱UFJ・三井住友との「預金調達力」を徹底比較 - ダイヤモンド・オンライン",
+    "summary": "【3メガバンク対決】みずほの絶好調決算に潜む“金利ある世界”の死角、三菱UFJ・三井住友との「預金調達力」を徹底比較 ダイヤモンド・オンライン",
     "sourceName": "銀行業界ニュース",
     "sourceIcon": "🏦",
-    "publishedAt": "2026-12-16T10:00:00.000Z",
+    "publishedAt": "2026-12-16T19:25:00.000Z",
     "category": "banking",
     "keywords": [
-      "メガバンク",
-      "みんかぶ（マガジン）"
+      "三菱UFJ",
+      "三井住友との「預金調達力」を徹底比較",
+      "ダイヤモンド",
+      "オンライン"
     ],
     "bannerClass": "from-indigo-950 to-slate-800",
     "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jSmtUMl93MjRSX0xFSUFuQjJBYzVlNVhDeEVQbXAzVG1qYTZtcW9ZeUI4YUsxVktvNVF1V0dITy1PUERvS0MzU0cxOA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43bzJIU2lrTkEwQnZYT2ppZ0J3RV83ZnE2Z0ZNTGJxaEttRG9kcnpTV1c5OFFTYllZX09BWk5CTjdtd0w0ZC0yMGhRTlM?oc=5",
+    "sortBoost": 5
+  },
+  {
+    "id": "rss-banking-e049ea8f85bfed",
+    "title": "HSBC、交通銀行株の公正価値会計への移行で資本から85億ドル削減へ - BigGo ファイナンス",
+    "summary": "HSBC、交通銀行株の公正価値会計への移行で資本から85億ドル削減へ BigGo ファイナンス",
+    "sourceName": "銀行業界ニュース",
+    "sourceIcon": "🏦",
+    "publishedAt": "2026-12-16T18:15:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "HSBC",
+      "BigGo",
+      "ファイナンス"
+    ],
+    "bannerClass": "from-indigo-950 to-slate-800",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YeEVHRlNDa1F1Smd1eUx4TTgtcHlIMlRhaE53TXd5dm1qeHkxT2JCLXFOai13bFBGd0NIUlNBZnFWWWxuYmtobzdMb2xZS0VvdXhtby12LTJPR1AwM2cwWXUxb1VPN21abm5GdVVfcU4tc2hx?oc=5",
+    "sortBoost": 5
+  },
+  {
+    "id": "rss-banking-2ee85fe136cf2e",
+    "title": "四国地銀の預金伸び率、トモニHD2行が増加 地域貢献型など工夫 - 日本経済新聞",
+    "summary": "四国地銀の預金伸び率、トモニHD2行が増加 地域貢献型など工夫 日本経済新聞",
+    "sourceName": "銀行業界ニュース",
+    "sourceIcon": "🏦",
+    "publishedAt": "2026-12-16T16:49:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "四国地銀の預金伸び率",
+      "トモニHD2行が増加",
+      "地域貢献型など工夫",
+      "日本経済新聞"
+    ],
+    "bannerClass": "from-indigo-950 to-slate-800",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nTUFpUWdiZ2tha3IwV29UNG1oZXMtOTZGamNIMVYyLXdFYk5sNTIxbG11MGs3UGZodS1UY1M5eXIxRXpHenZMRDV4MkY0cS1ic1RzNDhHOHY5QTZTNTdKYVVSTzZDU2Rnd1lRWQ?oc=5",
+    "sortBoost": 5
+  },
+  {
+    "id": "rss-banking-32b29babbe5b92",
+    "title": "韓米日銀行株が同時安、長短金利差縮小で業績悪化懸念 - 조선일보",
+    "summary": "韓米日銀行株が同時安、長短金利差縮小で業績悪化懸念 조선일보",
+    "sourceName": "銀行業界ニュース",
+    "sourceIcon": "🏦",
+    "publishedAt": "2026-12-16T15:35:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "韓米日銀行株が同時安",
+      "長短金利差縮小で業績悪化懸念",
+      "조선일보"
+    ],
+    "bannerClass": "from-indigo-950 to-slate-800",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONVlfaHRRMzdSYldGRWI4bGlFVTJmSWRDMmpZcnFCX01yZ2RlUEF4V2tvVmtDdmNoQkZlbmdNMkVOVXV0d212RUwtc19oN0NaZ250WkU1UEQzRVBOQU1DNkI5OUl3NjU2UXBDYlRpcW8zNElMbmdKNERZZjA4SDRYOA?oc=5",
     "sortBoost": 5
   },
   {
@@ -73,7 +147,7 @@
     "summary": "国際金融特区をインド国内に（3）メガバンクの事業戦略を聞く | 地域・分析レポート - 海外ビジネス情報 ジェトロ（日本貿易振興機構）",
     "sourceName": "銀行業界ニュース",
     "sourceIcon": "🏦",
-    "publishedAt": "2026-12-16T09:39:35.000Z",
+    "publishedAt": "2026-12-16T11:41:50.000Z",
     "category": "banking",
     "keywords": [
       "地域",
@@ -84,25 +158,6 @@
     "bannerClass": "from-indigo-950 to-slate-800",
     "isNew": true,
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MZWwwclBvdUI3aGlXQzB6eTVjUEdtOFY0c1A0UUZwWjdYODNBRzhBWVE4WmdJOUpiVHNIUVFZa2xiZ0JJcDRKRlAyaXZRS2JiRm1xRUlHajMxcHFQSE1LX3gxSXVZUmgtbncwNXlMWW8zdjNF?oc=5",
-    "sortBoost": 5
-  },
-  {
-    "id": "rss-banking-de101829a37525",
-    "title": "オリックス、企業年金拡大へ地銀や税理士法人と連携 まず千葉銀行と - 日本経済新聞",
-    "summary": "オリックス、企業年金拡大へ地銀や税理士法人と連携 まず千葉銀行と 日本経済新聞",
-    "sourceName": "銀行業界ニュース",
-    "sourceIcon": "🏦",
-    "publishedAt": "2026-12-16T09:00:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "オリックス",
-      "企業年金拡大へ地銀や税理士法人と連携",
-      "まず千葉銀行と",
-      "日本経済新聞"
-    ],
-    "bannerClass": "from-indigo-950 to-slate-800",
-    "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sRGpPNTRONnFfT19hckstWU9VRDJyXzBPNjFVZlUwVzF5c3ZVU2lpQXdhdWRiQUg5cGk3X0NWSGJBaVU5T0xjY3FVRkNtWXRRdHFvd1NUUm92cjU3ZXpzUnJ3TGktbjV2dHlxaQ?oc=5",
     "sortBoost": 5
   },
   {
@@ -165,24 +220,22 @@
     "sortBoost": 5
   },
   {
-    "id": "rss-banking-e0c8c3a6ac0252",
-    "title": "HSBC、交通銀行株の保有を公正価値測定に変更 来年から株主資本が85億ドル減少見込み - BigGo ファイナンス",
-    "summary": "HSBC、交通銀行株の保有を公正価値測定に変更 来年から株主資本が85億ドル減少見込み BigGo ファイナンス",
-    "sourceName": "銀行業界ニュース",
-    "sourceIcon": "🏦",
-    "publishedAt": "2026-12-16T08:25:00.000Z",
+    "id": "rss-banking-6b739f22165ad1",
+    "title": "＜園芸博グリーンエクスポ＞神奈川県や横浜銀行、マクニカが出展内容を発表 - 新横浜新聞（しんよこ新聞）",
+    "summary": "＜園芸博グリーンエクスポ＞神奈川県や横浜銀行、マクニカが出展内容を発表 新横浜新聞（しんよこ新聞）",
+    "sourceName": "個別行ニュース",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-16T15:02:37.000Z",
     "category": "banking",
     "keywords": [
-      "HSBC",
-      "交通銀行株の保有を公正価値測定に変更",
-      "来年から株主資本が85億ドル減少見込み",
-      "BigGo",
-      "ファイナンス"
+      "＜園芸博グリーンエクスポ＞神奈川県や横浜銀行",
+      "マクニカが出展内容を発表",
+      "新横浜新聞（しんよこ新聞）"
     ],
-    "bannerClass": "from-indigo-950 to-slate-800",
+    "bannerClass": "from-slate-900 to-indigo-950",
     "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZRFhiYUZkTjJyVGlKYm9jU0gyV2xTVGFrTC1WZFdFMl9mU2padjlEZ0o1TUxmVjg1OFRnLXN1X3hZMDhzRWFub3FGVThSSE96bHRNbzJLcnVCRDRkcDZDVUVWNzJ2bHFDMjY0Q2V2VV9mRmlm?oc=5",
-    "sortBoost": 5
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qV3FUWEZpMUpDWVFlSnZGTFh1RmRuVG1jWEs5WU0td3dGdXRTNUVyVjZnWnlHam1hMTU3Q1htNVhHNVZOajJpTkdXNm92RUF1ZXFibzhia1A?oc=5",
+    "sortBoost": 4
   },
   {
     "id": "rss-banking-a5d194a27b6944",
@@ -201,24 +254,6 @@
     "bannerClass": "from-indigo-950 to-slate-800",
     "isNew": true,
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wOU8wS0MxUmI3bFQzT3FWYllfdlFVOTFsSDdFaFVhcDA1TkZCMTl6SGx6MmM4RW1fc0E4cXRNa3I4UFNTUGJQeGNOdHNGSkZUVFZkcG1GT0JfaExMUDNJaXJpVkc?oc=5",
-    "sortBoost": 5
-  },
-  {
-    "id": "rss-banking-c486544cf9da3d",
-    "title": "三菱UFJFG株に売り続く 銀行業指数は15日に「弱気相場」入り - 日本経済新聞",
-    "summary": "三菱UFJFG株に売り続く 銀行業指数は15日に「弱気相場」入り 日本経済新聞",
-    "sourceName": "銀行業界ニュース",
-    "sourceIcon": "🏦",
-    "publishedAt": "2026-12-16T02:44:37.000Z",
-    "category": "banking",
-    "keywords": [
-      "三菱UFJFG株に売り続く",
-      "銀行業指数は15日に「弱気相場」入り",
-      "日本経済新聞"
-    ],
-    "bannerClass": "from-indigo-950 to-slate-800",
-    "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ONi1fY1I2V3lFb1RvQWFWSUZKUWRMeGpRY2xDNDVHc3Z2aDd6Z1hackloeXBETHlRaE5aR1MtaGx1Yk8wemlRb3dGanVoTDR5QlE1OU5ES2xLRXk2cVFqTTY1ajB6dk1PeEg5Mw?oc=5",
     "sortBoost": 5
   },
   {
@@ -406,6 +441,44 @@
     "sortBoost": 5
   },
   {
+    "id": "rss-banking-b2ea11f498c1e3",
+    "title": "りそな銀行、顧客情報３万４０００件漏えいの可能性…マンション管理会社や組合向けサービスに不正アクセス - 読売新聞",
+    "summary": "りそな銀行、顧客情報３万４０００件漏えいの可能性…マンション管理会社や組合向けサービスに不正アクセス 読売新聞",
+    "sourceName": "個別行ニュース",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-16T13:26:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "りそな銀行",
+      "顧客情報３万４０００件漏えいの可能性",
+      "読売新聞"
+    ],
+    "bannerClass": "from-slate-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nUzZVRWliOVJKY0JOMFpPNjl6Y0xxWGlQT0x2cWVURGtPZFo2NDdFWlloVEcxbUhoQVJlZlJKNTdJNkRVY1AzRFFhTmZWYU5UVi1tMDR3a0lLbGZ6LWltVTdJYUY?oc=5",
+    "sortBoost": 4
+  },
+  {
+    "id": "rss-banking-54efb408657b38",
+    "title": "りそな銀行 マンション管理会社に提供するサービスに不正アクセス 口座情報など漏えいの可能性 - TBS NEWS DIG",
+    "summary": "りそな銀行 マンション管理会社に提供するサービスに不正アクセス 口座情報など漏えいの可能性 TBS NEWS DIG",
+    "sourceName": "個別行ニュース",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-16T12:16:21.000Z",
+    "category": "banking",
+    "keywords": [
+      "りそな銀行",
+      "口座情報など漏えいの可能性",
+      "TBS",
+      "NEWS",
+      "DIG"
+    ],
+    "bannerClass": "from-slate-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsbGpiNFh1NlNvaUFUZjVTeVlMcDhDQWpUSkdLM2RkMXpvQTJvWTZRODBWXzNkUnFlV2xnSU0yejFYTDhjWEhrZW1sSEFPdzFna25XSEh6Zw?oc=5",
+    "sortBoost": 4
+  },
+  {
     "id": "rss-banking-55c15140b89f8a",
     "title": "日米で銀行株の下げ続く - 日経CNBC online",
     "summary": "日米で銀行株の下げ続く 日経CNBC online",
@@ -463,14 +536,14 @@
   },
   {
     "id": "rss-banking-eb3eea4353a3e1",
-    "title": "地銀協会長に千葉銀行の米本頭取、27年6月就任へ - 日本経済新聞",
-    "summary": "地銀協会長に千葉銀行の米本頭取、27年6月就任へ 日本経済新聞",
+    "title": "地銀協会長に千葉銀行の米本努頭取、27年6月就任へ - 日本経済新聞",
+    "summary": "地銀協会長に千葉銀行の米本努頭取、27年6月就任へ 日本経済新聞",
     "sourceName": "個別行ニュース",
     "sourceIcon": "🏛️",
     "publishedAt": "2026-12-16T09:20:00.000Z",
     "category": "banking",
     "keywords": [
-      "地銀協会長に千葉銀行の米本頭取",
+      "地銀協会長に千葉銀行の米本努頭取",
       "27年6月就任へ",
       "日本経済新聞"
     ],
@@ -480,20 +553,40 @@
     "sortBoost": 4
   },
   {
-    "id": "rss-banking-58cdff7a3423ee",
-    "title": "地銀協会長に千葉銀頭取内定 - カナロコ",
-    "summary": "地銀協会長に千葉銀頭取内定 カナロコ",
+    "id": "rss-banking-4807d2c6a12285",
+    "title": "埼玉りそな銀行・篠藤慎一社長インタビュー 変化先取り解決まで伴走 金融・非金融両面で支援強化 - 埼玉新聞",
+    "summary": "埼玉りそな銀行・篠藤慎一社長インタビュー 変化先取り解決まで伴走 金融・非金融両面で支援強化 埼玉新聞",
     "sourceName": "個別行ニュース",
     "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-16T07:24:54.000Z",
+    "publishedAt": "2026-12-16T08:41:00.000Z",
     "category": "banking",
     "keywords": [
-      "地銀協会長に千葉銀頭取内定",
-      "カナロコ"
+      "埼玉りそな銀行",
+      "篠藤慎一社長インタビュー",
+      "変化先取り解決まで伴走",
+      "金融",
+      "非金融両面で支援強化"
     ],
     "bannerClass": "from-slate-900 to-indigo-950",
     "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oMlNGWEdKX2JiUy1vMHhSNzMwRFU5LTM0eWJPMTFKMDYtTFZpMS00Q2pDdWl4enBLckdCblRCQ1BtQTJURVJ4Y05jaDF6U25XMFQtV2lGN2tWVHVpNEpwYUdHeTZ4Rzc5?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pQ3FaTnFOajh0ck9kRHg4ZFJOSURWcDI3eU1GaEZPbTZDeHlqTUNEVnpWOEZKWkx1OHlOZU1SVDRMMDczN3k5TlA0WFBHZjhMLXNPOWNvUQ?oc=5",
+    "sortBoost": 4
+  },
+  {
+    "id": "rss-banking-c34491eff4abfc",
+    "title": "地銀協会長に千葉銀行頭取 - 京都新聞デジタル",
+    "summary": "地銀協会長に千葉銀行頭取 京都新聞デジタル",
+    "sourceName": "個別行ニュース",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-16T07:14:33.000Z",
+    "category": "banking",
+    "keywords": [
+      "地銀協会長に千葉銀行頭取",
+      "京都新聞デジタル"
+    ],
+    "bannerClass": "from-slate-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4UTROdzhlT3VZUXVVMkNyUWlGaVRQUzlQNkNKUy02WmFlaHM3NHg1SzZkYXZDcGpmNFJjMlFMOHpiNFI5WHVVeTN1SzMzT3ZiOUhjWmpLZTY?oc=5",
     "sortBoost": 4
   },
   {
@@ -528,75 +621,6 @@
     "bannerClass": "from-slate-900 to-indigo-950",
     "isNew": true,
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kVWh3dUNMMEd6akRGZV9lR0QzMi1oRDQzSjdwcGtEVnBQZ0hnN21GSUxlSlprS2ZvYnEtQ1FuV0FqZ1JVcG9QYm1EajJ4Smd3X3JEUzZUVDdNcU5aaWc?oc=5",
-    "sortBoost": 4
-  },
-  {
-    "id": "rss-banking-c34491eff4abfc",
-    "title": "地銀協会長に千葉銀行頭取 - 京都新聞デジタル",
-    "summary": "地銀協会長に千葉銀行頭取 京都新聞デジタル",
-    "sourceName": "個別行ニュース",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-16T07:14:33.000Z",
-    "category": "banking",
-    "keywords": [
-      "地銀協会長に千葉銀行頭取",
-      "京都新聞デジタル"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4UTROdzhlT3VZUXVVMkNyUWlGaVRQUzlQNkNKUy02WmFlaHM3NHg1SzZkYXZDcGpmNFJjMlFMOHpiNFI5WHVVeTN1SzMzT3ZiOUhjWmpLZTY?oc=5",
-    "sortBoost": 4
-  },
-  {
-    "id": "rss-banking-1539fb252fd22e",
-    "title": "地銀協会長に千葉銀行頭取 - 徳島新聞デジタル",
-    "summary": "地銀協会長に千葉銀行頭取 徳島新聞デジタル",
-    "sourceName": "個別行ニュース",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-16T07:14:33.000Z",
-    "category": "banking",
-    "keywords": [
-      "地銀協会長に千葉銀行頭取",
-      "徳島新聞デジタル"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5STERsT0w4M1VaQXdaYVdrZmxxQ2h4UXV5bDRibWlGRnJ3MHRMV0g2MzlBbGI5d0dhRWE3bjFGWXJmanB0eUpEWmljZldvb2U2eWlLenBn?oc=5",
-    "sortBoost": 4
-  },
-  {
-    "id": "rss-banking-b42c088335704d",
-    "title": "地銀協会長に千葉銀行頭取（共同通信） - Yahoo!ニュース",
-    "summary": "地銀協会長に千葉銀行頭取（共同通信） Yahoo!ニュース",
-    "sourceName": "個別行ニュース",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-16T07:14:33.000Z",
-    "category": "banking",
-    "keywords": [
-      "地銀協会長に千葉銀行頭取（共同通信）",
-      "Yahoo"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tTGZEWTFXSFdiZG1GSjJidlNOQU92VUxsUHVPa19lUWoxN291dUY4VFdIaWhSWjVRMU9mUzdLbXhzOUl4OENyX1lHbkhTbTg1MmhJOFhVdzR2VW5TQkJUNW04ZlYtNmJzNUpjcmdZSGY1R1FuOEpoTEFPMEpiM1k?oc=5",
-    "sortBoost": 4
-  },
-  {
-    "id": "rss-banking-26f1d0c8d74605",
-    "title": "みずほダイレクトの定期が年1.60％？みずほ銀行の6ヵ月定期キャンペーンを実施！ - DXマガジン",
-    "summary": "みずほダイレクトの定期が年1.60％？みずほ銀行の6ヵ月定期キャンペーンを実施！ DXマガジン",
-    "sourceName": "個別行ニュース",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-16T05:52:26.000Z",
-    "category": "banking",
-    "keywords": [
-      "みずほダイレクトの定期が年1.60％",
-      "みずほ銀行の6ヵ月定期キャンペーンを実施",
-      "DXマガジン"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XOXBmRmxDMnRZakh0dXVNQ0pna1NrYU11WHJJaTdlRDJCMVprS25JTkpJZ0hmQVgtZWlYbjBnelp5N3ZnVUdTM1M0NUlZS2Ey?oc=5",
     "sortBoost": 4
   },
   {
@@ -635,26 +659,6 @@
     "sortBoost": 4
   },
   {
-    "id": "rss-banking-e39a3b02d2b4da",
-    "title": "27年の地銀再編は「首都圏・東海」が主戦場に・IHIが6500億円の成長投資を計画も、CFOは「バラ色の計画は通さない」と断言・三井化学の「JSR1.8兆円買収」が2大再編の号砲に - ダイヤモンド・オンライン",
-    "summary": "27年の地銀再編は「首都圏・東海」が主戦場に・IHIが6500億円の成長投資を計画も、CFOは「バラ色の計画は通さない」と断言・三井化学の「JSR1.8兆円買収」が2大再編の号砲に ダイヤモンド・オンライン",
-    "sourceName": "銀行業界ニュース",
-    "sourceIcon": "🏦",
-    "publishedAt": "2026-12-15T08:00:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "27年の地銀再編は「首都圏",
-      "東海」が主戦場に",
-      "IHIが6500億円の成長投資を計画も",
-      "CFOは「バラ色の計画は通さない」と断言",
-      "ダイヤモンド"
-    ],
-    "bannerClass": "from-indigo-950 to-slate-800",
-    "isNew": true,
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ROE5Yb3FUX1JRUG42am5OazVTNmVBQTJuWWVaVV9jWjRRM3pIWGtGM0Z2RWhlNjFxZzIwb1hqbzJUcHlLcGtfOU4xLUw?oc=5",
-    "sortBoost": 5
-  },
-  {
     "id": "rss-banking-51585a673ed774",
     "title": "ちゅうぎん・ひろぎん・ごうぎん、中国地方の地銀3社の中間決算を数字で整理 ｜FinTech Journal - ビジネス+IT",
     "summary": "ちゅうぎん・ひろぎん・ごうぎん、中国地方の地銀3社の中間決算を数字で整理 ｜FinTech Journal ビジネス+IT",
@@ -672,6 +676,25 @@
     "bannerClass": "from-indigo-950 to-slate-800",
     "isNew": true,
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0WC1jaDlZVUVPQ2hTN2JtNDlNUVJNVk1IblFTY1VIVFNoZUxKZ1lIbnpXQlVNOUFTRXNFT0NrQWdWc3VualJXblQyNlk4SnM?oc=5",
+    "sortBoost": 5
+  },
+  {
+    "id": "rss-banking-2924d7d93514ae",
+    "title": "地銀が社債市場でマネー争奪、融資需要強く発行7倍 地方投資家に照準 - 日本経済新聞",
+    "summary": "地銀が社債市場でマネー争奪、融資需要強く発行7倍 地方投資家に照準 日本経済新聞",
+    "sourceName": "銀行業界ニュース",
+    "sourceIcon": "🏦",
+    "publishedAt": "2026-12-14T20:00:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "地銀が社債市場でマネー争奪",
+      "融資需要強く発行7倍",
+      "地方投資家に照準",
+      "日本経済新聞"
+    ],
+    "bannerClass": "from-indigo-950 to-slate-800",
+    "isNew": false,
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JSklyR0R3VnZXMHRJbUpGcFJQZHJqR0Fna3htNEEwU2ZKd0VrUjlXdlJXZDN3a2NzMDRIbTJFRTdhSmZNdmFyZ2NKTGkwc3V0RFRCN1ZGd3Vqa2tlTGZzQmVFWC1NenJOWHVZRw?oc=5",
     "sortBoost": 5
   },
   {
@@ -749,12 +772,30 @@
     "sortBoost": 4
   },
   {
+    "id": "rss-insurance-ef7f11ba835206",
+    "title": "「令和８年度金融庁政策評価実施計画」の策定について公表しました。",
+    "summary": "「令和８年度金融庁政策評価実施計画」の策定について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-16T20:33:23.888Z",
+    "category": "insurance",
+    "keywords": [
+      "「令和８年度金融庁政策評",
+      "庁政策評価実施計画」の策",
+      "画」の策定について公表し",
+      "て公表しました。"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/news/r8/20261215/20261215.html"
+  },
+  {
     "id": "rss-insurance-6e3aab0b4897f0",
     "title": "損害保険会社等の合併について公表しました。（AIG損害保険株式会社、アメリカンホーム医療・損害保険株式会社及びAIGジャパン・ホールディングス株式会社）",
     "summary": "損害保険会社等の合併について公表しました。（AIG損害保険株式会社、アメリカンホーム医療・損害保険株式会社及びAIGジャパン・ホールディングス株式会社）",
     "sourceName": "金融庁（新着情報）",
     "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-16T10:33:55.845Z",
+    "publishedAt": "2026-12-16T20:33:23.888Z",
     "category": "insurance",
     "keywords": [
       "損害保険会社等の合併について公表しました",
@@ -773,7 +814,7 @@
     "summary": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」報告について公表しました。",
     "sourceName": "金融庁（新着情報）",
     "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-16T10:33:55.845Z",
+    "publishedAt": "2026-12-16T20:33:23.888Z",
     "category": "insurance",
     "keywords": [
       "金融審議会「成長企業への",
@@ -792,7 +833,7 @@
     "summary": "金融審議会「保険制度ワーキング・グループ」報告について公表しました。",
     "sourceName": "金融庁（新着情報）",
     "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-16T10:33:55.845Z",
+    "publishedAt": "2026-12-16T20:33:23.888Z",
     "category": "insurance",
     "keywords": [
       "金融審議会「保険制度ワーキング",
@@ -808,7 +849,7 @@
     "summary": "国際関係,バーゼル銀行監督委員会による市中協議文書「『健全な流動性リスク管理及びその監督のための諸原則』の的を絞った改訂」について公表しました。",
     "sourceName": "金融庁（新着情報）",
     "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-16T10:33:55.845Z",
+    "publishedAt": "2026-12-16T20:33:23.888Z",
     "category": "insurance",
     "keywords": [
       "国際関係,バーゼル銀行監",
@@ -827,7 +868,7 @@
     "summary": "国際関係,金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」について公表しました。",
     "sourceName": "金融庁（新着情報）",
     "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-16T10:33:55.845Z",
+    "publishedAt": "2026-12-16T20:33:23.888Z",
     "category": "insurance",
     "keywords": [
       "国際関係,金融安定理事会",
@@ -846,7 +887,7 @@
     "summary": "地域銀行の令和８年９月期決算の概要について公表しました。",
     "sourceName": "金融庁（新着情報）",
     "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-16T10:33:55.845Z",
+    "publishedAt": "2026-12-16T20:33:23.888Z",
     "category": "insurance",
     "keywords": [
       "地域銀行の令和８年９月期",
@@ -864,7 +905,7 @@
     "summary": "主要行等の令和８年９月期決算の概要について公表しました。",
     "sourceName": "金融庁（新着情報）",
     "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-16T10:33:55.845Z",
+    "publishedAt": "2026-12-16T20:33:23.888Z",
     "category": "insurance",
     "keywords": [
       "主要行等の令和８年９月期",
@@ -877,149 +918,1283 @@
     "url": "https://www.fsa.go.jp/news/r8/ginkou/20261215-1/20261215.html"
   },
   {
-    "id": "rss-insurance-ef7f11ba835206",
-    "title": "「令和８年度金融庁政策評価実施計画」の策定について公表しました。",
-    "summary": "「令和８年度金融庁政策評価実施計画」の策定について公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-16T10:33:55.844Z",
-    "category": "insurance",
+    "id": "rss-market-fed20dc9223612",
+    "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+    "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
+    "sourceName": "CNBC",
+    "sourceIcon": "📈",
+    "publishedAt": "2026-12-16T20:33:01.000Z",
+    "category": "market",
     "keywords": [
-      "「令和８年度金融庁政策評",
-      "庁政策評価実施計画」の策",
-      "画」の策定について公表し",
-      "て公表しました。"
+      "Principal",
+      "CEO",
+      "Signs",
+      "involved",
+      "cyberattack"
     ],
-    "bannerClass": "from-slate-900 to-slate-700",
+    "bannerClass": "from-indigo-950 to-blue-800",
     "isNew": true,
-    "url": "https://www.fsa.go.jp/news/r8/20261215/20261215.html"
+    "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+    "summaryJa": "プリンシパル・フィナンシャル・グループの最高経営責任者（CEO）ディアナ・ストラブル氏はCNBCとの独占インタビューで、AIサイバー攻撃により401(k)プロバイダーが約12日間停止したと述べた。"
   },
   {
-    "id": "rss-economy-ea71ce5cbab93c",
-    "title": "りそな銀行 マンション管理組合の口座番号など漏えい可能性",
-    "summary": "りそな銀行は、業者への支払いなどをネット上で行うマンションの管理組合向けのサービスが不正アクセスを受け、管理組合の担当者の氏名や登録した口座番号などの情報が漏えいした可能性があると明らかにしました。",
-    "sourceName": "NHKニュース",
+    "id": "rss-ai-6e5db88b20645f",
+    "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
+    "summary": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
+    "sourceName": "TechCrunch",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-16T20:22:00.000Z",
+    "category": "ai",
+    "keywords": [
+      "Making",
+      "embarrassing",
+      "home",
+      "videos",
+      "fun"
+    ],
+    "bannerClass": "from-slate-800 to-slate-600",
+    "isNew": true,
+    "url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
+    "summaryJa": "Camp Snap の最新ビデオカメラ CS-8 Mini は、レトロなホームビデオを再びクールに感じさせます。"
+  },
+  {
+    "id": "rss-housing-a81af71a5cb900",
+    "title": "Matic’s home insurance outlook shows premium growth slowing in 2027",
+    "summary": "Only 5 states had double-digit increases in 2026, down from 17 states in 2025, led by Nevada at 13.6%",
+    "sourceName": "HousingWire",
+    "sourceIcon": "🏘️",
+    "publishedAt": "2026-12-16T20:16:06.000Z",
+    "category": "housing",
+    "keywords": [
+      "Matic",
+      "home",
+      "insurance",
+      "outlook",
+      "shows"
+    ],
+    "bannerClass": "from-sky-950 to-cyan-950",
+    "isNew": true,
+    "url": "https://www.housingwire.com/articles/2027-home-insurance-outlook/"
+  },
+  {
+    "id": "rss-economy-75e51c1fb5ddd5",
+    "title": "Netflixは\"買わなくて正解\"だった？《買収された名門ワーナー》大作が大コケ&苦戦で､北米興収が｢約30年ぶり低水準｣に | ライフ | 東洋経済オンライン",
+    "summary": "2026年､ワーナー･ブラザース･ディスカバリーがスカイダンスに買収されました。伝統あるスタジオの最後を飾るのは､『デューン 砂の惑星 PART3』。ハリウッドのクリエイティビティは､ここからどうな…",
+    "sourceName": "東洋経済オンライン",
     "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T10:24:51.000Z",
+    "publishedAt": "2026-12-16T20:15:00.000Z",
     "category": "economy",
     "keywords": [
-      "りそな銀行",
-      "マンション管理組合の口座番号など漏えい可能性"
+      "Netflixは\"買わなくて正解\"だった",
+      "ライフ",
+      "東洋経済オンライン"
+    ],
+    "bannerClass": "from-green-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://toyokeizai.net/articles/-/967578?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": "rss-economy-1cc6b8a7e0722b",
+    "title": "New BBC licence fee plan for every household set out by culture secretary",
+    "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+    "sourceName": "BBC Business",
+    "sourceIcon": "¥",
+    "publishedAt": "2026-12-16T20:13:46.000Z",
+    "category": "economy",
+    "keywords": [
+      "BBC",
+      "licence",
+      "fee",
+      "plan",
+      "every"
     ],
     "bannerClass": "from-stone-800 to-neutral-700",
     "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20261216de92678"
+    "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+    "summaryJa": "BBCのマット・ブリティン局長は、BBCは国民にどのように提供するかを「再発明」する必要があると述べ、この計画を歓迎した。"
   },
   {
-    "id": "rss-market-5cc0425b973d3e",
-    "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-    "summary": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine.",
+    "id": "rss-economy-35693dcfe349ef",
+    "title": "野党 陸自「私的訓練」事件で情報共有のあり方などただす方針",
+    "summary": "陸上自衛隊の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件をめぐり、国会では17日、参議院の委員会で野党が小泉防衛大臣らに対し政府内での情報共有のあり方などをただす方針です。",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T20:09:18.000Z",
+    "category": "economy",
+    "keywords": [
+      "野党陸自「私的訓練」事件",
+      "練」事件で情報共有のあり",
+      "有のあり方などただす方針",
+      "だす方針"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20261217de92769"
+  },
+  {
+    "id": "rss-housing-49a35ac4ec0f8d",
+    "title": "Builder confidence drop flashes a wider U.S. economy warning",
+    "summary": "Homebuilder confidence in December reached a nearly 15-year low, its lowest point since April 2012",
+    "sourceName": "HousingWire",
+    "sourceIcon": "🏘️",
+    "publishedAt": "2026-12-16T20:06:47.000Z",
+    "category": "housing",
+    "keywords": [
+      "Builder",
+      "confidence",
+      "drop",
+      "flashes",
+      "wider"
+    ],
+    "bannerClass": "from-sky-950 to-cyan-950",
+    "isNew": true,
+    "url": "https://www.housingwire.com/articles/nahb-homebuilder-confidence-december/"
+  },
+  {
+    "id": "rss-market-f49fb989357378",
+    "title": "Options Action: A massive trade just happened in Anthropic",
+    "summary": "One of the biggest options trade of the day involved a bullish roll on Anthropic",
     "sourceName": "CNBC",
     "sourceIcon": "📈",
-    "publishedAt": "2026-12-16T10:21:11.000Z",
+    "publishedAt": "2026-12-16T20:02:07.000Z",
+    "category": "market",
+    "keywords": [
+      "Options",
+      "Action",
+      "massive",
+      "trade",
+      "happened"
+    ],
+    "bannerClass": "from-indigo-950 to-blue-800",
+    "isNew": true,
+    "url": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html"
+  },
+  {
+    "id": "rss-ai-515fec939f2b08",
+    "title": "10年続くサービスを支え、AI時代にも選ばれるRuby――活用は教育、海外へも",
+    "summary": "2026年12月3日、島根県松江市のくにびきメッセで「Ruby biz Grand prix 2026」の表彰式が開催された。12回目となる今回は、19件の応募から選ばれたファイナリスト7サービスに、大賞2点、特別賞3点、Ruby×ラーニング賞2点が贈られた。",
+    "sourceName": "ITmedia AI",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T20:00:00.000Z",
+    "category": "ai",
+    "keywords": [
+      "10年続くサービスを支え",
+      "AI時代にも選ばれるRuby――活用は教育",
+      "海外へも"
+    ],
+    "bannerClass": "from-sky-900 to-slate-800",
+    "isNew": true,
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news007.html"
+  },
+  {
+    "id": "rss-ai-671bb7251f132f",
+    "title": "「人月見積もり」も「人数課金ライセンス」もAIに追い付いていない レガシー移行で崩れる“契約の前提”",
+    "summary": "人月ベースの見積もり、ユーザー数に応じたライセンス体系、成果物の検収基準――。レガシーシステム移行にAI（人工知能）を活用する今、従来の契約の前提が崩れつつある。AIで工数を削減できても、それに比例して費用を抑えたり、移行期間を短縮したりできるとは限らない。発注者と受注者は、契約やプロジェクトの体制をどう見直すべきなのか。",
+    "sourceName": "ITmedia AI",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T20:00:00.000Z",
+    "category": "ai",
+    "keywords": [
+      "「人月見積もり」も「人数",
+      "も「人数課金ライセンス」",
+      "センス」もAIに追い付い",
+      "追い付いていないレガシー",
+      "レガシー移行で崩れる“契"
+    ],
+    "bannerClass": "from-sky-900 to-slate-800",
+    "isNew": true,
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news010.html"
+  },
+  {
+    "id": "rss-ai-c61325e897c6f7",
+    "title": "「Chrome拡張機能がマルウェアだった」 Webブラウザの安全性を巡る“3つの難題",
+    "summary": "SaaSや生成AIの普及によって、Webブラウザは企業の業務に欠かせない存在となった。一方、導入時には安全だった拡張機能が後から悪意のある機能を持つようになるなど、IT部門が見落としがちなリスクもある。IT部門がいま向き合うべきWebブラウザのリスクとは。",
+    "sourceName": "ITmedia AI",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T20:00:00.000Z",
+    "category": "ai",
+    "keywords": [
+      "「Chrome拡張機能がマルウェアだった」",
+      "Webブラウザの安全性を巡る“3つの難題"
+    ],
+    "bannerClass": "from-sky-900 to-slate-800",
+    "isNew": true,
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news014.html"
+  },
+  {
+    "id": "rss-economy-7d891f9a047be6",
+    "title": "｢年間ボーナス｣ランキングTOP100社 1位は20.9カ月分で1059万円！平均年収も2000万円超 ｢3位電通､2位朝日工業…｣ | キャリア・教育 | 東洋経済オンライン",
+    "summary": "年末に向けて話題となる｢冬のボーナス｣。民間主要企業の平均妥結額は過去最高を更新し､業界トップ企業では1000万円超の年間ボーナスも実現しています。志望先選びに必須の最新ランキングから､企業のリアル…",
+    "sourceName": "東洋経済オンライン",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T20:00:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "｢年間ボーナス｣ランキングTOP100社",
+      "1位は20.9カ月分で1059万円",
+      "平均年収も2000万円超",
+      "｢3位電通､2位朝日工業",
+      "キャリア"
+    ],
+    "bannerClass": "from-green-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://toyokeizai.net/articles/-/967498?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": "rss-banking-348709ce21d686",
+    "title": "House Democrats vow to subpoena banks, probe Epstein ties",
+    "summary": "Democrats on the House Oversight Committee plan to subpoena JPMorganChase and Deutsche Bank executives next year as they step up an investigation of Jeffrey Epstein’s sex-trafficking network.",
+    "sourceName": "American Banker",
+    "sourceIcon": "🇺🇸",
+    "publishedAt": "2026-12-16T19:58:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "House",
+      "Democrats",
+      "vow",
+      "subpoena",
+      "banks"
+    ],
+    "bannerClass": "from-blue-950 to-indigo-900",
+    "isNew": true,
+    "url": "https://www.americanbanker.com/news/house-democrats-vow-to-subpoena-banks-probe-epstein-ties"
+  },
+  {
+    "id": "rss-market-7fdb0ea7764c21",
+    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+    "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+    "sourceName": "CNBC",
+    "sourceIcon": "📈",
+    "publishedAt": "2026-12-16T19:37:50.000Z",
+    "category": "market",
+    "keywords": [
+      "Banks",
+      "record",
+      "losing",
+      "streak",
+      "plunges"
+    ],
+    "bannerClass": "from-indigo-950 to-blue-800",
+    "isNew": true,
+    "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+    "summaryJa": "投資家が財務省のイールドカーブ平坦化とサイバーセキュリティリスクを検討する中、2つの銀行ETFは火曜日の取引終了まで12取引連続で下落した。"
+  },
+  {
+    "id": "rss-economy-c2b7fe33e23954",
+    "title": "安保3文書 与党詰めの調整 合意すれば あす閣議決定方針",
+    "summary": "安全保障関連の3文書の年内の改定に向けて、自民党と日本維新の会は、きょう非核三原則の扱いや原子力潜水艦の保有の是非をめぐって詰めの調整を行い、合意したい考えです。政府は与党の合意が得られれば、あす3文…",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T19:16:02.000Z",
+    "category": "economy",
+    "keywords": [
+      "安保3文書",
+      "与党詰めの調整",
+      "合意すれば",
+      "あす閣議決定方針"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20261217de92761"
+  },
+  {
+    "id": "rss-ai-c0a2bc366fa1e4",
+    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+    "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+    "sourceName": "TechCrunch",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-16T19:13:34.000Z",
+    "category": "ai",
+    "keywords": [
+      "Cyera",
+      "cybersecurity",
+      "startup",
+      "focused",
+      "agent"
+    ],
+    "bannerClass": "from-slate-800 to-slate-600",
+    "isNew": true,
+    "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "summaryJa": "企業がエージェントの行動を監視および承認できるように設計されたソフトウェア プラットフォームを販売する Cyera の企業価値は現在 200 億ドルです。"
+  },
+  {
+    "id": "rss-housing-8caaad6b2ee8f9",
+    "title": "AD Mortgage survey shows originators are bullish on 2027 business expectations",
+    "summary": "Survey of 600 pros finds 70.6% expect 2027 origination volume to rise",
+    "sourceName": "HousingWire",
+    "sourceIcon": "🏘️",
+    "publishedAt": "2026-12-16T19:10:55.000Z",
+    "category": "housing",
+    "keywords": [
+      "Mortgage",
+      "survey",
+      "shows",
+      "originators",
+      "bullish"
+    ],
+    "bannerClass": "from-sky-950 to-cyan-950",
+    "isNew": true,
+    "url": "https://www.housingwire.com/articles/ad-mortgage-sentiment-index/"
+  },
+  {
+    "id": "rss-economy-f6df68171c7e30",
+    "title": "日銀が金融政策決定会合 利上げを最終判断の見通し",
+    "summary": "日銀は、きょうから金融政策決定会合を開きます。 前回の会合で基調的な物価上昇率が目標とする2％に達したと判断しましたが、金融環境は依然として緩和的で物価を押し上げる圧力がかかっているとして、政策金利…",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T19:09:07.000Z",
+    "category": "economy",
+    "keywords": [
+      "日銀が金融政策決定会合",
+      "利上げを最終判断の見通し"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20261216de92721"
+  },
+  {
+    "id": "rss-banking-9e8e7a2247a430",
+    "title": "NY AG investigation into Evolve breach digs up fresh details",
+    "summary": "The Arkansas bank has settled with the New York’s Attorney General for $1.1 million; its investigation found more reasons to hold the bank responsible for a 2023 ransomware attack.",
+    "sourceName": "American Banker",
+    "sourceIcon": "🇺🇸",
+    "publishedAt": "2026-12-16T19:08:51.000Z",
+    "category": "banking",
+    "keywords": [
+      "investigation",
+      "Evolve",
+      "breach",
+      "digs",
+      "fresh"
+    ],
+    "bannerClass": "from-blue-950 to-indigo-900",
+    "isNew": true,
+    "url": "https://www.americanbanker.com/news/ny-ag-investigation-into-evolve-breach-digs-up-fresh-details"
+  },
+  {
+    "id": "rss-housing-19e753b2b4a165",
+    "title": "RealScout launches Client AI Search for homebuyers",
+    "summary": "Client AI Search adds natural language queries and trade off suggestions inside RealScout",
+    "sourceName": "HousingWire",
+    "sourceIcon": "🏘️",
+    "publishedAt": "2026-12-16T19:00:00.000Z",
+    "category": "housing",
+    "keywords": [
+      "RealScout",
+      "launches",
+      "Client",
+      "Search",
+      "homebuyers"
+    ],
+    "bannerClass": "from-sky-950 to-cyan-950",
+    "isNew": true,
+    "url": "https://www.housingwire.com/articles/realscout-client-ai-search/"
+  },
+  {
+    "id": "rss-banking-7f71479d6fb2c1",
+    "title": "HUD launches Fair Housing probe into SouthState program",
+    "summary": "The investigation is the second launched by HUD in three months aimed at programs for underserved communities, with Wells Fargo also targeted by the department.",
+    "sourceName": "American Banker",
+    "sourceIcon": "🇺🇸",
+    "publishedAt": "2026-12-16T19:00:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "HUD",
+      "launches",
+      "Fair",
+      "Housing",
+      "probe"
+    ],
+    "bannerClass": "from-blue-950 to-indigo-900",
+    "isNew": true,
+    "url": "https://www.americanbanker.com/news/hud-launches-fair-housing-probe-into-southstate-program"
+  },
+  {
+    "id": "rss-housing-fb0b30939acf62",
+    "title": "Refi and HELOC demand is being reshaped as locked-in home equity reaches record levels",
+    "summary": "High-cost markets like San Jose and San Francisco lead in trapped equity per property, with much of it considered ‘extremely’ locked in",
+    "sourceName": "HousingWire",
+    "sourceIcon": "🏘️",
+    "publishedAt": "2026-12-16T18:58:10.000Z",
+    "category": "housing",
+    "keywords": [
+      "Refi",
+      "HELOC",
+      "demand",
+      "reshaped",
+      "locked-in"
+    ],
+    "bannerClass": "from-sky-950 to-cyan-950",
+    "isNew": true,
+    "url": "https://www.housingwire.com/articles/locked-in-home-equity-hits-record-12-6-trillion-q3-2026/"
+  },
+  {
+    "id": "rss-economy-8032789e36e683",
+    "title": "アシアナ航空が大韓航空と統合 38年の歴史に幕",
+    "summary": "韓国最大手の航空会社、大韓航空と国内2位のアシアナ航空が17日経営統合し、アシアナ航空は40年近くの歴史に幕を下ろしました。",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T18:57:26.000Z",
+    "category": "economy",
+    "keywords": [
+      "アシアナ航空が大韓航空と統合",
+      "38年の歴史に幕"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20261217de92745"
+  },
+  {
+    "id": "rss-housing-e951668cffd5a2",
+    "title": "2027 pressures homebuilders to modernize while cutting costs",
+    "summary": "TraceAir names Cyndie Roche to enterprise strategy as builders try to cut variance across land development and construction",
+    "sourceName": "HousingWire",
+    "sourceIcon": "🏘️",
+    "publishedAt": "2026-12-16T18:12:23.000Z",
+    "category": "housing",
+    "keywords": [
+      "2027",
+      "pressures",
+      "homebuilders",
+      "modernize",
+      "cutting"
+    ],
+    "bannerClass": "from-sky-950 to-cyan-950",
+    "isNew": true,
+    "url": "https://www.housingwire.com/articles/homebuilders-2027-cost-tech/"
+  },
+  {
+    "id": "rss-market-403501b1c3bcbb",
+    "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+    "summary": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
+    "sourceName": "CNBC",
+    "sourceIcon": "📈",
+    "publishedAt": "2026-12-16T18:01:41.000Z",
     "category": "market",
     "keywords": [
       "Trump",
-      "terminology",
-      "makes",
-      "G20",
-      "declaration"
+      "fortune",
+      "crypto",
+      "billions",
+      "family"
     ],
     "bannerClass": "from-indigo-950 to-blue-800",
     "isNew": true,
-    "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
-    "summaryJa": "G20のドラル宣言は成長とエネルギー安全保障を優先し、AIについてトランプ大統領の用語を使用し、気候変動とウクライナ戦争を省略している。"
+    "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+    "summaryJa": "ドナルド・トランプ大統領が暗号通貨を擁護する中、同氏一族のワールド・リバティ・ファイナンシャルは、トークン価格の下落とステーブルコイン準備金の減少による圧力の増大に直面している。"
   },
   {
-    "id": "rss-economy-4ef346ac7498b0",
-    "title": "妻の事故時SP不在は防衛相の判断",
-    "summary": "妻の事故時SP不在は防衛相の判断",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T10:16:51.000Z",
+    "id": "rss-ai-cf427f988965fe",
+    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+    "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+    "sourceName": "TechCrunch",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-16T18:00:00.000Z",
+    "category": "ai",
+    "keywords": [
+      "Cognition",
+      "acquires",
+      "Zellic",
+      "second",
+      "cyber"
+    ],
+    "bannerClass": "from-slate-800 to-slate-600",
+    "isNew": true,
+    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "summaryJa": "AI コーディング エージェントのメーカーである Devin は、サイバーセキュリティ製品の構築にあたり、別の新興企業を買収しました。"
+  },
+  {
+    "id": "rss-ai-ea8eb6cc78eee0",
+    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+    "sourceName": "TechCrunch",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-16T17:39:53.000Z",
+    "category": "ai",
+    "keywords": [
+      "Google",
+      "let",
+      "schools",
+      "switch",
+      "Search"
+    ],
+    "bannerClass": "from-slate-800 to-slate-600",
+    "isNew": true,
+    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+    "summaryJa": "Googleは以前、AIと検索の統合が深すぎるため、学校が検索へのアクセスを失うことなくAI機能を無効にできないと主張していた。"
+  },
+  {
+    "id": "rss-insurance-3d93a4dac6d744",
+    "title": "Farm Bill Clears House as Congress Races to Send It to Senate",
+    "summary": "The House passed a five-year farm bill last week that aims to shore up the federal safety net for farmers while delaying for two years looming changes to the nation’s nutrition assistance program that were part of the big Republican …",
+    "sourceName": "Insurance Journal",
+    "sourceIcon": "🛡️",
+    "publishedAt": "2026-12-16T17:27:48.000Z",
+    "category": "insurance",
+    "keywords": [
+      "Farm",
+      "Bill",
+      "Clears",
+      "House",
+      "Congress"
+    ],
+    "bannerClass": "from-slate-800 via-slate-700 to-amber-900/90",
+    "isNew": true,
+    "url": "https://www.insurancejournal.com/news/midwest/2026/12/16/896164.htm",
+    "summaryJa": "下院は先週、共和党の大きな政策の一環であった国の栄養支援プログラムの差し迫った変更を2年間延期する一方で、農家に対する連邦政府のセーフティネットを強化することを目的とした5年間の農業法案を可決した。"
+  },
+  {
+    "id": "rss-banking-0970e61ad2cb83",
+    "title": "Citi’s compliance chief is leaving next year",
+    "summary": "Tom Anderson, a multidecade veteran of the bank who rejoined in 2021, will be succeeded in April by Jennifer Taylor.",
+    "sourceName": "Banking Dive",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-16T17:24:55.000Z",
+    "category": "banking",
+    "keywords": [
+      "Citi",
+      "compliance",
+      "chief",
+      "leaving",
+      "next"
+    ],
+    "bannerClass": "from-slate-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://www.bankingdive.com/news/citi-compliance-chief-leaving-tom-anderson-jennifer-taylor/886062/"
+  },
+  {
+    "id": "rss-banking-38123074b223c4",
+    "title": "Bowman not sold on more hikes, ready to move past dots",
+    "summary": "Federal Reserve Vice Chair for Supervision Michelle Bowman said inflation is too high but wants to see how rate increases impact the economy before committing to more tightening.",
+    "sourceName": "American Banker",
+    "sourceIcon": "🇺🇸",
+    "publishedAt": "2026-12-16T17:22:34.000Z",
+    "category": "banking",
+    "keywords": [
+      "Bowman",
+      "sold",
+      "hikes",
+      "ready",
+      "move"
+    ],
+    "bannerClass": "from-blue-950 to-indigo-900",
+    "isNew": true,
+    "url": "https://www.americanbanker.com/news/bowman-not-sold-on-more-hikes-ready-to-move-past-dots"
+  },
+  {
+    "id": "rss-banking-1ed75f237e48af",
+    "title": "HUD investigating SouthState over mortgage lending",
+    "summary": "SouthState Bank’s five-year, $8.3 billion plan to serve certain communities may run afoul of the Fair Housing Act, the Department of Housing and Urban Development said.",
+    "sourceName": "Banking Dive",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-16T17:21:04.000Z",
+    "category": "banking",
+    "keywords": [
+      "HUD",
+      "investigating",
+      "SouthState",
+      "mortgage",
+      "lending"
+    ],
+    "bannerClass": "from-slate-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://www.bankingdive.com/news/hud-investigating-southstate-over-mortgage-lending/886059/"
+  },
+  {
+    "id": "rss-banking-fbf247ca9d9941",
+    "title": "How a fintech is trying to fill gaps when ‘buy buttons’ go global",
+    "summary": "Stablecoin technology firm Rain has acquired another fintech to support embedded payments across borders.",
+    "sourceName": "American Banker",
+    "sourceIcon": "🇺🇸",
+    "publishedAt": "2026-12-16T17:18:31.000Z",
+    "category": "banking",
+    "keywords": [
+      "fintech",
+      "trying",
+      "fill",
+      "gaps",
+      "buy"
+    ],
+    "bannerClass": "from-blue-950 to-indigo-900",
+    "isNew": true,
+    "url": "https://www.americanbanker.com/payments/news/how-a-fintech-is-trying-to-fill-gaps-when-buy-buttons-go-global"
+  },
+  {
+    "id": "rss-insurance-832133b88e4d87",
+    "title": "Damaged Frank Lloyd Wright Home in Mississippi Coming Back to Life",
+    "summary": "Mississippi’s sole surviving home designed by famed architect Frank Lloyd Wright is slowly coming apart at the seams. Belinda Stewart’s job is to sew — or rather solder — it back together. Stewart, a renowned preservation architect, is leading restoration …",
+    "sourceName": "Insurance Journal",
+    "sourceIcon": "🛡️",
+    "publishedAt": "2026-12-16T17:18:14.000Z",
+    "category": "insurance",
+    "keywords": [
+      "Damaged",
+      "Frank",
+      "Lloyd",
+      "Wright",
+      "Home"
+    ],
+    "bannerClass": "from-slate-800 via-slate-700 to-amber-900/90",
+    "isNew": true,
+    "url": "https://www.insurancejournal.com/news/southeast/2026/12/16/896151.htm",
+    "summaryJa": "著名な建築家フランク・ロイド・ライトが設計したミシシッピ州で唯一現存する住宅が、継ぎ目から徐々に剥がれ落ちている。ベリンダ・スチュワートの仕事は、それを縫い合わせる、というよりはんだ付けすることです。有名な保存建築家であるスチュワートが修復を主導しています…"
+  },
+  {
+    "id": "rss-ai-ddf77a776758ac",
+    "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+    "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
+    "sourceName": "TechCrunch",
+    "sourceIcon": "📰",
+    "publishedAt": "2026-12-16T17:17:57.000Z",
+    "category": "ai",
+    "keywords": [
+      "Fervo",
+      "Energy",
+      "gets",
+      "DOE",
+      "loan"
+    ],
+    "bannerClass": "from-slate-800 to-slate-600",
+    "isNew": true,
+    "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+    "summaryJa": "地熱スタートアップのファーボ・エナジーは、グーグル向けに建設中の大規模な発電所を完成させるために43億ドルの融資を受ける予定だ。最終的には容量が 1 GW にまで拡大する可能性があります。"
+  },
+  {
+    "id": "rss-insurance-9ca8cf8209bb3d",
+    "title": "Third Wave Insurance Services Acquires Texas’ TIA Group",
+    "summary": "Third Wave Insurance Services, through its operating subsidiary, Palmer & Cay, has acquired TIA Group Insurance Agency, an independent insurance brokerage firm based in San Antonio, Texas. Terms of the transaction were not disclosed. Founded in 2009 by Mark Vickery, …",
+    "sourceName": "Insurance Journal",
+    "sourceIcon": "🛡️",
+    "publishedAt": "2026-12-16T17:14:48.000Z",
+    "category": "insurance",
+    "keywords": [
+      "Third",
+      "Wave",
+      "Insurance",
+      "Services",
+      "Acquires"
+    ],
+    "bannerClass": "from-slate-800 via-slate-700 to-amber-900/90",
+    "isNew": true,
+    "url": "https://www.insurancejournal.com/news/southcentral/2026/12/16/896158.htm",
+    "summaryJa": "Third Wave Insurance Services は、その運営子会社である Palmer & Cay を通じて、テキサス州サンアントニオに本拠を置く独立系保険仲介会社 TIA Group Insurance Agency を買収しました。取引条件は明らかにされていない。 2009 年にマーク ヴィッカリーによって設立されました。"
+  },
+  {
+    "id": "rss-insurance-b080beb5df0252",
+    "title": "Inszone Acquires Missouri’s Webb Insurance",
+    "summary": "Inszone Insurance Services has acquired Webb Insurance, expanding the brokerage firm’sMissouri presence into the greater St. Louis market and welcoming a full-service independent agency with more than three decades of experience. Originally founded in 1973 by Billy H. Webb, Webb …",
+    "sourceName": "Insurance Journal",
+    "sourceIcon": "🛡️",
+    "publishedAt": "2026-12-16T17:12:12.000Z",
+    "category": "insurance",
+    "keywords": [
+      "Inszone",
+      "Acquires",
+      "Missouri",
+      "Webb",
+      "Insurance"
+    ],
+    "bannerClass": "from-slate-800 via-slate-700 to-amber-900/90",
+    "isNew": true,
+    "url": "https://www.insurancejournal.com/news/midwest/2026/12/16/896154.htm",
+    "summaryJa": "Inszone Insurance Services は Webb Insurance を買収し、ミズーリ州の証券会社の存在感をセントルイス大市場に拡大し、30 年以上の経験を持つフルサービスの独立代理店を迎え入れました。もともと 1973 年にビリー H. ウェッブ、ウェッブによって設立されました。"
+  },
+  {
+    "id": "rss-insurance-7fbd309c169d68",
+    "title": "Heritage Sees Rate Increases Around the US but Decreases of 4%-9% in Florida",
+    "summary": "Outside of Florida, property insurance rates for Heritage insurance companies will continue to climb about as much as claims inflation—perhaps 4% to 8% in coming years. But Florida will see the opposite: rate decreases by about the same amount, Tampa-based …",
+    "sourceName": "Insurance Journal",
+    "sourceIcon": "🛡️",
+    "publishedAt": "2026-12-16T17:07:56.000Z",
+    "category": "insurance",
+    "keywords": [
+      "Heritage",
+      "Sees",
+      "Rate",
+      "Increases",
+      "Decreases"
+    ],
+    "bannerClass": "from-slate-800 via-slate-700 to-amber-900/90",
+    "isNew": true,
+    "url": "https://www.insurancejournal.com/news/southeast/2026/12/16/896127.htm",
+    "summaryJa": "フロリダ以外では、ヘリテージ保険会社の損害保険料率は保険金のインフレとほぼ同じくらい上昇し続けるだろう (おそらく今後数年間で 4% から 8% になるだろう)。しかし、フロリダ州ではその逆が見られるでしょう。タンパを拠点とする場合、金利はほぼ同じ量だけ減少します。"
+  },
+  {
+    "id": "rss-economy-21816e2f9b1ea1",
+    "title": "Two arrested in fraud investigation at Evri",
+    "summary": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised.",
+    "sourceName": "BBC Business",
+    "sourceIcon": "¥",
+    "publishedAt": "2026-12-16T16:53:13.000Z",
     "category": "economy",
     "keywords": [
-      "妻の事故時SP不在は防衛",
-      "在は防衛相の判断"
+      "arrested",
+      "fraud",
+      "investigation",
+      "Evri"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+    "summaryJa": "今回の逮捕は、エヴリが荷物の分類方法を操作して宅配業者をだまし取ったとの主張に続くものである。"
+  },
+  {
+    "id": "rss-banking-dd971dea7122ee",
+    "title": "Warren escalates pressure on OCC’s Gould",
+    "summary": "“You went from being a cheerleader for Donald Trump to an accomplice for his corruption,” the senator told the comptroller over his agency’s conditional approval of a banking license for World Liberty Financial.",
+    "sourceName": "Banking Dive",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-16T16:13:36.000Z",
+    "category": "banking",
+    "keywords": [
+      "Warren",
+      "escalates",
+      "pressure",
+      "OCC",
+      "Gould"
+    ],
+    "bannerClass": "from-slate-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://www.bankingdive.com/news/warren-occ-gould-world-liberty-trust-charter-trump/886039/"
+  },
+  {
+    "id": "rss-banking-8f554558a0ef80",
+    "title": "Ramp raises $3bn at $78bn valuation",
+    "summary": "Expense management behemoth Ramp has closed its third major raise in a matter of months, securing $3 billion in a primary financing round at a $78 billion valuation.",
+    "sourceName": "Finextra",
+    "sourceIcon": "💳",
+    "publishedAt": "2026-12-16T16:04:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "Ramp",
+      "raises",
+      "3bn",
+      "78bn",
+      "valuation"
+    ],
+    "bannerClass": "from-indigo-900 to-blue-950",
+    "isNew": true,
+    "url": "https://www.finextra.com/newsarticle/48908/ramp-raises-3bn-at-78bn-valuation?utm_medium=rssfinextra&utm_source=finextrafeed"
+  },
+  {
+    "id": "rss-banking-6c8f81d62e3753",
+    "title": "Chime names Intuit exec as next CFO",
+    "summary": "Adam Meister joins Chime as it gears up to obtain a U.S. banking license. The fintech gave Meister an equity award that would be worth $25.3 million over four years if company stock stays at par.",
+    "sourceName": "Banking Dive",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-16T15:59:35.000Z",
+    "category": "banking",
+    "keywords": [
+      "Chime",
+      "names",
+      "Intuit",
+      "exec",
+      "next"
+    ],
+    "bannerClass": "from-slate-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://www.bankingdive.com/news/chime-names-intuit-exec-as-next-cfo/886033/"
+  },
+  {
+    "id": "rss-insurance-8f670f03568ec2",
+    "title": "CEA continuing to explore second or subsequent event funding, including reinsurance",
+    "summary": "This content is copyright to www.artemis.bm and should not appear anywhere else, or an infringement has occurred. At a Board meeting of the California Earthquake Authority (CEA) today, staff will present options for improving the sustainability of the insurer so it can effectively continue its operations if a major earthquake struck causing significant losses, with second or subsequent event reinsurance still on the table. This has been a topic of discussion at […] CEA continuing to explore second or subsequent event funding, including reinsurance was published by: www.Artemis.bm catastrophe bond deal directory our free weekly email newsletter here.",
+    "sourceName": "Artemis",
+    "sourceIcon": "🎯",
+    "publishedAt": "2026-12-16T15:40:14.000Z",
+    "category": "insurance",
+    "keywords": [
+      "CEA",
+      "continuing",
+      "explore",
+      "second",
+      "subsequent"
+    ],
+    "bannerClass": "from-violet-950 via-purple-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://www.artemis.bm/news/cea-continuing-to-explore-second-or-subsequent-event-funding-including-reinsurance/?utm_source=rss&utm_medium=rss&utm_campaign=cea-continuing-to-explore-second-or-subsequent-event-funding-including-reinsurance",
+    "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示することはできません。そうでない場合は、侵害が発生します。本日開催されるカリフォルニア地震庁（CEA）の理事会では、スタッフらが保険会社の持続可能性を向上させるための選択肢を提示する予定で、大地震が発生して多大な損失が発生した場合でも、2回目以降の再保険を検討したまま効果的に事業を継続できるようになる。これは、[…] CEA が再保険を含む 2 回目以降のイベント資金調達の検討を続けていることで議論のテーマとなっています。発行元: www.Artemis.bm 災害債券取引ディレクトリの毎週の無料メール"
+  },
+  {
+    "id": "rss-banking-528aa34f901eda",
+    "title": "Google's revamped Gemini agent gets purchasing power",
+    "summary": "Google has given its Gemini AI agent the ability to make purchases for users as part of a wider revamp designed to help it compete with Meta's Muse and OpenAI's Dots.",
+    "sourceName": "Finextra",
+    "sourceIcon": "💳",
+    "publishedAt": "2026-12-16T15:30:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "Google",
+      "revamped",
+      "Gemini",
+      "agent",
+      "gets"
+    ],
+    "bannerClass": "from-indigo-900 to-blue-950",
+    "isNew": true,
+    "url": "https://www.finextra.com/newsarticle/48907/googles-revamped-gemini-agent-gets-purchasing-power?utm_medium=rssfinextra&utm_source=finextrafeed"
+  },
+  {
+    "id": "rss-market-d2c80112d691fb",
+    "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+    "summary": "Homebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs.",
+    "sourceName": "CNBC",
+    "sourceIcon": "📈",
+    "publishedAt": "2026-12-16T15:27:07.000Z",
+    "category": "market",
+    "keywords": [
+      "Homebuilders",
+      "warn",
+      "frozen",
+      "housing",
+      "market"
+    ],
+    "bannerClass": "from-indigo-950 to-blue-800",
+    "isNew": true,
+    "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+    "summaryJa": "建設業者が金利上昇、経済の不確実性、コスト高に苦戦しているため、12月の住宅建設業者のセンチメントは15年ぶりの低水準に低下した。"
+  },
+  {
+    "id": "rss-banking-aa1af1e32cb061",
+    "title": "Klarna pays $16m to settle FTC buyer protection case",
+    "summary": "Klarna will pay $16 million to settle Federal Trade Commission allegations that the BNPL provider deceived consumers by falsely claiming that it provides buyer protection on every purchase.",
+    "sourceName": "Finextra",
+    "sourceIcon": "💳",
+    "publishedAt": "2026-12-16T15:16:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "Klarna",
+      "pays",
+      "16m",
+      "settle",
+      "FTC"
+    ],
+    "bannerClass": "from-indigo-900 to-blue-950",
+    "isNew": true,
+    "url": "https://www.finextra.com/newsarticle/48906/klarna-pays-16m-to-settle-ftc-buyer-protection-case?utm_medium=rssfinextra&utm_source=finextrafeed"
+  },
+  {
+    "id": "rss-economy-755a786cbcf3f8",
+    "title": "ホテル火災 客救助の米兵に感謝状",
+    "summary": "ホテル火災 客救助の米兵に感謝状",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T14:57:53.000Z",
+    "category": "economy",
+    "keywords": [
+      "ホテル火災",
+      "客救助の米兵に感謝状"
     ],
     "bannerClass": "from-amber-900 to-orange-950",
     "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6606480?source=rss"
+    "url": "https://news.yahoo.co.jp/pickup/6606503?source=rss"
   },
   {
-    "id": "rss-economy-c9e19b0168b3f9",
-    "title": "自維 中小企業の租税特別措置 縮小し継続も「廃止含め検討」",
-    "summary": "来年度の税制改正に向けて、自民・維新両党の税制調査会の幹部が協議し、今年度末に期限を迎える中小企業向けの「賃上げ促進税制」などの租税特別措置をめぐり、適用する要件を厳しくして措置を継続する一方、次の期…",
-    "sourceName": "NHKニュース",
+    "id": "rss-economy-f4eedefef28da7",
+    "title": "私的訓練 報道後も内部説明一貫か",
+    "summary": "私的訓練 報道後も内部説明一貫か",
+    "sourceName": "Yahoo!ニュース",
     "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T10:15:41.000Z",
+    "publishedAt": "2026-12-16T14:30:40.000Z",
     "category": "economy",
     "keywords": [
-      "自維",
-      "中小企業の租税特別措置",
-      "縮小し継続も「廃止含め検討」"
+      "私的訓練",
+      "報道後も内部説明一貫か"
     ],
-    "bannerClass": "from-stone-800 to-neutral-700",
+    "bannerClass": "from-amber-900 to-orange-950",
     "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20261216de92671"
+    "url": "https://news.yahoo.co.jp/pickup/6606501?source=rss"
   },
   {
-    "id": "rss-market-795935e6459df8",
-    "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-    "summary": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
-    "sourceName": "CNBC",
-    "sourceIcon": "📈",
-    "publishedAt": "2026-12-16T10:12:03.000Z",
-    "category": "market",
+    "id": "rss-banking-68173968d9aa32",
+    "title": "Brits flock to withdraw cash as Burnham warns of AI-led attack on banks",
+    "summary": "Brits have been rushing to withdraw cash as UK prime minister Andy Burnham warns that an AI-powered cyber-attack that leaves people unable to withdraw money could be weeks away.",
+    "sourceName": "Finextra",
+    "sourceIcon": "💳",
+    "publishedAt": "2026-12-16T14:27:00.000Z",
+    "category": "banking",
     "keywords": [
-      "Dow",
-      "Nasdaq",
-      "erased",
-      "2026",
-      "gains"
+      "Brits",
+      "flock",
+      "withdraw",
+      "cash",
+      "Burnham"
     ],
-    "bannerClass": "from-indigo-950 to-blue-800",
+    "bannerClass": "from-indigo-900 to-blue-950",
     "isNew": true,
-    "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html"
+    "url": "https://www.finextra.com/newsarticle/48905/brits-flock-to-withdraw-cash-as-burnham-warns-of-ai-led-attack-on-banks?utm_medium=rssfinextra&utm_source=finextrafeed"
   },
   {
-    "id": "rss-economy-0a60c9a8ded329",
-    "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-    "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+    "id": "rss-economy-525e9a4a169e51",
+    "title": "Travelodge criticised for ending bookings for rough sleepers",
+    "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
     "sourceName": "BBC Business",
     "sourceIcon": "¥",
-    "publishedAt": "2026-12-16T10:05:00.000Z",
+    "publishedAt": "2026-12-16T14:12:01.000Z",
     "category": "economy",
     "keywords": [
-      "Range",
-      "Wilko",
-      "Homebase",
-      "warn",
-      "customer"
+      "Travelodge",
+      "criticised",
+      "ending",
+      "bookings",
+      "rough"
     ],
     "bannerClass": "from-stone-800 to-neutral-700",
     "isNew": true,
-    "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-    "summaryJa": "ハイストリート小売店の親会社は、無許可の第三者が同社のシステムにアクセスしたと発表した。"
+    "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+    "summaryJa": "この格安チェーンは、自社のホテルは「複雑なニーズ」を抱えていることが多い路上から連れてこられた人々を収容するのに適した場所ではないと述べた。"
   },
   {
-    "id": "rss-ai_theory-34c9f14c5bbe47",
-    "title": "自分の自動車を自動運転に変える「openpilot」がついにバージョン「1.0」へ到達、200万件の運転を観察し学習",
-    "summary": "comma.aiが提供するオープンソースの自動運転システム「openpilot」は、「openpilot 0.1 alpha」が初めてリリースされてから10年を経て、ついに「openpilot 1.0」が公開されました。 続きを読む...",
+    "id": "rss-insurance-d7602e965f4c70",
+    "title": "Ariel SSPE approved as new Brazilian insurance-linked securities (LRS) structure",
+    "summary": "This content is copyright to www.artemis.bm and should not appear anywhere else, or an infringement has occurred. Ariel Sociedade Seguradora de Propósito Específico S.A. (Ariel SSPE), the insurance-linked securities (ILS) platform in Brazil, has now received the necessary regulatory approvals to undertake business in Brazil’s Letras de Risco de Seguro (LRS, Insurance Risk Letters) market, the country’s unique ILS instrument. Ariel SSPE launched earlier this year and at the time became Brazil’s […] Ariel SSPE approved as new Brazilian insurance-linked securities (LRS) structure was published by: www.Artemis.bm catastrophe bond deal directory our free weekly email newsletter here.",
+    "sourceName": "Artemis",
+    "sourceIcon": "🎯",
+    "publishedAt": "2026-12-16T14:00:51.000Z",
+    "category": "insurance",
+    "keywords": [
+      "Ariel",
+      "SSPE",
+      "approved",
+      "Brazilian",
+      "insurance-linked"
+    ],
+    "bannerClass": "from-violet-950 via-purple-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://www.artemis.bm/news/ariel-sspe-approved-as-new-brazilian-insurance-linked-securities-lrs-structure/?utm_source=rss&utm_medium=rss&utm_campaign=ariel-sspe-approved-as-new-brazilian-insurance-linked-securities-lrs-structure",
+    "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示することはできません。そうでない場合は、侵害が発生します。ブラジルの保険リンク証券（ILS）プラットフォームであるアリエル・ソシエダーデ・セグラドーラ・デ・プロポシト・エスペフィコS.A.（アリエルSSPE）は、同国独自のILS手段であるブラジルのレトラス・デ・リスコ・デ・セグロ（LRS、保険リスクレター）市場で事業を行うために必要な規制当局の承認を取得した。アリエル SSPE は今年初めに発足し、当時ブラジルの […] アリエル SSPE がブラジルの新しい保険リンク証券 (LRS) 構造として承認されました。発行元: www.Artemis.bm 災害債券取引 d"
+  },
+  {
+    "id": "rss-ai_theory-a8a48bab93ce07",
+    "title": "AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能",
+    "summary": "AIエージェントにドキュメントやウェブページを生成させると成果物がチャット履歴に埋もれて探しにくくなったり、特定のAIサービスに閉じ込められて共有しにくくなったりします。こうした課題を解決するため、AIと外部ツールを連携させる標準規格のMCPに対応するさまざまなAIエージェントが作成したHTML・Markdown・PDFなどを自身のCloudflare環境で公開し、バージョン管理や複数人での共有まで行えるオープンソースのプラットフォームが「Open Artifacts」です。 続きを読む...",
     "sourceName": "GIGAZINE",
     "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T10:00:00.000Z",
+    "publishedAt": "2026-12-16T14:00:00.000Z",
     "category": "ai_theory",
     "keywords": [
-      "自分の自動車を自動運転に",
-      "動運転に変える「open",
-      "openpilot」がつ",
-      "t」がついにバージョン「",
-      "ジョン「1.0」へ到達、"
+      "AIの成果物を公開",
+      "Artifacts」",
+      "Cloudflare",
+      "Workers上で複数人での共有も可能"
     ],
     "bannerClass": "from-fuchsia-950 to-violet-900",
     "isNew": true,
-    "url": "https://gigazine.net/news/20261216-openpilot-1-0/"
+    "url": "https://gigazine.net/news/20261216-open-artifacts/"
+  },
+  {
+    "id": "rss-economy-de57ade668099e",
+    "title": "G20 米大統領の「G2」演出目立つ",
+    "summary": "G20 米大統領の「G2」演出目立つ",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T13:44:19.000Z",
+    "category": "economy",
+    "keywords": [
+      "G20",
+      "米大統領の「G2」演出目立つ"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://news.yahoo.co.jp/pickup/6606499?source=rss"
+  },
+  {
+    "id": "rss-economy-5a3d1084023d28",
+    "title": "世界で341人拘束 報道の自由は",
+    "summary": "世界で341人拘束 報道の自由は",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T13:15:19.000Z",
+    "category": "economy",
+    "keywords": [
+      "世界で341人拘束",
+      "報道の自由は"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://news.yahoo.co.jp/pickup/6606497?source=rss"
+  },
+  {
+    "id": "rss-economy-f11ef605fa8347",
+    "title": "最強開運日 宝くじ売り場に人人人",
+    "summary": "最強開運日 宝くじ売り場に人人人",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T13:03:53.000Z",
+    "category": "economy",
+    "keywords": [
+      "最強開運日",
+      "宝くじ売り場に人人人"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://news.yahoo.co.jp/pickup/6606495?source=rss"
+  },
+  {
+    "id": "rss-housing-1dfc4434ca914c",
+    "title": "No Guest Room, No Problem: Holiday Houseguests Are Happy to Crash on the Couch",
+    "summary": "Most U.S. residents would offer overnight visitors a traditional bed, but most guests are flexible: 55% of them would be willing to sleep on a pull-out couch, 50% would accept an air mattress and 49% would sleep on a regular couch. This is from a new Redfin survey. Gen Z is the least picky about […] The post No Guest Room, No Problem: Holiday Houseguests Are Happy to Crash on the Couch appeared first on Redfin Real Estate News.",
+    "sourceName": "Redfin News",
+    "sourceIcon": "🔑",
+    "publishedAt": "2026-12-16T13:00:52.000Z",
+    "category": "housing",
+    "keywords": [
+      "Guest",
+      "Room",
+      "Problem",
+      "Holiday",
+      "Houseguests"
+    ],
+    "bannerClass": "from-slate-800 to-cyan-900",
+    "isNew": true,
+    "url": "https://www.redfin.com/news/holiday-hosting-survey/"
+  },
+  {
+    "id": "rss-ai_theory-1a9c3ca00b1ec3",
+    "title": "国際的な犯罪組織はAIや仮想通貨マイニングに使われるハードウェアを盗むため輸送中のトラックを狙っている",
+    "summary": "近年は世界的なAI需要の増加に伴い、AIのトレーニングや実行に使われるチップの価格が高騰しています。経済紙のBloombergが、国際的な犯罪組織がAIや仮想通貨マイニングに使われるハードウェアを盗もうとする動きが活発化していると報じました。 続きを読む...",
+    "sourceName": "GIGAZINE",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T13:00:00.000Z",
+    "category": "ai_theory",
+    "keywords": [
+      "国際的な犯罪組織はAIや",
+      "はAIや仮想通貨マイニン",
+      "マイニングに使われるハー",
+      "れるハードウェアを盗むた",
+      "を盗むため輸送中のトラッ"
+    ],
+    "bannerClass": "from-fuchsia-950 to-violet-900",
+    "isNew": true,
+    "url": "https://gigazine.net/news/20261216-cargo-theft-surges-ai-chips-crypto/"
+  },
+  {
+    "id": "rss-insurance-a6ae7de5778b7b",
+    "title": "Progressive targets further price reduction for still $125m Bonanza Re 2026-1 cat bond",
+    "summary": "This content is copyright to www.artemis.bm and should not appear anywhere else, or an infringement has occurred. US insurance company Progressive continues to target $125 million of annual aggregate, multi-peril reinsurance protection from its Bonanza Re Ltd. (Series 2026-1) cat bond sponsorship, but for a second time the price guidance has been lowered for the tranches of discount notes on offer, this publication has learned. Progressive made its return to the catastrophe […] Progressive targets further price reduction for still $125m Bonanza Re 2026-1 cat bond was published by: www.Artemis.bm catastrophe bond deal directory our free weekly email newsletter here.",
+    "sourceName": "Artemis",
+    "sourceIcon": "🎯",
+    "publishedAt": "2026-12-16T12:45:59.000Z",
+    "category": "insurance",
+    "keywords": [
+      "Progressive",
+      "targets",
+      "further",
+      "price",
+      "reduction"
+    ],
+    "bannerClass": "from-violet-950 via-purple-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://www.artemis.bm/news/progressive-targets-further-price-reduction-for-still-125m-bonanza-re-2026-1-cat-bond/?utm_source=rss&utm_medium=rss&utm_campaign=progressive-targets-further-price-reduction-for-still-125m-bonanza-re-2026-1-cat-bond",
+    "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示することはできません。そうでない場合は、侵害が発生します。米国の保険会社プログレッシブは、ボナンザ・リー社（シリーズ2026-1）のキャットボンドスポンサーシップによる、年間総額1億2,500万ドルの複数危険再保険保護を引き続き目標としているが、提供されている割引券のトランシェの価格ガイダンスが2度目に引き下げられたことが本誌で判明した。プログレッシブは大惨事への復帰を果たした […] プログレッシブは、依然として 1 億 2,500 万ドルのさらなる価格引き下げを目指している Bonanza Re 2026-1 Cat Bond の発行元: www.Artemis.bm Catastrophe Bond Deal Directory our f"
+  },
+  {
+    "id": "rss-banking-74e4672058c809",
+    "title": "Banks must place strict rules on what AI agents can do for customers",
+    "summary": "Keeping customers safe in an age of AI may require banks to add some friction to transactions undertaken by AI agents. Banks should oblige customers to articulate explicit limits on what an AI can do for them.",
+    "sourceName": "American Banker",
+    "sourceIcon": "🇺🇸",
+    "publishedAt": "2026-12-16T12:30:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "Banks",
+      "must",
+      "place",
+      "strict",
+      "rules"
+    ],
+    "bannerClass": "from-blue-950 to-indigo-900",
+    "isNew": true,
+    "url": "https://www.americanbanker.com/opinion/banks-must-place-strict-rules-on-what-ai-agents-can-do-for-customers"
+  },
+  {
+    "id": "rss-economy-428c317337fd4a",
+    "title": "What is happening to UK prices?",
+    "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
+    "sourceName": "BBC Business",
+    "sourceIcon": "¥",
+    "publishedAt": "2026-12-16T12:28:25.000Z",
+    "category": "economy",
+    "keywords": [
+      "happening",
+      "prices"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+    "summaryJa": "英国のインフレ率は9月に上昇し、ガソリンとディーゼル価格の上昇が押し上げた。"
+  },
+  {
+    "id": "rss-ai_theory-280c702cec0d34",
+    "title": "メモリ不足のせいで既製品からリサイクルした「再生メモリ」搭載スマホの世界出荷台数が2026年の約2000万台から2027年には5000万台以上に増加する見通し",
+    "summary": "メモリ価格の高騰と供給不足により、一度流通・使用されたメモリを回収し、メーカーや販売店独自の基準で検査・選別して正常動作を確認したうえで再利用する「再生メモリ」を搭載したスマートフォンの出荷が増えています。市場調査会社のCounterpoint Researchが2026年12月14日に公開したレポートでは、再生メモリを搭載したスマートフォンの出荷台数は2026年に約2000万台となり、2027年には5000万台に倍増する見通しが示されたほか、世界のスマートフォン出荷台数に占める再生メモリの割合も2026年の1.9％から2027年には4.9％に上昇すると予測されています。 続きを読む...",
+    "sourceName": "GIGAZINE",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T12:00:00.000Z",
+    "category": "ai_theory",
+    "keywords": [
+      "メモリ不足のせいで既製品",
+      "で既製品からリサイクルし",
+      "イクルした「再生メモリ」",
+      "メモリ」搭載スマホの世界",
+      "ホの世界出荷台数が202"
+    ],
+    "bannerClass": "from-fuchsia-950 to-violet-900",
+    "isNew": true,
+    "url": "https://gigazine.net/news/20261216-refurbished-memory-2027/"
+  },
+  {
+    "id": "rss-insurance-1a7b87756ead61",
+    "title": "TSR projects 8 Atlantic hurricanes, 4 major in extended range 2027 season forecast",
+    "summary": "This content is copyright to www.artemis.bm and should not appear anywhere else, or an infringement has occurred. Tropical Storm Risk (TSR) has published its extended range forecast for the 2027 Atlantic hurricane season, projecting 16 named storms, 8 hurricanes and 4 major hurricanes, while saying it expects next year will see activity levels around 25% above the norm. With more than six months to run until the next Atlantic hurricane season officially […] TSR projects 8 Atlantic hurricanes, 4 major in extended range 2027 season forecast was published by: www.Artemis.bm catastrophe bond deal directory our free weekly email newsletter here.",
+    "sourceName": "Artemis",
+    "sourceIcon": "🎯",
+    "publishedAt": "2026-12-16T11:30:51.000Z",
+    "category": "insurance",
+    "keywords": [
+      "TSR",
+      "projects",
+      "Atlantic",
+      "hurricanes",
+      "major"
+    ],
+    "bannerClass": "from-violet-950 via-purple-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://www.artemis.bm/news/tsr-projects-8-atlantic-hurricanes-4-major-in-extended-range-2027-season-forecast/?utm_source=rss&utm_medium=rss&utm_campaign=tsr-projects-8-atlantic-hurricanes-4-major-in-extended-range-2027-season-forecast",
+    "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示することはできません。そうでない場合は、侵害が発生します。熱帯低気圧リスク（TSR）は、2027年の大西洋ハリケーンシーズンの拡大範囲予測を発表し、16の名前付き暴風雨、8つのハリケーン、4つの大型ハリケーンを予測する一方、来年の活動レベルは平年を約25％上回ると予想していると述べた。次の大西洋ハリケーンの正式なシーズンまであと半年以上ある […] TSR プロジェクト、大西洋ハリケーン 8 個、広範囲でメジャー 4 個の 2027 年シーズン予測の発行元: www.Artemis.bm 災害債券取引ディレクトリ 当社の無料週刊電子メール ニュースレット"
+  },
+  {
+    "id": "rss-banking-e86c4abd718a35",
+    "title": "Umnia Bank taps Atos and Backbase to overhaul digital platform",
+    "summary": "Backbase will supply the underlying software platform, while Atos will handle systems integration, cloud implementation, and cybersecurity.",
+    "sourceName": "Retail Banker International",
+    "sourceIcon": "🌍",
+    "publishedAt": "2026-12-16T11:16:44.000Z",
+    "category": "banking",
+    "keywords": [
+      "Umnia",
+      "Bank",
+      "taps",
+      "Atos",
+      "Backbase"
+    ],
+    "bannerClass": "from-indigo-900 to-blue-950",
+    "isNew": true,
+    "url": "https://www.retailbankerinternational.com/news/umnia-bank-atos-backbase/"
+  },
+  {
+    "id": "rss-ai_theory-6a3ce731e0f500",
+    "title": "AIエージェントを認定オンライン大学に入学させユーザーは何も学ばないまま準学士号の取得に成功",
+    "summary": "OpenAIで働くソフトウェアエンジニアのライリー・ウォルツ氏が、「AIエージェントを使ってオンライン大学で準学士号を取得した」と報告しています。 続きを読む...",
+    "sourceName": "GIGAZINE",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T11:00:00.000Z",
+    "category": "ai_theory",
+    "keywords": [
+      "AIエージェントを認定オ",
+      "を認定オンライン大学に入",
+      "大学に入学させユーザーは",
+      "ーザーは何も学ばないまま",
+      "ないまま準学士号の取得に"
+    ],
+    "bannerClass": "from-fuchsia-950 to-violet-900",
+    "isNew": true,
+    "url": "https://gigazine.net/news/20261216-ai-agent-graduated-college/"
+  },
+  {
+    "id": "rss-ai_theory-376a7ac06f817b",
+    "title": "「AI企業に社員と同等の権限を持った独立監査者を設置する仕組み」を作るべくAnthropicが7個のポリシーを提言",
+    "summary": "AI企業・Anthropicは最も強力なAIモデルによる壊滅的なリスクに政府がどのように対処すべきかについて、2026年6月に最先端モデルの独立評価を義務付けることを提唱し、2026年9月にはダリオ・アモデイCEOが開発者に対し「社内の安全担当者と同等のアクセス権限を持つ評価担当者を社内に配置するべき」など主張しました。12月15日には新たに、業界全体で外部からの組み込み型評価が義務付けられるべきとして、政策立案者に対し2027年までにそのような法律を制定するようAnthropicは求めています。 続きを読む...",
+    "sourceName": "GIGAZINE",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T10:55:00.000Z",
+    "category": "ai_theory",
+    "keywords": [
+      "「AI企業に社員と同等の",
+      "と同等の権限を持った独立",
+      "った独立監査者を設置する",
+      "設置する仕組み」を作るべ",
+      "を作るべくAnthrop"
+    ],
+    "bannerClass": "from-fuchsia-950 to-violet-900",
+    "isNew": true,
+    "url": "https://gigazine.net/news/20261216-anthropic-policy-principles/"
+  },
+  {
+    "id": "rss-banking-4f463fc9f719c5",
+    "title": "How engineers at American Express, U.S. Bank own AI work",
+    "summary": "Accountability and judgment remain critical skills for engineers as their roles evolve toward managing AI outputs.",
+    "sourceName": "Banking Dive",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2026-12-16T10:52:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "engineers",
+      "American",
+      "Express",
+      "Bank",
+      "own"
+    ],
+    "bannerClass": "from-slate-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://www.bankingdive.com/news/american-express-us-bank-ai-engineers/885955/"
+  },
+  {
+    "id": "rss-banking-828b913f2c9857",
+    "title": "CCI approves Bank of America Group’s planned investment in Jio Credit",
+    "summary": "NB Holdings, financial holding company within BofA, will obtain the stake via subscription to certain securities in Jio Credit.",
+    "sourceName": "Retail Banker International",
+    "sourceIcon": "🌍",
+    "publishedAt": "2026-12-16T10:48:50.000Z",
+    "category": "banking",
+    "keywords": [
+      "CCI",
+      "approves",
+      "Bank",
+      "America",
+      "Group"
+    ],
+    "bannerClass": "from-indigo-900 to-blue-950",
+    "isNew": true,
+    "url": "https://www.retailbankerinternational.com/news/cci-bank-of-america-group-jio-credit/"
+  },
+  {
+    "id": "rss-economy-ccdb6027cb1896",
+    "title": "「“訓練”参加を口外で隊員に金銭要求」遺族が防衛省に伝える",
+    "summary": "「私的な訓練」と称した集まりに参加した陸上自衛隊の25歳の隊員が死亡した事件で、防衛省は隊員が死亡したその日のうちに遺族から、「『訓練』への参加を口外したことで隊員が主催者側から金銭を要求されていたよ…",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T10:41:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "「“訓練”参加を口外で隊",
+      "口外で隊員に金銭要求」遺",
+      "要求」遺族が防衛省に伝え",
+      "省に伝える"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20261216de92291"
+  },
+  {
+    "id": "rss-insurance-996f1fb4bae814",
+    "title": "Insured catastrophe losses set to fall under $100bn in 2026, first time in seven years: Swiss Re",
+    "summary": "This content is copyright to www.artemis.bm and should not appear anywhere else, or an infringement has occurred. For the first time in seven years, 2026 will see global insured losses from natural catastrophe events end the year at below US $100 billion, according to Swiss Re Institute, with the research part of the reinsurer forecasting a total of around US $90 billion for the year. An exceptionally quiet Atlantic hurricane season, fueled by […] Insured catastrophe losses set to fall under $100bn in 2026, first time in seven years: Swiss Re was published by: www.Artemis.bm catastrophe bond deal directory our free weekly email newsletter here.",
+    "sourceName": "Artemis",
+    "sourceIcon": "🎯",
+    "publishedAt": "2026-12-16T10:30:20.000Z",
+    "category": "insurance",
+    "keywords": [
+      "Insured",
+      "catastrophe",
+      "losses",
+      "set",
+      "fall"
+    ],
+    "bannerClass": "from-violet-950 via-purple-900 to-indigo-950",
+    "isNew": true,
+    "url": "https://www.artemis.bm/news/insured-catastrophe-losses-set-to-fall-under-100bn-in-2026-first-time-in-seven-years-swiss-re/?utm_source=rss&utm_medium=rss&utm_campaign=insured-catastrophe-losses-set-to-fall-under-100bn-in-2026-first-time-in-seven-years-swiss-re",
+    "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示することはできません。そうでない場合は、侵害が発生します。スイス・リー・インスティテュートによると、2026年には7年ぶりに自然災害による世界の保険損失が年末時点で1,000億米ドルを下回り、再保険会社の調査部門では年間総額約900億米ドルと予想されている。例外的に静かな大西洋ハリケーンシーズンは、[…] 災害保険の損失が 2026 年に 7 年ぶりに 1,000 億ドル未満に減少する見込み: Swiss Re の発行元: www.Artemis.bm 災害債券取引ディレクトリ 当社の毎週の無料電子メール ニュース"
   },
   {
     "id": "rss-economy-296d17000aa35e",
@@ -1041,150 +2216,8 @@
     "url": "https://toyokeizai.net/articles/-/967811?utm_source=rss&utm_medium=http&utm_campaign=link_back"
   },
   {
-    "id": "rss-housing-5e201fd304047b",
-    "title": "Exclusive: ICE opens mortgage platforms to clients’ AI tools in limited release",
-    "summary": "ICE is working with a select group of lenders and seeking servicing partners",
-    "sourceName": "HousingWire",
-    "sourceIcon": "🏘️",
-    "publishedAt": "2026-12-16T10:00:00.000Z",
-    "category": "housing",
-    "keywords": [
-      "Exclusive",
-      "ICE",
-      "opens",
-      "mortgage",
-      "platforms"
-    ],
-    "bannerClass": "from-sky-950 to-cyan-950",
-    "isNew": true,
-    "url": "https://www.housingwire.com/articles/ice-ai-connectors-encompass-msp/"
-  },
-  {
-    "id": "rss-economy-27acc5c834af5b",
-    "title": "エヌビディア フアンCEOさらに多くの女性と関係の報道",
-    "summary": "アメリカの有力紙、「ニューヨーク・タイムズ」は、半導体大手「エヌビディア」のジェンスン・フアンCEOがこれまで明らかにしていた以外に複数の外国人女性と親密な関係にあったことを認めたと報じました。 連…",
-    "sourceName": "NHKニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T09:52:20.000Z",
-    "category": "economy",
-    "keywords": [
-      "エヌビディア",
-      "フアンCEOさらに多くの女性と関係の報道"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20261216de92657"
-  },
-  {
-    "id": "rss-ai_theory-8f8f67874a1d2c",
-    "title": "2026年12月16日のヘッドラインニュース",
-    "summary": "2026年12月16日から松のやで「有頭大海老フライ」が食べられるようになりました。通常の海老フライより大きな尾頭付きの海老を豪快に揚げた一品で、頭から尻尾まで丸ごと楽しめます。定食の価格は税込1390円です。 続きを読む...",
-    "sourceName": "GIGAZINE",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T09:48:00.000Z",
-    "category": "ai_theory",
-    "keywords": [
-      "2026年12月16日の",
-      "16日のヘッドラインニュ",
-      "インニュース"
-    ],
-    "bannerClass": "from-fuchsia-950 to-violet-900",
-    "isNew": true,
-    "url": "https://gigazine.net/news/20261216-headline/"
-  },
-  {
-    "id": "rss-economy-113685da2489bf",
-    "title": "安保3文書 自民と維新が協議 週内の閣議決定視野に詰めの調整",
-    "summary": "安全保障関連の3文書の年内の改定に向けて、自民党と日本維新の会の作業チームが協議を行い、非核三原則の扱いや原子力潜水艦の保有の是非をめぐって意見を交わしました。 16日は結論が出なかったものの、両党は…",
-    "sourceName": "NHKニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T09:45:42.000Z",
-    "category": "economy",
-    "keywords": [
-      "安保3文書",
-      "自民と維新が協議",
-      "週内の閣議決定視野に詰めの調整"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20261216de92652"
-  },
-  {
-    "id": "rss-ai_theory-6bbc1eb24c29cf",
-    "title": "OpenAIが「AIのもとで人間が主体的に意思決定し続けるために進歩の遅れも受け入れるべき」と提言",
-    "summary": "OpenAIのサム・アルトマンCEOによる「人類は高性能AIがどれだけ賢くなれるか決める必要がある」という発表に続いて、アライメント担当責任者のカイ・チェン氏が「超知能の時代における人間の理解の維持」という記事を発表しました。 続きを読む...",
-    "sourceName": "GIGAZINE",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T09:45:00.000Z",
-    "category": "ai_theory",
-    "keywords": [
-      "OpenAIが「AIのも",
-      "AIのもとで人間が主体的",
-      "が主体的に意思決定し続け",
-      "定し続けるために進歩の遅",
-      "進歩の遅れも受け入れるべ"
-    ],
-    "bannerClass": "from-fuchsia-950 to-violet-900",
-    "isNew": true,
-    "url": "https://gigazine.net/news/20261216-openai-preserving-human-understanding/"
-  },
-  {
-    "id": "rss-ai_theory-5c9229c9854c7c",
-    "title": "OpenAIがAI規制のための新しい連邦機関の設立を議会や政府に提案",
-    "summary": "OpenAIのサム・アルトマンCEOやグレッグ・ブロックマン会長が、AIが人の制御下に収まるよう制限をかけるための新たな連邦機関などを設立するよう、政府や議会に働きかけていることが明らかになりました。 続きを読む...",
-    "sourceName": "GIGAZINE",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T09:30:00.000Z",
-    "category": "ai_theory",
-    "keywords": [
-      "OpenAIがAI規制の",
-      "I規制のための新しい連邦",
-      "しい連邦機関の設立を議会",
-      "立を議会や政府に提案",
-      "提案"
-    ],
-    "bannerClass": "from-fuchsia-950 to-violet-900",
-    "isNew": true,
-    "url": "https://gigazine.net/news/20261216-openai-try-to-shape-ai-regulation-agencies/"
-  },
-  {
-    "id": "rss-ai_theory-519cb9f721fe0a",
-    "title": "iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される",
-    "summary": "iPhoneやiPadでアプリ同士を隔離するセキュリティ機能「サンドボックス」を突破し、他のアプリが保存しているデータを読み書きできるゼロデイ脆弱(ぜいじゃく)性「hotd0g」が公開されました。発見者はAppleに報告してから約5カ月が経過しても修正されなかったことを受け、脆弱性の詳細と実証コードを公開しています。 続きを読む...",
-    "sourceName": "GIGAZINE",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T09:23:00.000Z",
-    "category": "ai_theory",
-    "keywords": [
-      "iPhoneやiPadの",
-      "Padのアプリが他のアプ",
-      "他のアプリのデータを読み",
-      "タを読み書き・改変できる",
-      "変できるiOSのゼロデイ"
-    ],
-    "bannerClass": "from-fuchsia-950 to-violet-900",
-    "isNew": true,
-    "url": "https://gigazine.net/news/20261216-hotd0g-ios/"
-  },
-  {
-    "id": "rss-economy-6d05481f061481",
-    "title": "子が夜泣き 眠れぬ母が集うカフェ",
-    "summary": "子が夜泣き 眠れぬ母が集うカフェ",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T09:14:34.000Z",
-    "category": "economy",
-    "keywords": [
-      "子が夜泣き",
-      "眠れぬ母が集うカフェ"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6606478?source=rss"
-  },
-  {
     "id": "rss-economy-bd9ab6075ca301",
-    "title": "UK inflation rate remains at 3.6%",
+    "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
     "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
     "sourceName": "BBC Business",
     "sourceIcon": "¥",
@@ -1193,48 +2226,14 @@
     "keywords": [
       "inflation",
       "rate",
-      "remains"
+      "holds",
+      "steady",
+      "cheaper"
     ],
     "bannerClass": "from-stone-800 to-neutral-700",
     "isNew": true,
     "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
     "summaryJa": "国家統計局によると、ディーゼルとガソリンの価格低下が食料品や衣料品のインフレ上昇を相殺するのに役立っているという。"
-  },
-  {
-    "id": "rss-economy-02afdb071a1b5c",
-    "title": "Government to propose £150 fee on all households to fund BBC",
-    "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
-    "sourceName": "BBC Business",
-    "sourceIcon": "¥",
-    "publishedAt": "2026-12-16T09:09:25.000Z",
-    "category": "economy",
-    "keywords": [
-      "Government",
-      "propose",
-      "150",
-      "fee",
-      "households"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-    "summaryJa": "首相は、新しいモデルの下では「全員に寄付を求められる」と述べ、ライセンス料は180ポンドから引き下げられる予定だ。"
-  },
-  {
-    "id": "rss-economy-d9e5a6e0a699c9",
-    "title": "アスベスト労災認定 年千人超続く",
-    "summary": "アスベスト労災認定 年千人超続く",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T09:07:01.000Z",
-    "category": "economy",
-    "keywords": [
-      "アスベスト労災認定",
-      "年千人超続く"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6606472?source=rss"
   },
   {
     "id": "rss-insurance-13c2ce511b8dc4",
@@ -1254,7 +2253,7 @@
     "bannerClass": "from-violet-950 via-purple-900 to-indigo-950",
     "isNew": true,
     "url": "https://www.artemis.bm/news/twia-board-adds-katrisk-to-new-cat-model-weights-2027-pml-indicated-higher-at-4-78bn/?utm_source=rss&utm_medium=rss&utm_campaign=twia-board-adds-katrisk-to-new-cat-model-weights-2027-pml-indicated-higher-at-4-78bn",
-    "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示しないでください。そうでない場合は、侵害が発生します。テキサス暴風雨保険協会（TWIA）理事会は昨日会合を開き、2027年の50年に1度のPMを導き出すためのリスクモデルをブレンドするための重み付け方法について議論した。これは、来年購入する必要がある再保険と災害債券の額を決定する上で重要な決定となる。長い議論の結果、Howden Re も参加しました […] TWIA 理事会は、新しい猫モデルの体重に KatRisk を追加しました。 2027 年の PML は約 47 億 8000 万ドルとさらに高かったことが示されました。発行元: www.Artemis.bm 災害債券取引ディレクトリ 毎週の無料電子メール ニュースレター"
+    "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示することはできません。そうでない場合は、侵害が発生します。テキサス暴風雨保険協会（TWIA）理事会は昨日会合を開き、2027年の50年に1度のPMを導き出すためのリスクモデルをブレンドするための重み付け手法について議論した。これは、来年購入する必要がある再保険と災害債券の金額を決定する上で重要な決定となる。長い議論の結果、Howden Re も参加しました […] TWIA 理事会は、新しい猫モデルの体重に KatRisk を追加しました。 2027 年の PML は、47 億 8,000 万ドル以上と示されました。発行元: www.Artemis.bm 災害債券取引ディレクトリ 毎週の無料電子メール ニュースレター"
   },
   {
     "id": "rss-banking-dbd8ab5b0b89e1",
@@ -1295,24 +2294,6 @@
     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news048.html"
   },
   {
-    "id": "rss-economy-8c184c8d55cc25",
-    "title": "兵庫 明石 歩道のアーケード崩れる 巻き込まれた3人けが",
-    "summary": "16日午後、兵庫県明石市で、歩道に設置されていたアーケードが崩れ、下にいた70代から90代の3人が巻き込まれました。 3人は病院に搬送され、警察によりますとこのうち1人は骨盤を折る大けがをしたという…",
-    "sourceName": "NHKニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T08:06:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "兵庫",
-      "明石",
-      "歩道のアーケード崩れる",
-      "巻き込まれた3人けが"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20261216de92441"
-  },
-  {
     "id": "rss-insurance-1d64e56d937668",
     "title": "英国雇用関連統計（26年11月）－週平均賃金は前年比3.3％で前月から低下",
     "summary": "12月15日、英国国家統計局（ＯＮＳ）は雇用関連統計を公表し、結果は以下の通りとなった1。 【11月】 ・失業保険申請件数2は前月（168.02万件）から1.65万件増の169.67万件となった（図表1）。 ・申請件数の雇用者数に対する割合は4.4％となり、前月（4.4％）から横ばいだった。 ・給与所得者数3は前月（3028.3万人）から0.1万人増の3028.4万人となった。増減数は前月（+0.1万人）と横ばい、市場予想4（▲1.0万人）を上回った。 【10月（26年8-10月）の3か月平均】 ・失業率は4.7％で前月（4.6％）から上昇、市場予想（4.6％）を上回った（図表1）。 ・就業者は3459.2万人で3か月前の3447.8万人から11.4万人増加した。増加幅は市場予想（+16.0万人）を下回り、前月（+15.5万人）から減少した。 ・週平均賃金は前年比3.3％で前月（3.7％）から低下、市場予想（3.4％）を下回った（図表2）。 1 労働力調査ベースの統計については、回答率の低下を受け、ＯＮＳでは開発中の公式統計という位置付けで公表されている。 2 求職者手当（ＪＳＡ：Jobseekerʼs Allowance）、国民保険給付（National Insurance credits）を受けている者に加えて、主に失業理由でユニバーサルクレジット（ＵＣ）を受給している者の推計数の合算。なお、ＵＣはＪＳＡより幅広い求職手当てであり、失業者数を示す統計としては過大評価している可能性がある。このため、ＯＮＳは開発中の公式統計という位置付けで公表している。 3 歳入関税庁（ＨＭＲＣ）の源泉徴収情報を利用した統計。直近データは約85％のデータから推計。 4 Bloomberg集計の中央値。以下の予想値も同様。 まず求人数を確認すると、26",
@@ -1387,58 +2368,6 @@
     "bannerClass": "from-blue-950 to-indigo-950",
     "isNew": true,
     "url": "https://www.nli-research.co.jp/topics_detail1/id=87681?site=nli"
-  },
-  {
-    "id": "rss-economy-a7943b00565c31",
-    "title": "歩道のアーケード倒壊 3人下敷き",
-    "summary": "歩道のアーケード倒壊 3人下敷き",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T08:01:33.000Z",
-    "category": "economy",
-    "keywords": [
-      "歩道のアーケード倒壊",
-      "3人下敷き"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6606459?source=rss"
-  },
-  {
-    "id": "rss-economy-49d4edf0284bc3",
-    "title": "アシアナ航空 38年の歴史に幕",
-    "summary": "アシアナ航空 38年の歴史に幕",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T08:01:29.000Z",
-    "category": "economy",
-    "keywords": [
-      "アシアナ航空",
-      "38年の歴史に幕"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6606461?source=rss"
-  },
-  {
-    "id": "rss-insurance-c6c905442fff00",
-    "title": "Gallagher Re hires Johnson from Deutsche Bank as VP Global Advisory & Capital Markets",
-    "summary": "This content is copyright to www.artemis.bm and should not appear anywhere else, or an infringement has occurred. Gallagher Re, the reinsurance broking unit of Gallagher, has hired Kelly Johnson from Deutsche Bank to join the company as a Vice President, Global Advisory and Capital Markets. Gallagher Re continues to expand the capital markets focused expertise within its specialist area that delivers capital advisory and solutions for its clients. Kelly Johnson brings investment […] Gallagher Re hires Johnson from Deutsche Bank as VP Global Advisory & Capital Markets was published by: www.Artemis.bm catastrophe bond deal directory our free weekly email newsletter here.",
-    "sourceName": "Artemis",
-    "sourceIcon": "🎯",
-    "publishedAt": "2026-12-16T08:00:41.000Z",
-    "category": "insurance",
-    "keywords": [
-      "Gallagher",
-      "hires",
-      "Johnson",
-      "Deutsche",
-      "Bank"
-    ],
-    "bannerClass": "from-violet-950 via-purple-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://www.artemis.bm/news/gallagher-re-hires-johnson-from-deutsche-bank-as-vp-global-advisory-capital-markets/?utm_source=rss&utm_medium=rss&utm_campaign=gallagher-re-hires-johnson-from-deutsche-bank-as-vp-global-advisory-capital-markets",
-    "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示しないでください。そうでない場合は、侵害が発生します。ギャラガーの再保険仲介部門であるギャラガー・リーは、ドイツ銀行からケリー・ジョンソン氏をグローバル・アドバイザリーおよび資本市場担当副社長として採用した。 Gallagher Re は、顧客に資本アドバイザリーとソリューションを提供する専門分野において、資本市場に焦点を当てた専門知識を拡大し続けています。ケリー・ジョンソン氏が投資をもたらす […] ギャラガー・リー氏、グローバル・アドバイザリーおよび資本市場担当副社長としてジョンソン氏をドイツ銀行から雇用 発行元: www.Artemis.bm 災害債券取引ディレクトリ o"
   },
   {
     "id": "rss-ai-ea741c18337de2",
@@ -1458,82 +2387,6 @@
     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news069.html"
   },
   {
-    "id": "rss-housing-93e98d5bb8f82e",
-    "title": "Mortgage lending has two income gaps. Lenders need to know which one they’re trying to solve.",
-    "summary": "HMDA can explain pull-through and denials, but not the market-sized application gap without local opportunity estimates",
-    "sourceName": "HousingWire",
-    "sourceIcon": "🏘️",
-    "publishedAt": "2026-12-16T08:00:00.000Z",
-    "category": "housing",
-    "keywords": [
-      "Mortgage",
-      "lending",
-      "income",
-      "gaps",
-      "Lenders"
-    ],
-    "bannerClass": "from-sky-950 to-cyan-950",
-    "isNew": true,
-    "url": "https://www.housingwire.com/articles/mortgage-income-gaps-lmi/"
-  },
-  {
-    "id": "rss-housing-f3aeec3bd1e9b2",
-    "title": "Lessons learned from President’s Club",
-    "summary": "Top originators emphasized database calls and partner relationships over rate forecasts and inventory headlines",
-    "sourceName": "HousingWire",
-    "sourceIcon": "🏘️",
-    "publishedAt": "2026-12-16T08:00:00.000Z",
-    "category": "housing",
-    "keywords": [
-      "Lessons",
-      "learned",
-      "President",
-      "Club"
-    ],
-    "bannerClass": "from-sky-950 to-cyan-950",
-    "isNew": true,
-    "url": "https://www.housingwire.com/articles/presidents-club-mortgage-lessons/"
-  },
-  {
-    "id": "rss-market-d7686871a763dc",
-    "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-    "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
-    "sourceName": "CNBC",
-    "sourceIcon": "📈",
-    "publishedAt": "2026-12-16T07:58:06.000Z",
-    "category": "market",
-    "keywords": [
-      "Trump",
-      "tells",
-      "willing",
-      "export",
-      "chips"
-    ],
-    "bannerClass": "from-indigo-950 to-blue-800",
-    "isNew": true,
-    "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
-  },
-  {
-    "id": "rss-economy-4c6f6af70b5ac9",
-    "title": "Tesco plans grocery deliveries by drone",
-    "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
-    "sourceName": "BBC Business",
-    "sourceIcon": "¥",
-    "publishedAt": "2026-12-16T07:44:32.000Z",
-    "category": "economy",
-    "keywords": [
-      "Tesco",
-      "plans",
-      "grocery",
-      "deliveries",
-      "drone"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-    "summaryJa": "この試験にゴーサインが得られれば、配達におけるドローンの利用拡大に向けた重要な一歩となる可能性がある。"
-  },
-  {
     "id": "rss-insurance-b72a961bb24c09",
     "title": "がんばれ「デキュムレーション」－老後資産形成が最終ゴールではない－",
     "summary": "■要旨 金融業界で「デキュムレーション」はかなり定着したように思うが、一般社会で知られているかは疑問に感じざるをえない。地方では有名でも全国的には知名度の低いローカルタレントのような存在と言えようか。 「デキュムレーション」とは、現役時代に老後資産を築くアキュムレーションの次の段階として、資産の老後生活への活用を指す用語である。単純に資産を取り崩せばよいというものではなく、長生きリスク、資産運用の順序リスク、高齢期の認知能力低下に対処しなくてはならない。いつでも引き出せる資産と運用を継続する資産を分ける、あるいは終身年金にして生きている限り受け取れる所得（生涯所得）を確保するといった選択もある。 米国では近年、資産形成の主役と言える確定拠出型制度の中で、資産残高から生涯所得へという発想が導入され、加入者の選択肢として終身年金活用の道が整備されてきた。さらには資産運用会社によって終身年金あるいは生涯所得提供機能を組み込む商品が開発されている。アキュムレーションの段階から生涯所得確保につなげる動きである。 老後資産形成が人生の最終ゴールではなく、死のそのときまで誰にも経済的な迷惑をかけないことが目標である。高齢化率が米国より高いわが国でこそ重要な考え方と思われるが、資産の取り崩しといった通常の日本語ではなかなか浸透しないだろう。まずは「デキュムレーション」という言葉が独り立ちできるよう、応援していきたい。 ■目次 1――はじめに 2――デキュムレーションとは 3――米国の動向 １）政策の動き―資産残高から生涯所得へ ２）運用商品に生涯所得提供機能の導入 4――おわりに「デキュムレーション」という言葉をご存知だろうか。 国民の資産形成を担う金融業界の中ではかなり定着したように思うが、一般社会で知られているかと問われると疑問に感じざるをえない",
@@ -1604,46 +2457,6 @@
     "bannerClass": "from-blue-950 to-indigo-950",
     "isNew": true,
     "url": "https://www.nli-research.co.jp/topics_detail1/id=87683?site=nli"
-  },
-  {
-    "id": "rss-market-7746410a4d6d36",
-    "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-    "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
-    "sourceName": "CNBC",
-    "sourceIcon": "📈",
-    "publishedAt": "2026-12-16T07:25:17.000Z",
-    "category": "market",
-    "keywords": [
-      "Nvidia",
-      "Huang",
-      "admitted",
-      "affairs",
-      "foreign"
-    ],
-    "bannerClass": "from-indigo-950 to-blue-800",
-    "isNew": true,
-    "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-    "summaryJa": "Nvidiaの最高経営責任者（CEO）ジェンセン・ファン氏は、さらに少なくとも2人の女性（1人はスロベニア人、もう1人は台湾人）との性的関係を明らかにしたと関係者は述べた。"
-  },
-  {
-    "id": "rss-ai-3db735e6f1174b",
-    "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-    "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
-    "sourceName": "TechCrunch",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-16T06:45:18.000Z",
-    "category": "ai",
-    "keywords": [
-      "Vanta",
-      "lays",
-      "staff",
-      "CEO",
-      "company"
-    ],
-    "bannerClass": "from-slate-800 to-slate-600",
-    "isNew": true,
-    "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
-    "summaryJa": "ヴァンタ氏は、従業員数を倍増させたが、予想していたほどの収益の伸びは見られなかったと述べた。"
   },
   {
     "id": "rss-economy-5f780801d8c6d4",
@@ -1730,106 +2543,6 @@
     "url": "https://www.nli-research.co.jp/topics_detail1/id=87685?site=nli"
   },
   {
-    "id": "rss-insurance-910fb089d4a0e9",
-    "title": "Mazda Recalls More Than 142,000 US Vehicles Over Takata Air Bag Rupture Risk",
-    "summary": "Mazda is recalling 142,024 US vehicles as some Takata front passenger air bag inflators installed as replacement parts under an earlier recall may rupture, the National Highway Traffic Safety Administration said on Tuesday. A ruptured inflator could send sharp metal …",
-    "sourceName": "Insurance Journal",
-    "sourceIcon": "🛡️",
-    "publishedAt": "2026-12-16T06:08:34.000Z",
-    "category": "insurance",
-    "keywords": [
-      "Mazda",
-      "Recalls",
-      "142",
-      "000",
-      "Vehicles"
-    ],
-    "bannerClass": "from-slate-800 via-slate-700 to-amber-900/90",
-    "isNew": true,
-    "url": "https://www.insurancejournal.com/news/national/2026/12/16/895990.htm",
-    "summaryJa": "米国道路交通安全局は火曜日、以前のリコールで交換部品として取り付けられたタカタ製の助手席用エアバッグインフレータの一部が破裂する可能性があるとして、マツダが米国車14万2024台をリコールすると発表した。インフレーターが破裂すると鋭利な金属が飛び散る可能性があります…"
-  },
-  {
-    "id": "rss-insurance-17c22de918785f",
-    "title": "New York Opens Registration Process for Consumer Litigation Funders",
-    "summary": "Registration is now open for consumer litigation funding companies operating in New York State. The Litigation Funding Act, signed into law by Governor Kathy Hochul last year, established a regulatory framework for consumer litigation funding in New York, including registration …",
-    "sourceName": "Insurance Journal",
-    "sourceIcon": "🛡️",
-    "publishedAt": "2026-12-16T06:00:48.000Z",
-    "category": "insurance",
-    "keywords": [
-      "York",
-      "Opens",
-      "Registration",
-      "Process",
-      "Consumer"
-    ],
-    "bannerClass": "from-slate-800 via-slate-700 to-amber-900/90",
-    "isNew": true,
-    "url": "https://www.insurancejournal.com/news/east/2026/12/16/896047.htm",
-    "summaryJa": "ニューヨーク州で活動する消費者訴訟資金提供会社の登録が開始されました。昨年キャシー・ホチョル知事によって署名された訴訟資金法は、ニューヨークにおける消費者訴訟資金の規制枠組みを確立しました。これには登録も含まれます。"
-  },
-  {
-    "id": "rss-insurance-4b2fd3703a548b",
-    "title": "Boeing to Lay Off 835 Workers in Washington State Next Year",
-    "summary": "Boeing will lay off 835 workers in Washington, starting next year, according to a December 10 notice disclosed on Monday. The U.S. planemaker began issuing layoff notices last week, but said it would not impact employees needed for increasing 737 …",
-    "sourceName": "Insurance Journal",
-    "sourceIcon": "🛡️",
-    "publishedAt": "2026-12-16T06:00:42.000Z",
-    "category": "insurance",
-    "keywords": [
-      "Boeing",
-      "Lay",
-      "835",
-      "Workers",
-      "Washington"
-    ],
-    "bannerClass": "from-slate-800 via-slate-700 to-amber-900/90",
-    "isNew": true,
-    "url": "https://www.insurancejournal.com/news/west/2026/12/16/895952.htm",
-    "summaryJa": "月曜日に公開された12月10日の通知によると、ボーイングは来年からワシントンで835人の従業員を解雇する予定だ。米国の航空機メーカーは先週から人員削減の通知を出し始めたが、737型機の増便に必要な従業員には影響しないと述べた…"
-  },
-  {
-    "id": "rss-insurance-dca83bdce885ba",
-    "title": "Human Involvement, Transparency and Privacy Concerns Aired at AI in Insurance Workshop",
-    "summary": "Having human involvement, ensuring transparency and keeping personal information safe were among the top concerns over artificial intelligence in insurance expressed by people attending a virtual workshop on Tuesday. The California Department of Insurance hosted the workshop, Exploring the Responsible …",
-    "sourceName": "Insurance Journal",
-    "sourceIcon": "🛡️",
-    "publishedAt": "2026-12-16T06:00:41.000Z",
-    "category": "insurance",
-    "keywords": [
-      "Human",
-      "Involvement",
-      "Transparency",
-      "Privacy",
-      "Concerns"
-    ],
-    "bannerClass": "from-slate-800 via-slate-700 to-amber-900/90",
-    "isNew": true,
-    "url": "https://www.insurancejournal.com/news/west/2026/12/16/896010.htm",
-    "summaryJa": "火曜日のバーチャルワークショップに参加した人々が表明した保険における人工知能に対する懸念のトップは、人間の関与、透明性の確保、個人情報の安全保持だった。カリフォルニア州保険局は、「責任の探求」というワークショップを主催しました。"
-  },
-  {
-    "id": "rss-insurance-8d02a0125e605f",
-    "title": "Regulators Tell Congress Consumers’ Money Is Safe Amid Rising Cyber Risks",
-    "summary": "Americans’ money is safe despite surging cyber risks posed by sophisticated artificial intelligence models, US financial regulators told Congress on Tuesday, adding the agencies are focused on bolstering financial system cyber controls. “They should not be worried,” said Jonathan Gould, …",
-    "sourceName": "Insurance Journal",
-    "sourceIcon": "🛡️",
-    "publishedAt": "2026-12-16T06:00:37.000Z",
-    "category": "insurance",
-    "keywords": [
-      "Regulators",
-      "Tell",
-      "Congress",
-      "Consumers",
-      "Money"
-    ],
-    "bannerClass": "from-slate-800 via-slate-700 to-amber-900/90",
-    "isNew": true,
-    "url": "https://www.insurancejournal.com/news/national/2026/12/16/895980.htm",
-    "summaryJa": "米国の金融規制当局は火曜日、洗練された人工知能モデルによってもたらされるサイバーリスクの急増にもかかわらず、米国人のお金は安全であると議会に報告し、各当局は金融システムのサイバー管理の強化に重点を置いていると付け加えた。 「彼らは心配する必要はない」とジョナサン・グールドは言った。"
-  },
-  {
     "id": "rss-economy-52161b2dfbe996",
     "title": "隊員｢私的訓練｣死亡事件を起こした陸上自衛隊の不可解な実態､本業の国防よりも私的｢運動会｣を優先する陸自の言い訳 | 政治・経済・投資 | 東洋経済オンライン",
     "summary": "最近､陸上自衛隊の3等陸尉が私的訓練中に死亡した事件が報じられました。こうした本来の課業ではない｢私的訓練｣が専業になっている実態が陸自にあります。銃剣道のことです。なぜそういったことが起こるのでし…",
@@ -1910,26 +2623,6 @@
     "bannerClass": "from-blue-950 to-indigo-950",
     "isNew": true,
     "url": "https://www.nli-research.co.jp/topics_detail1/id=87684?site=nli"
-  },
-  {
-    "id": "rss-economy-995c0b925577e5",
-    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-    "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-    "sourceName": "BBC Business",
-    "sourceIcon": "¥",
-    "publishedAt": "2026-12-16T05:55:59.000Z",
-    "category": "economy",
-    "keywords": [
-      "key",
-      "questions",
-      "Commerce",
-      "Secretary",
-      "Lutnick"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-    "summaryJa": "ハワード・ラトニック氏は上院銀行委員会で証言し、エヌビディアのチップと中国について追及されることが予想される。"
   },
   {
     "id": "rss-insurance-a687764c6ad61c",
@@ -2021,7 +2714,7 @@
     "bannerClass": "from-rose-900 via-fuchsia-900 to-violet-900",
     "isNew": true,
     "url": "https://arxiv.org/abs/2612.22966",
-    "summaryJa": "arXiv:2612.22966v1 発表タイプ: 新規 要約: 大規模言語モデル (LLM) エージェントを長期サイクルの機械設計に適用する際の問題に対処します。たとえば、検索拡張生成 (RAG) によって取得された知識が計算の前提条件として強制されない、対話履歴を介したエンジニアリング状態の信頼性の低い表現、依存関係を意識した障害メカニズムの欠如による古い結果の伝播などです。パラメータの変更、およびコードレベルの強制ではなく脆弱なプロンプトに依存するプロセス標準を考慮して、この文書では、監査可能な機械的サポートをサポートする、LLM に基づく証拠に制約されたマルチエージェント フレームワークを提案します。"
+    "summaryJa": "arXiv:2612.22966v1 発表タイプ: 新規 要約: 大規模言語モデル (LLM) エージェントを長期サイクルの機械設計に適用する際の問題に対処します。たとえば、検索拡張生成 (RAG) によって取得された知識が計算の前提条件として強制されない、対話履歴を介したエンジニアリング状態の信頼性の低い表現、依存関係を認識した障害メカニズムの欠如による古い結果の伝播などです。パラメータの変更、およびコードレベルの強制ではなく脆弱なプロンプトに依存するプロセス標準を考慮して、この文書では、監査可能な機械的サポートをサポートする、LLM に基づく証拠に制約されたマルチエージェント フレームワークを提案します。"
   },
   {
     "id": "rss-ai_theory-ea499a78328c29",
@@ -2061,7 +2754,7 @@
     "bannerClass": "from-rose-900 via-fuchsia-900 to-violet-900",
     "isNew": true,
     "url": "https://arxiv.org/abs/2612.22981",
-    "summaryJa": "arXiv:2612.22981v1 アナウンスの種類: 新しい要約: タスクの完了と視覚的に接地されたインターフェイス制御は、関連していますが、コンピューター使用エージェントの目的は異なります。エージェントがコンピュータ タスクに失敗した場合、結果だけでは、問題がタスクの解決にあるのか、インターフェイスとの対話にあるのかはわかりません。 6 つのネイティブ オープンソース ゲーム プロジェクトの 90 タスクのベンチマークである ScreenPlay を紹介します。スクリーンショットの観察、キーボードとマウスの制御、ネイティブの結果の検証が含まれます。 45 のタスクについては、初期シナリオを維持しながら、自然言語状態と制限された記号アクションを追加で提供します。"
+    "summaryJa": "arXiv:2612.22981v1 アナウンスの種類: 新しい要約: タスクの完了と視覚的に接地されたインターフェイス制御は、関連していますが、コンピューター使用エージェントの目的は異なります。エージェントがコンピュータ タスクに失敗した場合、結果だけでは、問題がタスクの解決にあるのか、インターフェイスとの対話にあるのかはわかりません。 6 つのネイティブ オープンソース ゲーム プロジェクトの 90 タスクのベンチマークである ScreenPlay を紹介し、スクリーンショットの観察、キーボードとマウスの制御、ネイティブの結果の検証を行います。 45 のタスクについては、初期シナリオを維持しながら、自然言語状態と制限された記号アクションを追加で提供します。"
   },
   {
     "id": "rss-ai_theory-600b5819d24a0a",
@@ -2102,118 +2795,6 @@
     "isNew": true,
     "url": "https://arxiv.org/abs/2612.22997",
     "summaryJa": "arXiv:2612.22997v1 発表タイプ: 新しい要約: 思考連鎖 (CoT) の監視可能性 (モデルが望ましくないアクションをとっているかどうかを判断するモニターの機能) における有力な仮説は、困難なタスクに取り組んでいるときのモデルの方が監視しやすいというものです。単純にタスクの難易度を高めると、モデルの CoT への依存度が高まり、事後の合理化に使用できないため、CoT の監視が容易になります。この楽観的な見方は実際にはうまくいかないことが多いことがわかります。この論文は、監視可能性がタスクの難易度と CoT 依存度によってどのように変化するかについての最初の体系的で実証的な研究を紹介します。"
-  },
-  {
-    "id": "rss-ai-ada63633796da0",
-    "title": "「量子コンピュータの実用化を待てばいい」では手遅れに？ PQCへの移行を急ぐ理由",
-    "summary": "チェックポイントは、耐量子計算機暗号（PQC）への移行を巡る最新状況と、企業が取るべき6つのステップを公開した。AIによる暗号解読リスクの高まりを受け、米国家安全保障局が即時移行を勧告した背景や4つの実務課題を解説している。",
-    "sourceName": "ITmedia AI",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T04:00:00.000Z",
-    "category": "ai",
-    "keywords": [
-      "「量子コンピュータの実用",
-      "タの実用化を待てばいい」",
-      "ばいい」では手遅れに？P",
-      "れに？PQCへの移行を急",
-      "移行を急ぐ理由"
-    ],
-    "bannerClass": "from-sky-900 to-slate-800",
-    "isNew": true,
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news037.html"
-  },
-  {
-    "id": "rss-ai-be21d1beafb123",
-    "title": "AI駆動開発で最も希少な資源は“人の注意力” 数億行のWindows/Azureコード移行の裏側をMicrosoftが明かす",
-    "summary": "Microsoftは、AIエージェントを使って「Windows」や「Azure」などの大規模なコードベースを移行、モダナイズする取り組みを紹介した。コードの生成は容易になった一方、「エージェントが数億行に加えた変更を信頼できるかどうかを確かめることが課題になった」として、静的解析、テスト、形式検証を組み合わせているという。",
-    "sourceName": "ITmedia AI",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T03:45:00.000Z",
-    "category": "ai",
-    "keywords": [
-      "AI駆動開発で最も希少な",
-      "も希少な資源は“人の注意",
-      "人の注意力”数億行のWi",
-      "行のWindows/Az",
-      "s/Azureコード移行"
-    ],
-    "bannerClass": "from-sky-900 to-slate-800",
-    "isNew": true,
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news047.html"
-  },
-  {
-    "id": "rss-ai-559b11a7864c08",
-    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-    "summary": "Muse app will be available only on iOS in India at launch",
-    "sourceName": "TechCrunch",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-16T03:42:00.000Z",
-    "category": "ai",
-    "keywords": [
-      "Meta",
-      "brings",
-      "Muse",
-      "India",
-      "forcing"
-    ],
-    "bannerClass": "from-slate-800 to-slate-600",
-    "isNew": true,
-    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-    "summaryJa": "Muse アプリは、発売時点ではインドでは iOS でのみ利用可能です"
-  },
-  {
-    "id": "rss-economy-f65a62f8fdffc6",
-    "title": "星乃珈琲店の炎上に｢私も嫌な思いをした｣の声が続々…一方でコメダ珈琲店に称賛が集まった《令和の残酷な構造》 | ライフ | 東洋経済オンライン",
-    "summary": "SNS時代､飲食店の炎上リスクが新たな局面を迎えています。星乃珈琲店やハーブスの事例のように､1つの投稿が過去の体験談を呼び起こし､SNSで一気に拡散･批判が広がる現象が加速中。企業はどうリスクと向…",
-    "sourceName": "東洋経済オンライン",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T03:25:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "ライフ",
-      "東洋経済オンライン"
-    ],
-    "bannerClass": "from-green-950 to-emerald-900",
-    "isNew": true,
-    "url": "https://toyokeizai.net/articles/-/967721?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-  },
-  {
-    "id": "rss-economy-a0ee16b136f17c",
-    "title": "アメリカ政府はどうやってエヌビディアにジェンスン･フアンを復帰させたのか 初めて明らかになった｢電話協議｣ | 政治・経済・投資 | 東洋経済オンライン",
-    "summary": "不倫スキャンダルで電撃辞任したエヌビディアのジェンスン･フアンCEOは､なぜわずか約10日で復帰できたのか。ニューヨーク･タイムズの取材によって､ある｢電話協議｣の中身が明らかになりました。",
-    "sourceName": "東洋経済オンライン",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T03:00:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "初めて明らかになった｢電話協議｣",
-      "政治",
-      "経済",
-      "投資",
-      "東洋経済オンライン"
-    ],
-    "bannerClass": "from-green-950 to-emerald-900",
-    "isNew": true,
-    "url": "https://toyokeizai.net/articles/-/967690?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-  },
-  {
-    "id": "rss-ai-269846dbadc215",
-    "title": "「PHP 8.2」サポート終了での“安易な更新”が障害を招く――移行前に確認すべき3つのこと",
-    "summary": "PHPのバージョンアップでは、単に新しいバージョンに切り替えればよいわけではない。長期運用しているシステムほど、現状や改修の影響範囲を把握しにくいことがある。安全な移行のために、何を確認すべきなのか。",
-    "sourceName": "ITmedia AI",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-16T02:00:00.000Z",
-    "category": "ai",
-    "keywords": [
-      "「PHP8.2」サポート",
-      "サポート終了での“安易な",
-      "“安易な更新”が障害を招",
-      "障害を招く――移行前に確",
-      "行前に確認すべき3つのこ"
-    ],
-    "bannerClass": "from-sky-900 to-slate-800",
-    "isNew": true,
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news040.html"
   },
   {
     "id": "rss-insurance-6c8ee245459c4f",
@@ -2310,141 +2891,6 @@
     "url": "https://www.nli-research.co.jp/topics_detail1/id=87680?site=nli"
   },
   {
-    "id": "rss-banking-7bcac4481cf641",
-    "title": "How 2026 challenged banks’ embrace of AI",
-    "summary": "In 2026, AI faced an onslaught of negative headlines: The aftermath of its buildout might cripple the economy; its data centers were politically toxic; its bots might kill off the human race. These developments complicated — but didn’t end — banks’ embrace of the technology.",
-    "sourceName": "American Banker",
-    "sourceIcon": "🇺🇸",
-    "publishedAt": "2026-12-16T01:00:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "2026",
-      "challenged",
-      "banks",
-      "embrace"
-    ],
-    "bannerClass": "from-blue-950 to-indigo-900",
-    "isNew": true,
-    "url": "https://www.americanbanker.com/news/how-2026-challenged-banks-embrace-of-ai"
-  },
-  {
-    "id": "rss-ai-68b1db04d1b180",
-    "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-    "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
-    "sourceName": "TechCrunch",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-16T00:30:00.000Z",
-    "category": "ai",
-    "keywords": [
-      "Three",
-      "former",
-      "Sequoia",
-      "investors",
-      "raise"
-    ],
-    "bannerClass": "from-slate-800 to-slate-600",
-    "isNew": true,
-    "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-    "summaryJa": "このベンチャー企業は、500万ドルから3,000万ドルの範囲の最初の小切手でインドの創業者を支援することを目指しています。"
-  },
-  {
-    "id": "rss-ai-18cfd42b48bef9",
-    "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
-    "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
-    "sourceName": "TechCrunch",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-16T00:28:40.000Z",
-    "category": "ai",
-    "keywords": [
-      "Cash",
-      "cow",
-      "Halter",
-      "smart",
-      "collars"
-    ],
-    "bannerClass": "from-slate-800 to-slate-600",
-    "isNew": true,
-    "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
-    "summaryJa": "投資家たちは何年もアグリテックから逃げてきたが、どうやら彼らは依然として牛に喜んで賭けているようだ。"
-  },
-  {
-    "id": "rss-banking-03f3387497b324",
-    "title": "Rewards challenger Yonder raises funds for European push",
-    "summary": "British credit and debit card rewards firm Yonder has raised £38.6 million in equity and debt funding to back a move into European markets.",
-    "sourceName": "Finextra",
-    "sourceIcon": "💳",
-    "publishedAt": "2026-12-16T00:01:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "Rewards",
-      "challenger",
-      "Yonder",
-      "raises",
-      "funds"
-    ],
-    "bannerClass": "from-indigo-900 to-blue-950",
-    "isNew": true,
-    "url": "https://www.finextra.com/newsarticle/48903/rewards-challenger-yonder-raises-funds-for-european-push?utm_medium=rssfinextra&utm_source=finextrafeed"
-  },
-  {
-    "id": "rss-ai-210921403214c3",
-    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-    "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-    "sourceName": "TechCrunch",
-    "sourceIcon": "📰",
-    "publishedAt": "2026-12-15T23:48:41.000Z",
-    "category": "ai",
-    "keywords": [
-      "Allstate",
-      "finally",
-      "admits",
-      "massive",
-      "tech"
-    ],
-    "bannerClass": "from-slate-800 to-slate-600",
-    "isNew": true,
-    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-    "summaryJa": "保険大手は、事件の範囲と影響をまだ調査中だとしているが、重大な財務的影響は予想されていないと主張している。"
-  },
-  {
-    "id": "rss-housing-f7ebaba27047b4",
-    "title": "Nancy Gretz joins @properties as VP of brokerage services",
-    "summary": "Gretz will run day-to-day operations and compliance at the firm’s Goose Island office",
-    "sourceName": "HousingWire",
-    "sourceIcon": "🏘️",
-    "publishedAt": "2026-12-15T23:00:19.000Z",
-    "category": "housing",
-    "keywords": [
-      "Nancy",
-      "Gretz",
-      "joins",
-      "properties",
-      "brokerage"
-    ],
-    "bannerClass": "from-sky-950 to-cyan-950",
-    "isNew": true,
-    "url": "https://www.housingwire.com/articles/nancy-gretz-properties-chicago/"
-  },
-  {
-    "id": "rss-banking-b3a84142b356fe",
-    "title": "LegalZoom makes deal to grow footprint in financial services",
-    "summary": "A $52.5 million deal for the small-business credit platform Nav advances LegalZoom’s strategy of expanding its business-management capabilities.",
-    "sourceName": "American Banker",
-    "sourceIcon": "🇺🇸",
-    "publishedAt": "2026-12-15T22:48:21.000Z",
-    "category": "banking",
-    "keywords": [
-      "LegalZoom",
-      "makes",
-      "deal",
-      "grow",
-      "footprint"
-    ],
-    "bannerClass": "from-blue-950 to-indigo-900",
-    "isNew": true,
-    "url": "https://www.americanbanker.com/news/legalzoom-makes-deal-to-grow-footprint-in-financial-services"
-  },
-  {
     "id": "rss-housing-8df3dde9cfbad6",
     "title": "ポラスグループ、「おえかきコンクール」で表彰式=応募作品は過去最高の3284点",
     "summary": "ポラスグループ(埼玉県越谷市、中内晃次郎...",
@@ -2463,25 +2909,6 @@
     "isNew": false,
     "url": "https://www.housenews.jp/house/39092",
     "sortBoost": 4
-  },
-  {
-    "id": "rss-housing-c0336197f99369",
-    "title": "Homebuilders’ 2026 lessons-learned shape spring selling strategy",
-    "summary": "Heading into spring 2027, tactics center on rate buydowns, targeted price moves and tighter spec inventory",
-    "sourceName": "HousingWire",
-    "sourceIcon": "🏘️",
-    "publishedAt": "2026-12-15T21:40:49.000Z",
-    "category": "housing",
-    "keywords": [
-      "Homebuilders",
-      "2026",
-      "lessons-learned",
-      "shape",
-      "spring"
-    ],
-    "bannerClass": "from-sky-950 to-cyan-950",
-    "isNew": true,
-    "url": "https://www.housingwire.com/articles/builders-2026-shapes-spring-planning/"
   },
   {
     "id": "rss-housing-6f642b1bd9a941",
@@ -2538,44 +2965,6 @@
     "sortBoost": 4
   },
   {
-    "id": "rss-banking-467b295a6c865a",
-    "title": "Attacker posing as staff steals Texas bank’s customer data",
-    "summary": "International Bancshares learned of the theft from the thief, who demanded money. The bank won't say how many customers are affected or whether it paid.",
-    "sourceName": "American Banker",
-    "sourceIcon": "🇺🇸",
-    "publishedAt": "2026-12-15T20:49:40.000Z",
-    "category": "banking",
-    "keywords": [
-      "Attacker",
-      "posing",
-      "staff",
-      "steals",
-      "Texas"
-    ],
-    "bannerClass": "from-blue-950 to-indigo-900",
-    "isNew": true,
-    "url": "https://www.americanbanker.com/news/attacker-posing-as-staff-steals-texas-bank-s-customer-data"
-  },
-  {
-    "id": "rss-housing-bf005ec4e111d5",
-    "title": "El Niño bodes winter risk for homebuilders, from floods to delays",
-    "summary": "Record strength odds fell to 1 in 4 for Nov to Jan, yet NOAA still puts strong El Niño odds above 81% through March",
-    "sourceName": "HousingWire",
-    "sourceIcon": "🏘️",
-    "publishedAt": "2026-12-15T20:39:57.000Z",
-    "category": "housing",
-    "keywords": [
-      "Niño",
-      "bodes",
-      "winter",
-      "risk",
-      "homebuilders"
-    ],
-    "bannerClass": "from-sky-950 to-cyan-950",
-    "isNew": true,
-    "url": "https://www.housingwire.com/articles/el-nino-storm-risk-builders/"
-  },
-  {
     "id": "rss-banking-df122d2ee886ab",
     "title": "Evolve to pay NY AG $1.1M over data breach",
     "summary": "The West Memphis, Arkansas-based bank reviewed only some of the files it believed to be compromised following a 2023-24 data breach, according to New York’s attorney general.",
@@ -2592,82 +2981,6 @@
     "bannerClass": "from-slate-900 to-indigo-950",
     "isNew": true,
     "url": "https://www.bankingdive.com/news/evolve-pay-ny-ag-1-1m-data-breach/885956/"
-  },
-  {
-    "id": "rss-banking-6c206d1b32a24a",
-    "title": "Visa plans new data center near Paris",
-    "summary": "The new facility comes at a time when payment firms are juggling capacity and environmental challenges.",
-    "sourceName": "American Banker",
-    "sourceIcon": "🇺🇸",
-    "publishedAt": "2026-12-15T19:10:24.000Z",
-    "category": "banking",
-    "keywords": [
-      "Visa",
-      "plans",
-      "data",
-      "center",
-      "near"
-    ],
-    "bannerClass": "from-blue-950 to-indigo-900",
-    "isNew": true,
-    "url": "https://www.americanbanker.com/payments/news/visa-plans-new-data-center-near-paris"
-  },
-  {
-    "id": "rss-banking-f4d446a285a49d",
-    "title": "Lloyds offers customers travel eSIMs",
-    "summary": "British banking giant Lloyds has teamed up with Telecom-as-a-Service platform Gigs to offer customers travel eSIMs.",
-    "sourceName": "Finextra",
-    "sourceIcon": "💳",
-    "publishedAt": "2026-12-15T18:22:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "Lloyds",
-      "offers",
-      "customers",
-      "travel",
-      "eSIMs"
-    ],
-    "bannerClass": "from-indigo-900 to-blue-950",
-    "isNew": true,
-    "url": "https://www.finextra.com/newsarticle/48904/lloyds-offers-customers-travel-esims?utm_medium=rssfinextra&utm_source=finextrafeed"
-  },
-  {
-    "id": "rss-banking-a797257afac158",
-    "title": "Chime adds Intuit vet as war for bank talent heats up",
-    "summary": "Adam Meister, who was previously senior vice president of finance for Intuit’s consumer group, is slated to become Chime new finance chief, effective January 20. The announcement comes a day after the fintech said it was partnering with Intuit to provide tax preparation and filing to Chime members.",
-    "sourceName": "American Banker",
-    "sourceIcon": "🇺🇸",
-    "publishedAt": "2026-12-15T18:15:24.000Z",
-    "category": "banking",
-    "keywords": [
-      "Chime",
-      "adds",
-      "Intuit",
-      "vet",
-      "war"
-    ],
-    "bannerClass": "from-blue-950 to-indigo-900",
-    "isNew": true,
-    "url": "https://www.americanbanker.com/payments/news/chime-adds-intuit-vet-as-war-for-bank-talent-heats-up"
-  },
-  {
-    "id": "rss-banking-d7d9d938bc8c4f",
-    "title": "Senate panel puts Gould on defensive on charters, debanking",
-    "summary": "Comptroller of the Currency Jonathan Gould Tuesday found himself in the crosshairs of Senate Banking Committee members regarding his approval of national trust charters, the OCC’s supervision of failed United Fidelity Bank and letting big banks off the hook for their debanking activities.",
-    "sourceName": "American Banker",
-    "sourceIcon": "🇺🇸",
-    "publishedAt": "2026-12-15T18:05:14.000Z",
-    "category": "banking",
-    "keywords": [
-      "Senate",
-      "panel",
-      "puts",
-      "Gould",
-      "defensive"
-    ],
-    "bannerClass": "from-blue-950 to-indigo-900",
-    "isNew": true,
-    "url": "https://www.americanbanker.com/news/senate-panel-puts-gould-on-defensive-on-charters-debanking"
   },
   {
     "id": "rss-banking-f4517e46391d3b",
@@ -2708,62 +3021,6 @@
     "url": "https://www.bankingdive.com/news/trump-jpmorgan-debanking-lawsuit-dimon-dropped-as-defendant/885923/"
   },
   {
-    "id": "rss-banking-817dec756bdcb7",
-    "title": "MetLife confirms data breach",
-    "summary": "MetLife is the latest in string of financial services firms to confirm that it has suffered a data breach that has left some information exposed.",
-    "sourceName": "Finextra",
-    "sourceIcon": "💳",
-    "publishedAt": "2026-12-15T15:37:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "MetLife",
-      "confirms",
-      "data",
-      "breach"
-    ],
-    "bannerClass": "from-indigo-900 to-blue-950",
-    "isNew": true,
-    "url": "https://www.finextra.com/newsarticle/48901/metlife-confirms-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed"
-  },
-  {
-    "id": "rss-banking-9c0b7d7ec86d3f",
-    "title": "Fintech Atlanticus to buy small Orlando bank",
-    "summary": "The Atlanta-based company, which provides consumer credit products to banks, retail and healthcare companies, seeks to buy the bank to diversify its product offerings, lower funding costs and expand its reach.",
-    "sourceName": "Banking Dive",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-15T15:21:49.000Z",
-    "category": "banking",
-    "keywords": [
-      "Fintech",
-      "Atlanticus",
-      "buy",
-      "small",
-      "Orlando"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://www.bankingdive.com/news/fintech-atlanticus-buy-small-orlando-bank/877356/"
-  },
-  {
-    "id": "rss-banking-c1f90333842ada",
-    "title": "Go.AI partners Microsoft to bring private AI infrastructure to financial institutions",
-    "summary": "Go.AI, a private AI infrastructure platform for regulated industries has stuck a deal to bring its technology to Microsoft's financial services customers.",
-    "sourceName": "Finextra",
-    "sourceIcon": "💳",
-    "publishedAt": "2026-12-15T15:06:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "partners",
-      "Microsoft",
-      "bring",
-      "private",
-      "infrastructure"
-    ],
-    "bannerClass": "from-indigo-900 to-blue-950",
-    "isNew": true,
-    "url": "https://www.finextra.com/newsarticle/48900/goai-partners-microsoft-to-bring-private-ai-infrastructure-to-financial-institutions?utm_medium=rssfinextra&utm_source=finextrafeed"
-  },
-  {
     "id": "rss-insurance-bb9a9f1c2b887f",
     "title": "保険デイリーニュース(12/07)",
     "summary": "本日の主なニュース ・サイバー保険のジレンマ 油断が生む死角、加入企業が狙われる事例も ・損害保険トップに聞く 東京海上ホールディングス 小池昌洋社長｢『保険＋ソリューション』で次の ... ・損害保険トップに聞く 三井住友海上火災 海山裕社長｢合併後に目指す姿は､『誠...",
@@ -2779,46 +3036,6 @@
     "isNew": false,
     "url": "https://blog.livedoor.jp/yanaharu_yanaharu/archives/65992830.html",
     "sortBoost": 18
-  },
-  {
-    "id": "rss-insurance-4d4aa7c0d6daf1",
-    "title": "Zurich partners with Sixth Street on reinsurance sidecar syndicate at Lloyd’s, uses London Bridge 2",
-    "summary": "This content is copyright to www.artemis.bm and should not appear anywhere else, or an infringement has occurred. Zurich Insurance Group has partnered with global investment firm Sixth Street to launch a sidecar-style reinsurance syndicate at Lloyd’s that will provide a captive source of efficient risk capacity for the company and is set to be managed by Beazley. Zurich will reinsure a portion of its outward reinsurance program to dedicated Lloyd’s syndicate 6107 […] Zurich partners with Sixth Street on reinsurance sidecar syndicate at Lloyd’s, uses London Bridge 2 was published by: www.Artemis.bm catastrophe bond deal directory our free weekly email newsletter here.",
-    "sourceName": "Artemis",
-    "sourceIcon": "🎯",
-    "publishedAt": "2026-12-15T14:45:23.000Z",
-    "category": "insurance",
-    "keywords": [
-      "Zurich",
-      "partners",
-      "Sixth",
-      "Street",
-      "reinsurance"
-    ],
-    "bannerClass": "from-violet-950 via-purple-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://www.artemis.bm/news/zurich-partners-with-sixth-street-on-reinsurance-sidecar-syndicate-at-lloyds-uses-london-bridge-2/?utm_source=rss&utm_medium=rss&utm_campaign=zurich-partners-with-sixth-street-on-reinsurance-sidecar-syndicate-at-lloyds-uses-london-bridge-2",
-    "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示しないでください。そうでない場合は、侵害が発生します。チューリッヒ・インシュアランス・グループは、世界的な投資会社シックス・ストリートと提携してロイズでサイドカー型の再保険シンジケートを立ち上げ、同社に効率的なリスク能力の専用ソースを提供し、ビーズリーが管理する予定だ。チューリヒは対外再保険プログラムの一部をロイズ専用シンジケート6107に再保険する […] チューリヒはロイズの再保険サイドカー・シンジケートでシックス・ストリートと提携し、ロンドン橋2を使用している。"
-  },
-  {
-    "id": "rss-insurance-0763c68f147cef",
-    "title": "144A property catastrophe bond issuance hits $24bn in 2026, breaking annual record",
-    "summary": "This content is copyright to www.artemis.bm and should not appear anywhere else, or an infringement has occurred. With the catastrophe bond market on course to break almost every possible record this year, already settled issuance of Rule 144A property catastrophe bonds has surpassed $24 billion eclipsing the previous annual high for the core transaction type in the market, Artemis’s data shows. 2026 is turning into another banner year for catastrophe bond issuance, […] 144A property catastrophe bond issuance hits $24bn in 2026, breaking annual record was published by: www.Artemis.bm catastrophe bond deal directory our free weekly email newsletter here.",
-    "sourceName": "Artemis",
-    "sourceIcon": "🎯",
-    "publishedAt": "2026-12-15T14:00:24.000Z",
-    "category": "insurance",
-    "keywords": [
-      "144A",
-      "property",
-      "catastrophe",
-      "bond",
-      "issuance"
-    ],
-    "bannerClass": "from-violet-950 via-purple-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://www.artemis.bm/news/144a-property-catastrophe-bond-issuance-hits-24bn-in-2026-breaking-annual-record/?utm_source=rss&utm_medium=rss&utm_campaign=144a-property-catastrophe-bond-issuance-hits-24bn-in-2026-breaking-annual-record",
-    "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示しないでください。そうでない場合は、侵害が発生します。アルテミスのデータによると、大惨事債券市場は今年ほぼあらゆる記録を更新する勢いで、すでに決済済みのルール144A不動産大惨事債券の発行額は240億ドルを超え、市場の中核取引タイプにおける過去の年間最高額を超えている。 2026 年は、大災害債券発行にとって新たな注目の年になりつつあります。[…] 144A 不動産大災害債券発行額は 2026 年に 240 億ドルに達し、年間記録を更新しました。発行元: www.Artemis.bm 大災害債券取引ディレクトリの無料週刊電子メール"
   },
   {
     "id": "rss-housing-2f431b5f0520e6",
@@ -2838,85 +3055,6 @@
     "bannerClass": "from-slate-800 to-cyan-900",
     "isNew": true,
     "url": "https://www.redfin.com/news/meet-ask-redfin/"
-  },
-  {
-    "id": "rss-banking-580c2761c959a0",
-    "title": "Fifth Third adds free tax filing to deepen customer ties",
-    "summary": "Through a partnership with embedded tax platform April, the Cincinnati-based lender will enable customers to file federal and state returns at no cost.",
-    "sourceName": "Banking Dive",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-15T13:00:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "Fifth",
-      "Third",
-      "adds",
-      "free",
-      "tax"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://www.bankingdive.com/news/fifth-third-adds-free-tax-filing-april/877315/"
-  },
-  {
-    "id": "rss-market-dac1554ba7135f",
-    "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
-    "summary": "It marks the Reserve Bank of Australia’s first gold divestment in almost 30 years.",
-    "sourceName": "CNBC",
-    "sourceIcon": "📈",
-    "publishedAt": "2026-12-15T12:45:08.000Z",
-    "category": "market",
-    "keywords": [
-      "Australian",
-      "central",
-      "bank",
-      "sells",
-      "almost"
-    ],
-    "bannerClass": "from-indigo-950 to-blue-800",
-    "isNew": true,
-    "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
-    "summaryJa": "これは、オーストラリア準備銀行によるほぼ30年ぶりの金の売却となる。"
-  },
-  {
-    "id": "rss-insurance-06f31a783b3b75",
-    "title": "ILS NYC 2027 conference: Announcing four more expert speakers",
-    "summary": "This content is copyright to www.artemis.bm and should not appear anywhere else, or an infringement has occurred. Today, we are excited to announce four more expert speakers for our next catastrophe bond and insurance-linked securities (ILS) market conference, Artemis ILS NYC 2027. More speakers and our agenda for the day will be revealed soon, but with tickets selling fast please register and reserve your place to attend. Our annual New York conference […] ILS NYC 2027 conference: Announcing four more expert speakers was published by: www.Artemis.bm catastrophe bond deal directory our free weekly email newsletter here.",
-    "sourceName": "Artemis",
-    "sourceIcon": "🎯",
-    "publishedAt": "2026-12-15T11:45:47.000Z",
-    "category": "insurance",
-    "keywords": [
-      "ILS",
-      "NYC",
-      "2027",
-      "conference",
-      "Announcing"
-    ],
-    "bannerClass": "from-violet-950 via-purple-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://www.artemis.bm/news/ils-nyc-2027-conference-announcing-four-more-expert-speakers/?utm_source=rss&utm_medium=rss&utm_campaign=ils-nyc-2027-conference-announcing-four-more-expert-speakers",
-    "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示しないでください。そうでない場合は、侵害が発生します。本日、次回の大災害債券および保険リンク証券（ILS）市場カンファレンス「Artemis ILS NYC 2027」に、さらに 4 名の専門講演者を発表できることを嬉しく思います。さらに多くの講演者とその日の議題は間もなく発表されますが、チケットは急速に売れているため、登録して参加場所を予約してください。毎年恒例のニューヨークカンファレンス […] ILS NYC 2027 カンファレンス: さらに 4 人の専門家スピーカーの発表: www.Artemis.bm 災害債券取引ディレクトリ 毎週の無料電子メール ニュースレターはこちらから。"
-  },
-  {
-    "id": "rss-insurance-521817383ec368",
-    "title": "Exposure growth and rising severity reshaping US frequency peril losses: PCS’s White",
-    "summary": "This content is copyright to www.artemis.bm and should not appear anywhere else, or an infringement has occurred. Increased exposure in high-hazard regions and rising average claim severities have reshaped the U.S. natural catastrophe landscape, cementing non-hurricane frequency perils as a primary driver of annual insured losses even in the absence of major hurricane landfalls, according to Harry White, Head of PCS (Property Claim Services) at Verisk. Speaking with Artemis in a recent […] Exposure growth and rising severity reshaping US frequency peril losses: PCS’s White was published by: www.Artemis.bm catastrophe bond deal directory our free weekly email newsletter here.",
-    "sourceName": "Artemis",
-    "sourceIcon": "🎯",
-    "publishedAt": "2026-12-15T10:30:17.000Z",
-    "category": "insurance",
-    "keywords": [
-      "Exposure",
-      "growth",
-      "rising",
-      "severity",
-      "reshaping"
-    ],
-    "bannerClass": "from-violet-950 via-purple-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://www.artemis.bm/news/exposure-growth-and-rising-severity-reshaping-us-frequency-peril-losses-pcss-white/?utm_source=rss&utm_medium=rss&utm_campaign=exposure-growth-and-rising-severity-reshaping-us-frequency-peril-losses-pcss-white",
-    "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示しないでください。そうでない場合は、侵害が発生します。ベリスクのPCS（不動産請求サービス）責任者ハリー・ホワイト氏によると、危険度の高い地域でのエクスポージャーの増加と平均保険金請求の深刻度の上昇により、米国の自然災害の状況が再形成され、大規模なハリケーンが上陸していない場合でも、ハリケーン以外の頻度での危険が年間保険損失の主な要因として定着しているという。最近の記事でアルテミスと話した […] 米国の周波数危険損失を再形成するエクスポージャーの増加と深刻度の上昇: PCS のホワイトの発行者: www.Artemis.bm 災害債券取引指示"
   },
   {
     "id": "rss-banking-95335261896dab",
@@ -2993,63 +3131,6 @@
     "url": "https://www.nli-research.co.jp/topics_detail1/id=87677?site=nli"
   },
   {
-    "id": "rss-banking-52b9fbaa371114",
-    "title": "Fed bans ex-Bank of Hawaii, Frost Bank employees",
-    "summary": "A former Frost Bank teller embezzled more than $130,000 from the bank, the Fed said.",
-    "sourceName": "Banking Dive",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-14T21:00:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "Fed",
-      "bans",
-      "ex-Bank",
-      "Hawaii",
-      "Frost"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://www.bankingdive.com/news/fed-bans-ex-bank-hawaii-frost-bank-employees/877271/"
-  },
-  {
-    "id": "rss-banking-8fb90b5ededf4a",
-    "title": "Rocket Money to pay $27.5M over unwanted-subscription allegations",
-    "summary": "The Federal Trade Commission and four state attorneys general allege the personal finance app made canceling subscriptions arduous and made deceptive claims about its product.",
-    "sourceName": "Banking Dive",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-14T17:27:00.000Z",
-    "category": "banking",
-    "keywords": [
-      "Rocket",
-      "Money",
-      "pay",
-      "unwanted-subscription",
-      "allegations"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://www.bankingdive.com/news/rocket-money-pay-27-million-unwanted-subscription-allegations-ftc/877204/"
-  },
-  {
-    "id": "rss-banking-164d07c34286e1",
-    "title": "Ohio’s Civista continues acquisitive streak",
-    "summary": "The Sandusky-based bank is bolstering its Louisville, Kentucky, area presence with a $33.75 million deal, roughly a year after expanding its footprint in northeast Ohio.",
-    "sourceName": "Banking Dive",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2026-12-14T17:17:47.000Z",
-    "category": "banking",
-    "keywords": [
-      "Ohio",
-      "Civista",
-      "continues",
-      "acquisitive",
-      "streak"
-    ],
-    "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
-    "url": "https://www.bankingdive.com/news/civista-ohio-acquire-farmers-bank-milton-kentucky-indiana-33-million/877243/"
-  },
-  {
     "id": "rss-banking-c1aa2934fa7c98",
     "title": "Credit risk is dynamic, so why are some banks still treating it as static?",
     "summary": "Stiven Muccioli explores how moving beyond static credit assessments could help lenders anticipate financial distress, strengthen customer relationships, and broaden access to finance",
@@ -3065,46 +3146,8 @@
       "treating"
     ],
     "bannerClass": "from-indigo-900 to-blue-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.retailbankerinternational.com/comment/credit-risk-dynamic-why-some-banks-treat-as-static/"
-  },
-  {
-    "id": "rss-banking-f93b4b31803bb0",
-    "title": "Civil penalties will not stop organised fraud unless criminals also lose their profits",
-    "summary": "As the UK Government explores civil penalties for fraud, Jonathan Frost argues they will help with volume offending but will not, on their own, deter organised networks",
-    "sourceName": "Retail Banker International",
-    "sourceIcon": "🌍",
-    "publishedAt": "2026-12-14T11:48:39.000Z",
-    "category": "banking",
-    "keywords": [
-      "Civil",
-      "penalties",
-      "stop",
-      "organised",
-      "fraud"
-    ],
-    "bannerClass": "from-indigo-900 to-blue-950",
-    "isNew": true,
-    "url": "https://www.retailbankerinternational.com/comment/civil-penalties-will-not-stop-organised-fraud-unless-criminals-lose-profits/"
-  },
-  {
-    "id": "rss-banking-43ba70b8cf98ba",
-    "title": "Affirm obtains conditional FDIC approval for bank unit",
-    "summary": "Upon launch, Affirm Bank will gather deposits and directly issue credit.",
-    "sourceName": "Retail Banker International",
-    "sourceIcon": "🌍",
-    "publishedAt": "2026-12-14T10:56:14.000Z",
-    "category": "banking",
-    "keywords": [
-      "Affirm",
-      "obtains",
-      "conditional",
-      "FDIC",
-      "approval"
-    ],
-    "bannerClass": "from-indigo-900 to-blue-950",
-    "isNew": true,
-    "url": "https://www.retailbankerinternational.com/news/affirm-bank-unit-approval/"
   },
   {
     "id": "rss-housing-1568105737d359",
@@ -3256,25 +3299,6 @@
     "bannerClass": "from-slate-800 to-cyan-900",
     "isNew": false,
     "url": "https://www.redfin.com/news/lifestyle-housing-predictions-2027/"
-  },
-  {
-    "id": "rss-housing-4cbf7837385010",
-    "title": "November Inflation Report Comes In Largely as Expected, Keeping the Fed on Track for a January Hike",
-    "summary": "Takeaway: Consumer Price Index (CPI) inflation in November was largely as expected and should keep the Fed on track for a likely hike at the end of January. Core CPI, which excludes food and energy prices that the Fed largely ignores, came in at 0.24% month-over-month and 2.9% year-over-year. That is ever so slightly higher […] The post November Inflation Report Comes In Largely as Expected, Keeping the Fed on Track for a January Hike appeared first on Redfin Real Estate News.",
-    "sourceName": "Redfin News",
-    "sourceIcon": "🔑",
-    "publishedAt": "2026-12-10T14:59:12.000Z",
-    "category": "housing",
-    "keywords": [
-      "November",
-      "Inflation",
-      "Comes",
-      "Largely",
-      "Expected"
-    ],
-    "bannerClass": "from-slate-800 to-cyan-900",
-    "isNew": false,
-    "url": "https://www.redfin.com/news/cpi-report-economist-commentary-december-2026/"
   },
   {
     "id": "rss-insurance-ae592d301f2aeb",
@@ -3451,23 +3475,6 @@
     "bannerClass": "from-amber-900 to-orange-950",
     "isNew": false,
     "url": "https://blog.livedoor.jp/yanaharu_yanaharu/archives/65992582.html",
-    "sortBoost": 18
-  },
-  {
-    "id": "rss-insurance-63cd4715e95161",
-    "title": "保険デイリーニュース(11/16)",
-    "summary": "本日の主なニュース ・三井住友海上やあいおいニッセイ同和、メアド3万件漏洩 アララの不正アクセス ・タマホームが保険代理業の廃業申し入れ「信頼回復に向けた対応の一環」…近日中に新規契約取り扱い停止の見通し ・ソニー生命の金銭不正、調査期間中も継続か 詐取問題の...",
-    "sourceName": "保険デイリーニュース（やなはる）",
-    "sourceIcon": "📎",
-    "publishedAt": "2026-11-15T15:00:30.000Z",
-    "category": "insurance",
-    "keywords": [
-      "保険デイリーニュース(1",
-      "ース(11/16)"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": false,
-    "url": "https://blog.livedoor.jp/yanaharu_yanaharu/archives/65992554.html",
     "sortBoost": 18
   },
   {
