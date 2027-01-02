@@ -89,7 +89,7 @@
       "沖縄タイムス社"
     ],
     "bannerClass": "from-indigo-950 to-slate-800",
-    "isNew": true,
+    "isNew": false,
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pZDFOVG5WYm45TmR3Ym1OenFzcHRHRnNlZENLVmoxWnFic2VTU0htU01NeFZrbEYyN3NGX1Rpai1UWU9vWFVYaXZFRm5pSWJabXhGNUM1QmplSGNMQnc?oc=5",
     "sortBoost": 5
   },
@@ -114,6 +114,278 @@
     "sortBoost": 4
   },
   {
+    "id": "rss-insurance-fc263bba13aa70",
+    "title": "年末年始におけるサイバーセキュリティ対策の徹底について公表しました。",
+    "summary": "年末年始におけるサイバーセキュリティ対策の徹底について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2027-01-02T04:01:15.593Z",
+    "category": "insurance",
+    "keywords": [
+      "年末年始におけるサイバー",
+      "サイバーセキュリティ対策",
+      "ティ対策の徹底について公",
+      "ついて公表しました。",
+      "た。"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/news/r8/sonota/20261228-2/20261228-2.html"
+  },
+  {
+    "id": "rss-insurance-1ef1ca835b655c",
+    "title": "経営強化計画等の変更承認について公表しました。",
+    "summary": "経営強化計画等の変更承認について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2027-01-02T04:01:15.593Z",
+    "category": "insurance",
+    "keywords": [
+      "経営強化計画等の変更承認",
+      "変更承認について公表しま",
+      "公表しました。"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html"
+  },
+  {
+    "id": "rss-insurance-e5ef7b50c56c7c",
+    "title": "共同化措置実施計画の認定について公表しました。",
+    "summary": "共同化措置実施計画の認定について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2027-01-02T04:01:15.593Z",
+    "category": "insurance",
+    "keywords": [
+      "共同化措置実施計画の認定",
+      "画の認定について公表しま",
+      "公表しました。"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261228/20261228.html"
+  },
+  {
+    "id": "rss-insurance-e629ce0286c8b0",
+    "title": "「銀行法施行規則の一部を改正する内閣府令（案）」等について公表しました。",
+    "summary": "「銀行法施行規則の一部を改正する内閣府令（案）」等について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2027-01-02T04:01:15.593Z",
+    "category": "insurance",
+    "keywords": [
+      "「銀行法施行規則の一部を",
+      "の一部を改正する内閣府令",
+      "内閣府令（案）」等につい",
+      "等について公表しました。",
+      "ました。"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2/20261228.html"
+  },
+  {
+    "id": "rss-insurance-0a1d946f5c1b01",
+    "title": "その他,Japan Weeks 2026における講演資料を公表しました。",
+    "summary": "その他,Japan Weeks 2026における講演資料を公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2027-01-02T04:01:15.593Z",
+    "category": "insurance",
+    "keywords": [
+      "その他,Japan",
+      "Weeks",
+      "2026における講演資料を公表しました"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/common/conference/danwa/index_kouen.html"
+  },
+  {
+    "id": "rss-insurance-489f00d701bb3b",
+    "title": "外国監査法人等の廃業等の届出について公表しました。",
+    "summary": "外国監査法人等の廃業等の届出について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2027-01-02T04:01:15.593Z",
+    "category": "insurance",
+    "keywords": [
+      "外国監査法人等の廃業等の",
+      "廃業等の届出について公表",
+      "いて公表しました。"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/news/r8/sonota/20261228/20261228.html"
+  },
+  {
+    "id": "rss-insurance-f46766eb9cf50e",
+    "title": "その他,金融機関における貸付条件の変更等の状況についてを更新しました。",
+    "summary": "金融庁では、金融機関における貸付条件の変更等の取組み状況について、月次で取りまとめて公表しています。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2027-01-02T04:01:15.593Z",
+    "category": "insurance",
+    "keywords": [
+      "その他,金融機関における",
+      "における貸付条件の変更等",
+      "の変更等の状況についてを",
+      "ついてを更新しました。",
+      "した。"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/ordinary/tariff202504/kashitsuke/202506.html"
+  },
+  {
+    "id": "rss-insurance-c8395d7a472fdc",
+    "title": "「経営者保証に関するガイドライン」等の活用実績（令和８年４月～令和８年９月末）について公表しました。",
+    "summary": "「経営者保証に関するガイドライン」等の活用実績（令和８年４月～令和８年９月末）について公表しました。",
+    "sourceName": "金融庁（新着情報）",
+    "sourceIcon": "🏛️",
+    "publishedAt": "2027-01-02T04:01:15.593Z",
+    "category": "insurance",
+    "keywords": [
+      "「経営者保証に関するガイ",
+      "するガイドライン」等の活",
+      "」等の活用実績（令和８年",
+      "令和８年４月～令和８年９",
+      "和８年９月末）について公"
+    ],
+    "bannerClass": "from-slate-900 to-slate-700",
+    "isNew": true,
+    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261225-2/20261225.html"
+  },
+  {
+    "id": "rss-economy-9bc29feb115646",
+    "title": "皇居で新年一般参賀 陛下のお言葉",
+    "summary": "皇居で新年一般参賀 陛下のお言葉",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-02T03:46:53.000Z",
+    "category": "economy",
+    "keywords": [
+      "皇居で新年一般参賀",
+      "陛下のお言葉"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://news.yahoo.co.jp/pickup/6608540?source=rss"
+  },
+  {
+    "id": "rss-economy-ddf9d38f4441fe",
+    "title": "iOS 27搭載機狙う攻撃キット発見",
+    "summary": "iOS 27搭載機狙う攻撃キット発見",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-02T03:46:41.000Z",
+    "category": "economy",
+    "keywords": [
+      "iOS",
+      "27搭載機狙う攻撃キット発見"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://news.yahoo.co.jp/pickup/6608536?source=rss"
+  },
+  {
+    "id": "rss-economy-2e116ea1f7e8e2",
+    "title": "イラン政権中枢の保守強硬派死亡",
+    "summary": "イラン政権中枢の保守強硬派死亡",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-02T03:33:42.000Z",
+    "category": "economy",
+    "keywords": [
+      "イラン政権中枢の保守強硬",
+      "保守強硬派死亡"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://news.yahoo.co.jp/pickup/6608537?source=rss"
+  },
+  {
+    "id": "rss-economy-5efab6ba532288",
+    "title": "日本海側中心に積雪急増 福島県に「短時間大雪」交通影響警戒",
+    "summary": "強い冬型の気圧配置と上空の寒気の影響で北日本や北陸を中心に大雪となっていて、気象庁は午前10時前、福島県の会津北部と会津中部では大規模な交通障害の危険性が高まっているとして、「短時間大雪」の気象防災速…",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-02T03:31:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "日本海側中心に積雪急増",
+      "福島県に「短時間大雪」交通影響警戒"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20270101de00177"
+  },
+  {
+    "id": "rss-economy-1b9333d5af5673",
+    "title": "【速報中】アメリカとイスラエル イランを攻撃 イラン側も報復",
+    "summary": "アメリカとイスラエルは共同でイランへの大規模な攻撃を行ったと明らかにしました。 イランはただちに報復としてアメリカやイスラエルの基地などに対しミサイル攻撃を開始し、戦闘の激化やエネルギー市場などへの影…",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-02T03:19:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "【速報中】アメリカとイスラエル",
+      "イランを攻撃",
+      "イラン側も報復"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20270102de00263"
+  },
+  {
+    "id": "rss-economy-f3654d4bc6ef05",
+    "title": "速報箱根 中大が首位で最終5区に",
+    "summary": "速報箱根 中大が首位で最終5区に",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-02T03:18:37.000Z",
+    "category": "economy",
+    "keywords": [
+      "速報箱根",
+      "中大が首位で最終5区に"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://news.yahoo.co.jp/pickup/6608539?source=rss"
+  },
+  {
+    "id": "rss-economy-b2fa0911d0381f",
+    "title": "今を遡ること1900年前にも起きていた《異常気象》…大雨が古代日本にもたらした｢社会変化｣と｢切実な信仰心｣とは | ライフ | 東洋経済オンライン",
+    "summary": "2世紀､日本列島は異常気象と社会変動の波に揺れていました。大和､北部九州､吉備､出雲――各地が独自の経済圏と王権を形成しつつ､農業や交易､青銅器祭祀の変容を経て巨大墳丘墓の造営が始まります。なぜこの…",
+    "sourceName": "東洋経済オンライン",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-02T03:00:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "ライフ",
+      "東洋経済オンライン"
+    ],
+    "bannerClass": "from-green-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://toyokeizai.net/articles/-/967167?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": "rss-economy-b50f5e2fc3acc7",
+    "title": "皇居で新年一般参賀",
+    "summary": "正月2日、皇居で新年一般参賀が行われ、天皇陛下は「年の始めに当たり、我が国と世界の人々の幸せを祈ります」とあいさつされました。",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-02T02:58:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "皇居で新年一般参賀"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20270102de00359"
+  },
+  {
     "id": "rss-banking-5c52611b3973f5",
     "title": "FC琉球×三菱UFJ銀行那覇営業部 アカデミー生向け金融経済教育セミナー実施レポート - FC琉球公式サイト",
     "summary": "FC琉球×三菱UFJ銀行那覇営業部 アカデミー生向け金融経済教育セミナー実施レポート FC琉球公式サイト",
@@ -127,9 +399,167 @@
       "FC琉球公式サイト"
     ],
     "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HRlNhNmRRYnpuU0pjLW1FYUpJQ1A4RkVZclZndTFDRXFobkhicGVZVjQyZWU3RUJEb1k3UG43LTdBLXZWdVM0?oc=5",
     "sortBoost": 4
+  },
+  {
+    "id": "rss-economy-0baf57f227456c",
+    "title": "【交通影響】空の便で欠航相次ぐ 新幹線おおむね平常通り運転",
+    "summary": "強風や大雪による、交通機関への影響です。",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-02T02:48:34.000Z",
+    "category": "economy",
+    "keywords": [
+      "【交通影響】空の便で欠航相次ぐ",
+      "新幹線おおむね平常通り運転"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20270102de00222"
+  },
+  {
+    "id": "rss-economy-a2b2e8cc3ba554",
+    "title": "地元に｢すり寄る｣データセンター業界､住民からの反発を受けて外観変更や影響軽減に力点 | 政治・経済・投資 | 東洋経済オンライン",
+    "summary": "2026年の米中間選挙を機に､データセンター業界は地域社会からの反発という新たな壁に直面しています。",
+    "sourceName": "東洋経済オンライン",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-02T02:30:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "政治",
+      "経済",
+      "投資",
+      "東洋経済オンライン"
+    ],
+    "bannerClass": "from-green-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://toyokeizai.net/articles/-/968768?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": "rss-housing-24e09e67d18a1b",
+    "title": "Trump attacks Iran: What now for mortgage rates, inflation and oil?",
+    "summary": "The escalation raises the risk for higher rates, but a new Congress may be able to limit the damage",
+    "sourceName": "HousingWire",
+    "sourceIcon": "🏘️",
+    "publishedAt": "2027-01-02T02:19:41.000Z",
+    "category": "housing",
+    "keywords": [
+      "Trump",
+      "attacks",
+      "Iran",
+      "mortgage",
+      "rates"
+    ],
+    "bannerClass": "from-sky-950 to-cyan-950",
+    "isNew": true,
+    "url": "https://www.housingwire.com/articles/iran-attacks-rates-inflation/"
+  },
+  {
+    "id": "rss-economy-3df797ed18e326",
+    "title": "部下の提出が｟締め切りギリギリ｠…｢前にも言った｣｢どうしたら｣と悩まない\"エース上司\"の行動習慣 | ライフ | 東洋経済オンライン",
+    "summary": "成果を認められる\"エース社員\"には､どんな行動習慣があるのでしょうか？約34万人分の膨大なデータから見えてきた､知られざる成功パターン。やり直しの仕事や部下とのやりとりを通じ､あなたはどんな成長のヒ…",
+    "sourceName": "東洋経済オンライン",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-02T02:00:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "部下の提出が｟締め切りギリギリ｠",
+      "ライフ",
+      "東洋経済オンライン"
+    ],
+    "bannerClass": "from-green-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://toyokeizai.net/articles/-/967859?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": "rss-market-06a0b50bc41e29",
+    "title": "Trump says the U.S. has launched airstrikes against Iran",
+    "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+    "sourceName": "CNBC",
+    "sourceIcon": "📈",
+    "publishedAt": "2027-01-02T01:47:44.000Z",
+    "category": "market",
+    "keywords": [
+      "Trump",
+      "launched",
+      "airstrikes",
+      "Iran"
+    ],
+    "bannerClass": "from-indigo-950 to-blue-800",
+    "isNew": true,
+    "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+    "summaryJa": "ドナルド・トランプ大統領はイラン政府に対し、イラン政府が地域のエネルギー資産を標的にして報復すれば、米国はインフラを破壊するだろうと警告した。"
+  },
+  {
+    "id": "rss-economy-0a92ba2ee8bb42",
+    "title": "【デスク解説】アメリカとイスラエル イランに大規模攻撃",
+    "summary": "アメリカとイスラエルはイランに対し大規模な攻撃を行ったと明らかにしました。一方、イラン側は報復としてアメリカやイスラエルの基地などに対しミサイル攻撃の第1波を開始したとしていて、戦闘の激化やエネルギー…",
+    "sourceName": "NHKニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-02T01:35:29.000Z",
+    "category": "economy",
+    "keywords": [
+      "【デスク解説】アメリカとイスラエル",
+      "イランに大規模攻撃"
+    ],
+    "bannerClass": "from-stone-800 to-neutral-700",
+    "isNew": true,
+    "url": "https://news.web.nhk/newsweb/na/nd-20270102de00308"
+  },
+  {
+    "id": "rss-ai_theory-e1f941b954e514",
+    "title": "手のひらにすっぽり収まる卵型のマウスにシリコン製の殻をかぶせて着せ替えられるエレコムの「EGG MOUSE」レビュー",
+    "summary": "エレコムが1988年に発売した卵型のマウス「EGG MOUSE(エッグマウス)」の2026年モデルが登場しました。新しいEGG MOUSEはシリコン製のカバーを交換して見た目を変えられるほか、最大3台のデバイスとペアリングできるBluetooth接続の静音マウスになっています。GIGAZINE冬のプレゼント企画で提供してもらったので、実際にどんなマウスなのか確かめてみました。 続きを読む...",
+    "sourceName": "GIGAZINE",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-02T01:00:00.000Z",
+    "category": "ai_theory",
+    "keywords": [
+      "手のひらにすっぽり収まる",
+      "り収まる卵型のマウスにシ",
+      "ウスにシリコン製の殻をか",
+      "の殻をかぶせて着せ替えら",
+      "せ替えられるエレコムの「"
+    ],
+    "bannerClass": "from-fuchsia-950 to-violet-900",
+    "isNew": true,
+    "url": "https://gigazine.net/news/20270102-elecom-egg-mouse/"
+  },
+  {
+    "id": "rss-economy-3843bac7179fe8",
+    "title": "｢施設に入った母は二度と帰らなかった｣ 残された姉弟が直面した\"苦い記憶\"と､壮絶な《親の死後の片付け》（再配信） | ライフ | 東洋経済オンライン",
+    "summary": "親が施設に入ると､多くの場合はもう自宅へ戻らない——。そうなった後に残された家の片付けには､思い出や家族の複雑な事情が絡み､心の整理も一筋縄ではいきません。",
+    "sourceName": "東洋経済オンライン",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-02T01:00:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "｢施設に入った母は二度と帰らなかった｣",
+      "ライフ",
+      "東洋経済オンライン"
+    ],
+    "bannerClass": "from-green-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://toyokeizai.net/articles/-/967687?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+  },
+  {
+    "id": "rss-economy-19b6f663290bf5",
+    "title": "廃墟だらけの｢ラピュタの島｣はかつて年間10万人が訪れた《リゾート地》だった…なぜ衰退し､再び人気になったのか（再配信） | ライフ | 東洋経済オンライン",
+    "summary": "かつて軍事要塞だった友ヶ島は､リゾート地として栄えた歴史もあります。多彩な歴史を刻んできたこの無人島が､なぜ人々を惹きつけ続けるのでしょうか。",
+    "sourceName": "東洋経済オンライン",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-02T01:00:00.000Z",
+    "category": "economy",
+    "keywords": [
+      "なぜ衰退し､再び人気になったのか（再配信）",
+      "ライフ",
+      "東洋経済オンライン"
+    ],
+    "bannerClass": "from-green-950 to-emerald-900",
+    "isNew": true,
+    "url": "https://toyokeizai.net/articles/-/967666?utm_source=rss&utm_medium=http&utm_campaign=link_back"
   },
   {
     "id": "rss-banking-065f9c761abfd2",
@@ -145,9 +575,62 @@
       "FNNプライムオンライン"
     ],
     "bannerClass": "from-slate-900 to-indigo-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzZDhIMzRRTVlrNlozcW5QdWtya293bzEyZXZwNlJnM01sRFY3Szl6VjNHRFdKSk1NMkZZM1ZYRmt6dmlXT2l5UHE1Y0U2UQ?oc=5",
     "sortBoost": 4
+  },
+  {
+    "id": "rss-ai-b60356353d2475",
+    "title": "「人が書きやすいだけの言語」はもう古い Java・PHP衰退と“新御三家”に見る、2027年エンジニア生存戦略",
+    "summary": "AIコーディングの普及によって、プログラミング言語の選定基準が変わりつつあります。2026年の主要な調査結果を振り返りながら、AI時代に選ばれる言語の条件と、2027年に向けてエンジニアが身に付けておきたいスキルを考えます。",
+    "sourceName": "ITmedia AI",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-01T23:00:00.000Z",
+    "category": "ai",
+    "keywords": [
+      "「人が書きやすいだけの言語」はもう古い",
+      "Java",
+      "PHP衰退と“新御三家”に見る",
+      "2027年エンジニア生存戦略"
+    ],
+    "bannerClass": "from-sky-900 to-slate-800",
+    "isNew": true,
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news006.html"
+  },
+  {
+    "id": "rss-ai_theory-eb43b70b609cda",
+    "title": "子どもが「良かった」など短い言葉でしか話さないのはなぜか？どうすればもっと話すようになるのか？",
+    "summary": "幼い子どもは親が何を聞いても「良かった」「楽しかった」など短い言葉でしか返さず、多くを語ろうとしないことがあります。この行動は多くの子どもに共通し、その理由もある程度分かっているということで、教育学の専門家が詳しく解説しています。 続きを読む...",
+    "sourceName": "GIGAZINE",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-01T23:00:00.000Z",
+    "category": "ai_theory",
+    "keywords": [
+      "子どもが「良かった」など",
+      "た」など短い言葉でしか話",
+      "でしか話さないのはなぜか",
+      "はなぜか？どうすればもっ",
+      "ればもっと話すようになる"
+    ],
+    "bannerClass": "from-fuchsia-950 to-violet-900",
+    "isNew": true,
+    "url": "https://gigazine.net/news/20270102-teen-one-word-answer/"
+  },
+  {
+    "id": "rss-economy-2f622c5c4f6927",
+    "title": "露とウ 年末年始の一時停戦が終了",
+    "summary": "露とウ 年末年始の一時停戦が終了",
+    "sourceName": "Yahoo!ニュース",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-01T22:50:05.000Z",
+    "category": "economy",
+    "keywords": [
+      "露とウ",
+      "年末年始の一時停戦が終了"
+    ],
+    "bannerClass": "from-amber-900 to-orange-950",
+    "isNew": true,
+    "url": "https://news.yahoo.co.jp/pickup/6608508?source=rss"
   },
   {
     "id": "rss-banking-b2dfb5543fb565",
@@ -189,6 +672,24 @@
     "sortBoost": 5
   },
   {
+    "id": "rss-ai-f89dda7f4ad335",
+    "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+    "summary": "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年。テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか。",
+    "sourceName": "ITmedia AI",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2027-01-01T20:00:00.000Z",
+    "category": "ai",
+    "keywords": [
+      "2027年を“AI実装元",
+      "I実装元年”にできるか否",
+      "きるか否かの分かれ道とは",
+      "れ道とは"
+    ],
+    "bannerClass": "from-sky-900 to-slate-800",
+    "isNew": true,
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html"
+  },
+  {
     "id": "rss-banking-2ce7f029b03f2c",
     "title": "金利上昇でもメガバンク株足踏み&地銀株高値パターン 日本株は一進一退後に上振れる傾向 野村證券ストラテジストが解説 - 野村證券",
     "summary": "金利上昇でもメガバンク株足踏み&地銀株高値パターン 日本株は一進一退後に上振れる傾向 野村證券ストラテジストが解説 野村證券",
@@ -207,168 +708,24 @@
     "sortBoost": 5
   },
   {
-    "id": "rss-banking-4011b1c6f9965c",
-    "title": "日銀の利上げペースが株式市場に与える影響 目先は銀行株にプラス、不動産株にマイナスか 野村證券ストラテジストが解説 - 野村證券",
-    "summary": "日銀の利上げペースが株式市場に与える影響 目先は銀行株にプラス、不動産株にマイナスか 野村證券ストラテジストが解説 野村證券",
+    "id": "rss-banking-948c602d86b047",
+    "title": "日銀利上げ後の投資戦略 銀行株への注目を引き下げ、不動産株を注目セクターに 野村證券ストラテジストが解説 - 野村證券",
+    "summary": "日銀利上げ後の投資戦略 銀行株への注目を引き下げ、不動産株を注目セクターに 野村證券ストラテジストが解説 野村證券",
     "sourceName": "銀行業界ニュース",
     "sourceIcon": "🏦",
     "publishedAt": "2026-12-30T08:00:00.000Z",
     "category": "banking",
     "keywords": [
-      "日銀の利上げペースが株式市場に与える影響",
-      "目先は銀行株にプラス",
-      "不動産株にマイナスか",
+      "日銀利上げ後の投資戦略",
+      "銀行株への注目を引き下げ",
+      "不動産株を注目セクターに",
       "野村證券ストラテジストが解説",
       "野村證券"
     ],
     "bannerClass": "from-indigo-950 to-slate-800",
     "isNew": false,
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwY0Q3T0lSemxfX1Y3MVZ6U0o5czNMVld1QW1hT2pjZ1hqYWw1M1pVRW9uN0x5dFNXRjl2SXVwcVB4bnZibGRCYkVVU0pWZ2xvRC16OGxKRHktRjdBajFZ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rUHdNZ2Q1T0dQRXQ4NlZrSEEtSENvZ3BScko5bUcyZFR6X3Y2NmpheDBmVGlXQkViR19vRmZYSG1RR2xCam9UQUlwUmtzLUpwX3E4MUl4OVdNcmFZTTZB?oc=5",
     "sortBoost": 5
-  },
-  {
-    "id": "rss-insurance-fc263bba13aa70",
-    "title": "年末年始におけるサイバーセキュリティ対策の徹底について公表しました。",
-    "summary": "年末年始におけるサイバーセキュリティ対策の徹底について公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2027-01-01T19:12:41.695Z",
-    "category": "insurance",
-    "keywords": [
-      "年末年始におけるサイバー",
-      "サイバーセキュリティ対策",
-      "ティ対策の徹底について公",
-      "ついて公表しました。",
-      "た。"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/news/r8/sonota/20261228-2/20261228-2.html"
-  },
-  {
-    "id": "rss-insurance-1ef1ca835b655c",
-    "title": "経営強化計画等の変更承認について公表しました。",
-    "summary": "経営強化計画等の変更承認について公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2027-01-01T19:12:41.695Z",
-    "category": "insurance",
-    "keywords": [
-      "経営強化計画等の変更承認",
-      "変更承認について公表しま",
-      "公表しました。"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html"
-  },
-  {
-    "id": "rss-insurance-e5ef7b50c56c7c",
-    "title": "共同化措置実施計画の認定について公表しました。",
-    "summary": "共同化措置実施計画の認定について公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2027-01-01T19:12:41.695Z",
-    "category": "insurance",
-    "keywords": [
-      "共同化措置実施計画の認定",
-      "画の認定について公表しま",
-      "公表しました。"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261228/20261228.html"
-  },
-  {
-    "id": "rss-insurance-e629ce0286c8b0",
-    "title": "「銀行法施行規則の一部を改正する内閣府令（案）」等について公表しました。",
-    "summary": "「銀行法施行規則の一部を改正する内閣府令（案）」等について公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2027-01-01T19:12:41.695Z",
-    "category": "insurance",
-    "keywords": [
-      "「銀行法施行規則の一部を",
-      "の一部を改正する内閣府令",
-      "内閣府令（案）」等につい",
-      "等について公表しました。",
-      "ました。"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2/20261228.html"
-  },
-  {
-    "id": "rss-insurance-0a1d946f5c1b01",
-    "title": "その他,Japan Weeks 2026における講演資料を公表しました。",
-    "summary": "その他,Japan Weeks 2026における講演資料を公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2027-01-01T19:12:41.695Z",
-    "category": "insurance",
-    "keywords": [
-      "その他,Japan",
-      "Weeks",
-      "2026における講演資料を公表しました"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/common/conference/danwa/index_kouen.html"
-  },
-  {
-    "id": "rss-insurance-489f00d701bb3b",
-    "title": "外国監査法人等の廃業等の届出について公表しました。",
-    "summary": "外国監査法人等の廃業等の届出について公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2027-01-01T19:12:41.695Z",
-    "category": "insurance",
-    "keywords": [
-      "外国監査法人等の廃業等の",
-      "廃業等の届出について公表",
-      "いて公表しました。"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/news/r8/sonota/20261228/20261228.html"
-  },
-  {
-    "id": "rss-insurance-f46766eb9cf50e",
-    "title": "その他,金融機関における貸付条件の変更等の状況についてを更新しました。",
-    "summary": "金融庁では、金融機関における貸付条件の変更等の取組み状況について、月次で取りまとめて公表しています。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2027-01-01T19:12:41.695Z",
-    "category": "insurance",
-    "keywords": [
-      "その他,金融機関における",
-      "における貸付条件の変更等",
-      "の変更等の状況についてを",
-      "ついてを更新しました。",
-      "した。"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/ordinary/tariff202504/kashitsuke/202506.html"
-  },
-  {
-    "id": "rss-insurance-c8395d7a472fdc",
-    "title": "「経営者保証に関するガイドライン」等の活用実績（令和８年４月～令和８年９月末）について公表しました。",
-    "summary": "「経営者保証に関するガイドライン」等の活用実績（令和８年４月～令和８年９月末）について公表しました。",
-    "sourceName": "金融庁（新着情報）",
-    "sourceIcon": "🏛️",
-    "publishedAt": "2027-01-01T19:12:41.695Z",
-    "category": "insurance",
-    "keywords": [
-      "「経営者保証に関するガイ",
-      "するガイドライン」等の活",
-      "」等の活用実績（令和８年",
-      "令和８年４月～令和８年９",
-      "和８年９月末）について公"
-    ],
-    "bannerClass": "from-slate-900 to-slate-700",
-    "isNew": true,
-    "url": "https://www.fsa.go.jp/news/r8/ginkou/20261225-2/20261225.html"
   },
   {
     "id": "rss-ai-e6b9c48d9144cf",
@@ -428,139 +785,6 @@
     "isNew": true,
     "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
     "summaryJa": "2026年の公開市場への有力なルートは、特別買収目的会社との合併だった。"
-  },
-  {
-    "id": "rss-economy-5121acba4302d9",
-    "title": "渋谷 貴金属店で強盗 店内の防犯カメラに一部始終 2人組が逃走",
-    "summary": "1日夜、東京 渋谷区にある貴金属販売店に2人が押し入り、金のネックレスなどが奪われました。店に入ってショーケースを割り、逃げるまで30秒ほどだったということで、警視庁は強盗事件として2人の行方を捜査し…",
-    "sourceName": "NHKニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2027-01-01T16:51:40.000Z",
-    "category": "economy",
-    "keywords": [
-      "渋谷",
-      "貴金属店で強盗",
-      "店内の防犯カメラに一部始終",
-      "2人組が逃走"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20270101de00150"
-  },
-  {
-    "id": "rss-economy-714c08af7c0420",
-    "title": "東北 上越など各新幹線 2日は運転の遅れや取りやめ可能性 JR東",
-    "summary": "強風や雪により一部の交通機関に影響が出ています。",
-    "sourceName": "NHKニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2027-01-01T14:40:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "東北",
-      "上越など各新幹線",
-      "2日は運転の遅れや取りやめ可能性",
-      "JR東"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20270101de00041"
-  },
-  {
-    "id": "rss-economy-5d9a2ac0b8755a",
-    "title": "北日本～西日本の日本海側中心に大雪 猛吹雪も 立往生など警戒",
-    "summary": "強い冬型の気圧配置が続く影響で、北日本と東日本では3日ごろにかけて大雪となるおそれがあるほか、北海道では見通しの全くきかない猛吹雪となるところもある見込みです。 車の立往生など交通への影響に警戒し、電…",
-    "sourceName": "NHKニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2027-01-01T14:37:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "北日本～西日本の日本海側中心に大雪",
-      "猛吹雪も",
-      "立往生など警戒"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20261231de99806"
-  },
-  {
-    "id": "rss-economy-e6b98aae482f84",
-    "title": "雪予報 全国の鉄道やフライト情報",
-    "summary": "最新の鉄道運行情報、フライト情報。災害による交通機関への影響を確認。",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2027-01-01T14:31:10.000Z",
-    "category": "economy",
-    "keywords": [
-      "雪予報",
-      "全国の鉄道やフライト情報"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6608501?source=rss"
-  },
-  {
-    "id": "rss-economy-327b36be96edaa",
-    "title": "地震で店燃え「どん底」再起誓う",
-    "summary": "地震で店燃え「どん底」再起誓う",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2027-01-01T14:22:58.000Z",
-    "category": "economy",
-    "keywords": [
-      "地震で店燃え「どん底」再",
-      "ん底」再起誓う"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6608500?source=rss"
-  },
-  {
-    "id": "rss-economy-9a1e008c0735ab",
-    "title": "日本海側で雪続く 交通の乱れ警戒",
-    "summary": "日本海側で雪続く 交通の乱れ警戒",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2027-01-01T13:58:42.000Z",
-    "category": "economy",
-    "keywords": [
-      "日本海側で雪続く",
-      "交通の乱れ警戒"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6608498?source=rss"
-  },
-  {
-    "id": "rss-economy-a65597b75c4044",
-    "title": "韓国26年輸出額 初の日本超えか",
-    "summary": "韓国26年輸出額 初の日本超えか",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2027-01-01T13:44:30.000Z",
-    "category": "economy",
-    "keywords": [
-      "韓国26年輸出額",
-      "初の日本超えか"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6608496?source=rss"
-  },
-  {
-    "id": "rss-economy-9fadb2e92fa886",
-    "title": "福岡県議会 海外視察4件報告漏れ",
-    "summary": "福岡県議会 海外視察4件報告漏れ",
-    "sourceName": "Yahoo!ニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2027-01-01T13:34:45.000Z",
-    "category": "economy",
-    "keywords": [
-      "福岡県議会",
-      "海外視察4件報告漏れ"
-    ],
-    "bannerClass": "from-amber-900 to-orange-950",
-    "isNew": true,
-    "url": "https://news.yahoo.co.jp/pickup/6608494?source=rss"
   },
   {
     "id": "rss-banking-961d5805a80934",
@@ -657,23 +881,6 @@
     "sortBoost": 4
   },
   {
-    "id": "rss-economy-020330e0f14905",
-    "title": "能登半島地震3年 家族を亡くした遺族ら 各地で花を手向ける",
-    "summary": "能登半島地震の発生から3年となった1日、石川県内では家族や親戚を亡くした遺族が現場を訪れ、花を手向けました。",
-    "sourceName": "NHKニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2027-01-01T10:44:50.000Z",
-    "category": "economy",
-    "keywords": [
-      "能登半島地震3年",
-      "家族を亡くした遺族ら",
-      "各地で花を手向ける"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20270101de99947"
-  },
-  {
     "id": "rss-economy-cf38c42d9f5962",
     "title": "Energy bills rise for millions as price cap jumps by 26%",
     "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
@@ -694,23 +901,6 @@
     "summaryJa": "気候が寒くなるにつれてガスと電気のコストは上昇しますが、2,000万世帯が100ポンドの支払いを受けることになります。"
   },
   {
-    "id": "rss-economy-a65e294532908b",
-    "title": "【ライブ配信 各地の様子】大雪や非常に強い風 猛吹雪に警戒を",
-    "summary": "強い冬型の気圧配置が続く影響で、北日本と東日本では大雪となるおそれがあるほか、非常に強い風も吹いて猛吹雪となるところもある見込みです。車の立往生など交通への影響に警戒し、電線や樹木への着雪による停電、…",
-    "sourceName": "NHKニュース",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2027-01-01T10:14:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "【ライブ配信",
-      "各地の様子】大雪や非常に強い風",
-      "猛吹雪に警戒を"
-    ],
-    "bannerClass": "from-stone-800 to-neutral-700",
-    "isNew": true,
-    "url": "https://news.web.nhk/newsweb/na/nd-20261231de99714"
-  },
-  {
     "id": "rss-ai_theory-05a7695cf19c33",
     "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
     "summary": "Claude CodeやCodexなどのAIコーディングエージェントで開発を進めていると利用上限に達して作業が止まったりAPI利用料がかさんだりすることがあります。そこで既存の定額プラン・割安API・無料枠の3段階を自動で切り替え、AIとのやり取りで消費する処理単位のトークンも公称で20％から65％抑えられる、MITライセンスの無料オープンソースAIルーターが「9Router」です。 続きを読む...",
@@ -726,45 +916,6 @@
     "bannerClass": "from-fuchsia-950 to-violet-900",
     "isNew": true,
     "url": "https://gigazine.net/news/20270101-9router/"
-  },
-  {
-    "id": "rss-market-220260647a2efc",
-    "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-    "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
-    "sourceName": "CNBC",
-    "sourceIcon": "📈",
-    "publishedAt": "2027-01-01T08:05:30.000Z",
-    "category": "market",
-    "keywords": [
-      "Iran",
-      "war",
-      "end",
-      "2027",
-      "experts"
-    ],
-    "bannerClass": "from-indigo-950 to-blue-800",
-    "isNew": true,
-    "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-    "summaryJa": "6月の契約が明らかになった。米国とイランは制裁と海上封鎖をめぐって対立しており、2027年の停戦の見通しについてはアナリストの見解が分かれている"
-  },
-  {
-    "id": "rss-ai_theory-d02afa18c740b2",
-    "title": "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好",
-    "summary": "SpaceX Super Intelligence(SpaceXSI)がAIモデル「Grok 5」を現地時間の2026年12月31日に発表しました。OpenAIやAnthropicのフラッグシップモデルと競合する性能を備えており、記事作成時点ではベータ版として一部のユーザーに提供されています。 続きを読む...",
-    "sourceName": "GIGAZINE",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2027-01-01T06:54:00.000Z",
-    "category": "ai_theory",
-    "keywords": [
-      "「Grok",
-      "5」のベータ版がリリースされる",
-      "Claude",
-      "Opus",
-      "5.6やGPT-6.3"
-    ],
-    "bannerClass": "from-fuchsia-950 to-violet-900",
-    "isNew": true,
-    "url": "https://gigazine.net/news/20270101-grok-5-beta/"
   },
   {
     "id": "rss-market-030f0c86f67fce",
@@ -807,61 +958,6 @@
     "summaryJa": "専門家らは、この課税により、中国に次ぐ世界第２位の規模を誇る北米の自動車セクターに混乱が生じる可能性があると述べている。"
   },
   {
-    "id": "rss-ai_theory-d3188574ea9a42",
-    "title": "宝くじに当せんしたら何にお金を使うのか？所得によって異なる当せん金の使い道が研究によって明らかに",
-    "summary": "年末ジャンボ宝くじの当せん番号が発表され、「もし高額当選したら何にお金を使おうか」と夢をふくらませていた人もいるはず。カナダの宝くじ当選者を対象とした研究により、低所得者は当選金を消費に回し、高所得者は貯蓄や余暇の確保に充てる傾向があることが明らかになりました。 続きを読む...",
-    "sourceName": "GIGAZINE",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2027-01-01T03:00:00.000Z",
-    "category": "ai_theory",
-    "keywords": [
-      "宝くじに当せんしたら何に",
-      "たら何にお金を使うのか？",
-      "うのか？所得によって異な",
-      "って異なる当せん金の使い",
-      "金の使い道が研究によって"
-    ],
-    "bannerClass": "from-fuchsia-950 to-violet-900",
-    "isNew": true,
-    "url": "https://gigazine.net/news/20270101-how-lottery-winners-spend-save-and-work/"
-  },
-  {
-    "id": "rss-economy-0e76771c3370bd",
-    "title": "｢格付けチェック！｣がより楽しめる盆栽の目利き術 プロは\"鉢\"で価値を見る！時代劇でも間違い多発の《鉢の教養》 | ライフ | 東洋経済オンライン",
-    "summary": "正月恒例の｢芸能人格付けチェック！｣でも出題されることのある盆栽。その評価には､樹だけでなく｢鉢｣との絶妙な相性が大きく影響します。歴史ある中国製や国内の名陶の鉢､そして組み合わせによる芸術的価値と…",
-    "sourceName": "東洋経済オンライン",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2027-01-01T03:00:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "｢格付けチェック",
-      "｣がより楽しめる盆栽の目利き術",
-      "プロは\"鉢\"で価値を見る",
-      "時代劇でも間違い多発の《鉢の教養》",
-      "ライフ"
-    ],
-    "bannerClass": "from-green-950 to-emerald-900",
-    "isNew": true,
-    "url": "https://toyokeizai.net/articles/-/968233?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-  },
-  {
-    "id": "rss-economy-8d916bfd4d6f7e",
-    "title": "｢相手に興味がなかった｣｢仕事内容よく知らない｣…980社･33.8万人の行動データから見えた｟ダメ社員｠卒業の習慣 | ライフ | 東洋経済オンライン",
-    "summary": "｢なぜエース社員は周囲から抜きん出た成果を上げられるのか？｣——その疑問を､980社･33.8万人の行動データをもとにリクエスト株式会社の甲畑智康氏が徹底解明します。エース社員に共通する習慣と､仕事…",
-    "sourceName": "東洋経済オンライン",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2027-01-01T02:00:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "｢相手に興味がなかった｣｢仕事内容よく知らない｣",
-      "ライフ",
-      "東洋経済オンライン"
-    ],
-    "bannerClass": "from-green-950 to-emerald-900",
-    "isNew": true,
-    "url": "https://toyokeizai.net/articles/-/967858?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-  },
-  {
     "id": "rss-banking-a86b2614ed6a78",
     "title": "Five regulatory lawsuits banks should watch in 2027",
     "summary": "Judges are set to rule on a number of lawsuits in 2027 concerning critical banking issues, including the issuance of national trust charters, state-level laws on swipe fees and beneficial ownership reporting requirements.",
@@ -898,55 +994,6 @@
     "bannerClass": "from-blue-950 to-indigo-900",
     "isNew": true,
     "url": "https://www.americanbanker.com/news/the-future-will-change-many-things-but-it-won-t-change-people"
-  },
-  {
-    "id": "rss-economy-f139310576eb38",
-    "title": "髙嶋ちさ子父･弘之さん（92歳）ダウン症の長女と囲む食卓…《週1でケンタ･脂身大好き》でも､｢週5出勤｣で超元気なワケ（再配信） | ライフ | 東洋経済オンライン",
-    "summary": "ヴァイオリニスト･髙嶋ちさ子さんの父で､92歳の音楽プロデューサー･髙嶋弘之さんは糖尿病と向き合いながらも､｢ストレスをかけない食事｣でイキイキと暮らしています。92歳にしてCDデビューも果たした､…",
-    "sourceName": "東洋経済オンライン",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2027-01-01T01:00:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "ライフ",
-      "東洋経済オンライン"
-    ],
-    "bannerClass": "from-green-950 to-emerald-900",
-    "isNew": true,
-    "url": "https://toyokeizai.net/articles/-/967671?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-  },
-  {
-    "id": "rss-economy-670e8f279e1f7a",
-    "title": "認知症を引き起こす｢ペットボトル飲料｣のリスク…亡くなった人の脳から｢クレヨン1本分｣の微小プラスチックが検出された（再配信） | ライフ | 東洋経済オンライン",
-    "summary": "ペットボトルや日常のプラスチック製品が､実は脳に微粒子として蓄積し､認知症リスクにも関わる――そんな驚きの研究結果が明らかになりました。気付かぬうちに脳内に溜まるナノプラスチックの影響と､今すぐ始め…",
-    "sourceName": "東洋経済オンライン",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2027-01-01T01:00:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "認知症を引き起こす｢ペットボトル飲料｣のリスク",
-      "ライフ",
-      "東洋経済オンライン"
-    ],
-    "bannerClass": "from-green-950 to-emerald-900",
-    "isNew": true,
-    "url": "https://toyokeizai.net/articles/-/967663?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-  },
-  {
-    "id": "rss-economy-87ca5f7403f155",
-    "title": "36歳の医師が5年間ひきこもり､エリート一家はバラバラになった〜城山真一『月曜のこない部屋』第1話全公開（2） | ライフ | 東洋経済オンライン",
-    "summary": "ひきこもりは本人だけが悪いのか――。勤務医だった息子が突然5年間も部屋にこもるようになり､家族もバラバラになっていった。母は誰にも相談できず悩み続けるが､支援施設の提案にどんな決断を下すのか。胸に響…",
-    "sourceName": "東洋経済オンライン",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2027-01-01T00:30:00.000Z",
-    "category": "economy",
-    "keywords": [
-      "ライフ",
-      "東洋経済オンライン"
-    ],
-    "bannerClass": "from-green-950 to-emerald-900",
-    "isNew": true,
-    "url": "https://toyokeizai.net/articles/-/968031?utm_source=rss&utm_medium=http&utm_campaign=link_back"
   },
   {
     "id": "rss-ai-3f56bb3a047586",
@@ -1437,6 +1484,25 @@
     "summaryJa": "このコンテンツの著作権は www.artemis.bm にあり、他の場所に表示しないでください。そうでない場合は、侵害が発生します。ニューヨークに本拠を置くオルタナティブ・リスク・プレミアムを重視した投資運用会社であるストーン・リッジ・アセット・マネジメントは、ミューチュアル・ファンドの大惨事債券と保険関連証券資産を新たな高評価の78億2000万ドルにまで拡大し、同運用会社はキャット・ボンド戦略で12.41％、インターバル・ファンド構造でほぼ26％のトータル・リターンを報告した。 […]ストーンリッジの相互ILS資産は78億2000万ドルを超える。 Cat 債券ファンドのリターンは 12.41%、インターバル ~26% の発行元: www.Artemis.bm 災害債券取引ディレクトリの無料週刊誌"
   },
   {
+    "id": "rss-banking-ec26ded5e0f187",
+    "title": "UK cyberattacks hit record high in 2026 – FT",
+    "summary": "Financial Times research found that there were 241 material cyber incident reports to the FCA in the first 11 months of 2026.",
+    "sourceName": "Finextra",
+    "sourceIcon": "💳",
+    "publishedAt": "2026-12-31T09:00:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "cyberattacks",
+      "hit",
+      "record",
+      "high",
+      "2026"
+    ],
+    "bannerClass": "from-indigo-900 to-blue-950",
+    "isNew": true,
+    "url": "https://www.finextra.com/newsarticle/48925/uk-cyberattacks-hit-record-high-in-2026--ft?utm_medium=rssfinextra&utm_source=finextrafeed"
+  },
+  {
     "id": "rss-insurance-528a9aaff28a83",
     "title": "Liquidity and market independence make cat bonds a key pillar for portfolios: Sage Advisory",
     "summary": "This content is copyright to www.artemis.bm and should not appear anywhere else, or an infringement has occurred. Given the asset class’s ability to deliver floating-rate collateral protection, solid liquidity and mathematical independence from global financial markets, catastrophe bonds represent a crucial third pillar for modern institutional portfolios, according to Bob Smith, President & Co-CIO of Sage Advisory Services. In a published paper authored by Smith, the President outlined that over a trailing […] Liquidity and market independence make cat bonds a key pillar for portfolios: Sage Advisory was published by: www.Artemis.bm catastrophe bond deal directory our free weekly email newsletter here.",
@@ -1546,7 +1612,7 @@
       "開発者は何を問われたか"
     ],
     "bannerClass": "from-sky-900 to-slate-800",
-    "isNew": true,
+    "isNew": false,
     "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/31/news008.html"
   },
   {
@@ -1564,7 +1630,7 @@
       "2027"
     ],
     "bannerClass": "from-sky-950 to-cyan-950",
-    "isNew": true,
+    "isNew": false,
     "url": "https://www.housingwire.com/articles/homebuilder-ma-2027-exceptions/"
   },
   {
@@ -1623,25 +1689,6 @@
     "isNew": false,
     "url": "https://www.housenews.jp/executive/39294",
     "sortBoost": 4
-  },
-  {
-    "id": "rss-housing-e7e5ebdcafe2cb",
-    "title": "3 engineers bet their microfactories will cut build-cycle times, costs",
-    "summary": "Slab To Ridge founders model 7 weeks saved and at least $5,000 per home in reduced carrying and general conditions",
-    "sourceName": "HousingWire",
-    "sourceIcon": "🏘️",
-    "publishedAt": "2026-12-30T20:06:09.000Z",
-    "category": "housing",
-    "keywords": [
-      "engineers",
-      "bet",
-      "microfactories",
-      "cut",
-      "build-cycle"
-    ],
-    "bannerClass": "from-sky-950 to-cyan-950",
-    "isNew": true,
-    "url": "https://www.housingwire.com/articles/slab-to-ridge-industrialized-construction/"
   },
   {
     "id": "rss-insurance-4a400253ead457",
@@ -1886,6 +1933,24 @@
     "url": "https://www.retailbankerinternational.com/news/fca-warns-consumers-sharing-bank-details-ai-agents/"
   },
   {
+    "id": "rss-banking-7e87a9477bfe5e",
+    "title": "The biggest fintech trends of 2026",
+    "summary": "There were a plethora of developments in the fintech and banking landscape this year. However, looking back, the biggest standouts are the strive towards payments sovereignty, advancement of agentic AI, and rise in support of tokenised deposits and stablecoin.",
+    "sourceName": "Finextra",
+    "sourceIcon": "💳",
+    "publishedAt": "2026-12-30T09:00:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "biggest",
+      "fintech",
+      "trends",
+      "2026"
+    ],
+    "bannerClass": "from-indigo-900 to-blue-950",
+    "isNew": false,
+    "url": "https://www.finextra.com/newsarticle/48924/the-biggest-fintech-trends-of-2026?utm_medium=rssfinextra&utm_source=finextrafeed"
+  },
+  {
     "id": "rss-banking-67fbf756189365",
     "title": "「第4のメガバンク」は夢か幻か 2026年、地銀ドミノ再編時代に突入 - 日本経済新聞",
     "summary": "「第4のメガバンク」は夢か幻か 2026年、地銀ドミノ再編時代に突入 日本経済新聞",
@@ -2031,6 +2096,25 @@
     "url": "https://www.retailbankerinternational.com/news/india-calls-psbs-boost-cyber-readiness/"
   },
   {
+    "id": "rss-banking-1760d4f02765b3",
+    "title": "UK financial services workers are concerned about the AI skills gap - Imperial College London",
+    "summary": "Research from Imperial College London found that a third (34%) of financial services professionals fear their skillsets are falling short amid tech innovations.",
+    "sourceName": "Finextra",
+    "sourceIcon": "💳",
+    "publishedAt": "2026-12-29T09:00:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "financial",
+      "services",
+      "workers",
+      "concerned",
+      "skills"
+    ],
+    "bannerClass": "from-indigo-900 to-blue-950",
+    "isNew": false,
+    "url": "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london?utm_medium=rssfinextra&utm_source=finextrafeed"
+  },
+  {
     "id": "rss-banking-475fc1b24d1557",
     "title": "Bandhan Bank becomes latest Indian lender to flag cyber incident",
     "summary": "The lender informed Bombay Stock Exchange and National Stock Exchange, noting it acted immediately after identifying the issue.",
@@ -2124,333 +2208,6 @@
     "url": "https://www.retailbankerinternational.com/news/smfg-plans-8-1bn-yes-bank-acquisition/"
   },
   {
-    "id": "rss-ai-00a3e9cfae4b86",
-    "title": "遅い、固まる、起動しない……「使いにくい会社PC」にどれだけの時間が奪われている？",
-    "summary": "仕事用PCの動作の遅さや不具合は、業務にどの程度影響を与えているのか。GO!GO!テックとプラストの共同調査から、仕事用PCに対する不満や、日々の業務で生じている時間のロスの実態が明らかになった。",
-    "sourceName": "ITmedia AI",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-28T08:30:00.000Z",
-    "category": "ai",
-    "keywords": [
-      "遅い",
-      "固まる",
-      "起動しない"
-    ],
-    "bannerClass": "from-sky-900 to-slate-800",
-    "isNew": false,
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news035.html"
-  },
-  {
-    "id": "rss-ai-e4b8f4924cf1e9",
-    "title": "Claude、GPT-6 Luna、Starlink――2026年インターネットの「勝者」は？ Cloudflare通信量分析レポート",
-    "summary": "Cloudflareは2026年のインターネット動向をまとめた年次レポートを公開した。HTMLリクエストの6割をボットが占めた他、AIエージェントの台頭、耐量子暗号、Starlinkの急拡大などを分析している。",
-    "sourceName": "ITmedia AI",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-28T08:00:00.000Z",
-    "category": "ai",
-    "keywords": [
-      "Claude",
-      "GPT-6",
-      "Luna",
-      "Cloudflare通信量分析レポート"
-    ],
-    "bannerClass": "from-sky-900 to-slate-800",
-    "isNew": false,
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news039.html"
-  },
-  {
-    "id": "rss-insurance-ffa72af841d08b",
-    "title": "みんなで息をする魚－アラパイマの稚魚が息継ぎをそろえるしくみ",
-    "summary": "■要旨 アラパイマは空気呼吸が必須の巨大淡水魚である。稚魚は、1匹だと1～2分おきにバラバラに息継ぎをするが、約200匹の群れでは、約15秒ごとに、多くの魚が1秒以内に水面へ上がる。この現象は、仲間につられる、吸った直後は休む、息継ぎの速い魚が群れを引っぱる、という簡単なルールを入れたモデルで再現できた。このモデルは、ホタルの光がそろう研究をもとにしている。そろえる理由としては、水面で狙う天敵から身を守るためという仮説が有力だが、確かめられていない。ナマズなどでも、群れで息継ぎが増えるが、そろい方は種や条件でちがう。野外の群れや大人については、ほとんど分かっていない。 ■目次 1――はじめに 2――稚魚の息継ぎを見る 1｜アラパイマの空気呼吸 2｜1匹のとき 3｜群れのとき 3――そろう仕組み 1｜「息を吸いたい気持ち」がたまるモデル 2｜他の魚につられる、吸ったあとは休む 3｜息の速い魚が引っぱる 4――なぜそろえるのか、ほかの魚は 1｜天敵から身を守るための行動か 2｜ほかの魚の場合 3｜大人はそろえるのか 5――おわりに（私見）アラパイマは、南米のアマゾン川流域にすむ巨大な淡水魚である。体長は3メートルを超え、体重は250キログラム超になることもある。世界でも最大級の淡水魚のひとつだ。この魚には、ほかの魚と大きくちがう点がある。空気呼吸（エラではなく、水面で空気を吸って酸素を取ること）をしないと、生きられないのだ。エラはある。しかし、それだけでは酸素が足りない。そのため、体の中にある浮き袋（空気をためる袋）を、肺のように使っている。 アラパイマは、ときどき水面に出て、空気を飲みこまなければならない。ところが、水面に出るのは危険でもある。上空からは、鳥などの天敵に見つかりやすい。体の小さい稚魚（生まれて間もない魚）にとっては、なお",
-    "sourceName": "ニッセイ基礎研（保険）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-28T05:59:48.000Z",
-    "category": "insurance",
-    "keywords": [
-      "みんなで息をする魚－アラ",
-      "魚－アラパイマの稚魚が息",
-      "稚魚が息継ぎをそろえるし",
-      "ろえるしくみ"
-    ],
-    "bannerClass": "from-teal-950 to-emerald-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87814?site=nli"
-  },
-  {
-    "id": "rss-insurance-ffa72af841d08b",
-    "title": "みんなで息をする魚－アラパイマの稚魚が息継ぎをそろえるしくみ",
-    "summary": "■要旨 アラパイマは空気呼吸が必須の巨大淡水魚である。稚魚は、1匹だと1～2分おきにバラバラに息継ぎをするが、約200匹の群れでは、約15秒ごとに、多くの魚が1秒以内に水面へ上がる。この現象は、仲間につられる、吸った直後は休む、息継ぎの速い魚が群れを引っぱる、という簡単なルールを入れたモデルで再現できた。このモデルは、ホタルの光がそろう研究をもとにしている。そろえる理由としては、水面で狙う天敵から身を守るためという仮説が有力だが、確かめられていない。ナマズなどでも、群れで息継ぎが増えるが、そろい方は種や条件でちがう。野外の群れや大人については、ほとんど分かっていない。 ■目次 1――はじめに 2――稚魚の息継ぎを見る 1｜アラパイマの空気呼吸 2｜1匹のとき 3｜群れのとき 3――そろう仕組み 1｜「息を吸いたい気持ち」がたまるモデル 2｜他の魚につられる、吸ったあとは休む 3｜息の速い魚が引っぱる 4――なぜそろえるのか、ほかの魚は 1｜天敵から身を守るための行動か 2｜ほかの魚の場合 3｜大人はそろえるのか 5――おわりに（私見）アラパイマは、南米のアマゾン川流域にすむ巨大な淡水魚である。体長は3メートルを超え、体重は250キログラム超になることもある。世界でも最大級の淡水魚のひとつだ。この魚には、ほかの魚と大きくちがう点がある。空気呼吸（エラではなく、水面で空気を吸って酸素を取ること）をしないと、生きられないのだ。エラはある。しかし、それだけでは酸素が足りない。そのため、体の中にある浮き袋（空気をためる袋）を、肺のように使っている。 アラパイマは、ときどき水面に出て、空気を飲みこまなければならない。ところが、水面に出るのは危険でもある。上空からは、鳥などの天敵に見つかりやすい。体の小さい稚魚（生まれて間もない魚）にとっては、なお",
-    "sourceName": "ニッセイ基礎研（年金）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-28T05:59:48.000Z",
-    "category": "insurance",
-    "keywords": [
-      "みんなで息をする魚－アラ",
-      "魚－アラパイマの稚魚が息",
-      "稚魚が息継ぎをそろえるし",
-      "ろえるしくみ"
-    ],
-    "bannerClass": "from-cyan-950 to-teal-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87814?site=nli"
-  },
-  {
-    "id": "rss-insurance-ffa72af841d08b",
-    "title": "みんなで息をする魚－アラパイマの稚魚が息継ぎをそろえるしくみ",
-    "summary": "■要旨 アラパイマは空気呼吸が必須の巨大淡水魚である。稚魚は、1匹だと1～2分おきにバラバラに息継ぎをするが、約200匹の群れでは、約15秒ごとに、多くの魚が1秒以内に水面へ上がる。この現象は、仲間につられる、吸った直後は休む、息継ぎの速い魚が群れを引っぱる、という簡単なルールを入れたモデルで再現できた。このモデルは、ホタルの光がそろう研究をもとにしている。そろえる理由としては、水面で狙う天敵から身を守るためという仮説が有力だが、確かめられていない。ナマズなどでも、群れで息継ぎが増えるが、そろい方は種や条件でちがう。野外の群れや大人については、ほとんど分かっていない。 ■目次 1――はじめに 2――稚魚の息継ぎを見る 1｜アラパイマの空気呼吸 2｜1匹のとき 3｜群れのとき 3――そろう仕組み 1｜「息を吸いたい気持ち」がたまるモデル 2｜他の魚につられる、吸ったあとは休む 3｜息の速い魚が引っぱる 4――なぜそろえるのか、ほかの魚は 1｜天敵から身を守るための行動か 2｜ほかの魚の場合 3｜大人はそろえるのか 5――おわりに（私見）アラパイマは、南米のアマゾン川流域にすむ巨大な淡水魚である。体長は3メートルを超え、体重は250キログラム超になることもある。世界でも最大級の淡水魚のひとつだ。この魚には、ほかの魚と大きくちがう点がある。空気呼吸（エラではなく、水面で空気を吸って酸素を取ること）をしないと、生きられないのだ。エラはある。しかし、それだけでは酸素が足りない。そのため、体の中にある浮き袋（空気をためる袋）を、肺のように使っている。 アラパイマは、ときどき水面に出て、空気を飲みこまなければならない。ところが、水面に出るのは危険でもある。上空からは、鳥などの天敵に見つかりやすい。体の小さい稚魚（生まれて間もない魚）にとっては、なお",
-    "sourceName": "ニッセイ基礎研（社会保障）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-28T05:59:48.000Z",
-    "category": "insurance",
-    "keywords": [
-      "みんなで息をする魚－アラ",
-      "魚－アラパイマの稚魚が息",
-      "稚魚が息継ぎをそろえるし",
-      "ろえるしくみ"
-    ],
-    "bannerClass": "from-emerald-950 to-green-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87814?site=nli"
-  },
-  {
-    "id": "rss-insurance-ffa72af841d08b",
-    "title": "みんなで息をする魚－アラパイマの稚魚が息継ぎをそろえるしくみ",
-    "summary": "■要旨 アラパイマは空気呼吸が必須の巨大淡水魚である。稚魚は、1匹だと1～2分おきにバラバラに息継ぎをするが、約200匹の群れでは、約15秒ごとに、多くの魚が1秒以内に水面へ上がる。この現象は、仲間につられる、吸った直後は休む、息継ぎの速い魚が群れを引っぱる、という簡単なルールを入れたモデルで再現できた。このモデルは、ホタルの光がそろう研究をもとにしている。そろえる理由としては、水面で狙う天敵から身を守るためという仮説が有力だが、確かめられていない。ナマズなどでも、群れで息継ぎが増えるが、そろい方は種や条件でちがう。野外の群れや大人については、ほとんど分かっていない。 ■目次 1――はじめに 2――稚魚の息継ぎを見る 1｜アラパイマの空気呼吸 2｜1匹のとき 3｜群れのとき 3――そろう仕組み 1｜「息を吸いたい気持ち」がたまるモデル 2｜他の魚につられる、吸ったあとは休む 3｜息の速い魚が引っぱる 4――なぜそろえるのか、ほかの魚は 1｜天敵から身を守るための行動か 2｜ほかの魚の場合 3｜大人はそろえるのか 5――おわりに（私見）アラパイマは、南米のアマゾン川流域にすむ巨大な淡水魚である。体長は3メートルを超え、体重は250キログラム超になることもある。世界でも最大級の淡水魚のひとつだ。この魚には、ほかの魚と大きくちがう点がある。空気呼吸（エラではなく、水面で空気を吸って酸素を取ること）をしないと、生きられないのだ。エラはある。しかし、それだけでは酸素が足りない。そのため、体の中にある浮き袋（空気をためる袋）を、肺のように使っている。 アラパイマは、ときどき水面に出て、空気を飲みこまなければならない。ところが、水面に出るのは危険でもある。上空からは、鳥などの天敵に見つかりやすい。体の小さい稚魚（生まれて間もない魚）にとっては、なお",
-    "sourceName": "ニッセイ基礎研（金融・為替）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-28T05:59:48.000Z",
-    "category": "insurance",
-    "keywords": [
-      "みんなで息をする魚－アラ",
-      "魚－アラパイマの稚魚が息",
-      "稚魚が息継ぎをそろえるし",
-      "ろえるしくみ"
-    ],
-    "bannerClass": "from-blue-950 to-indigo-950",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87814?site=nli"
-  },
-  {
-    "id": "rss-insurance-b0a2f24fbb26bd",
-    "title": "なぜ韓国の大学生たちは再び街頭に立ったのか－若者世代の公正性への要求と韓国社会の未来",
-    "summary": "■要旨 韓国では、2026年12月の大法院長（最高裁判所長官）に対する弾劾訴追案の可決を契機に、大学生による時局宣言が相次いでいる。 本稿では、今回の大学生たちの動きを、単なる政治的対立や若年層の保守化としてではなく、公正性への要求や社会経済的な不安、社会制度に対する信頼という観点から考察する。 韓国の若者世代は、激しい受験・就職競争、労働市場の二重構造、高い住居費などに直面しており、個人の努力による社会経済的地位の向上に不安を抱えている。 こうした状況を踏まえ、日韓両国の若年層を取り巻く雇用環境や政治参加のあり方の違いについても考察する。 少子高齢化が急速に進む韓国において、若者世代の社会的信頼は、経済成長や社会保障制度の持続可能性を支える重要な社会関係資本である。 韓国の政界や上の世代には、若者の将来に直結する政策課題に取り組むとともに、公正性や責任、原則の遵守を自ら実践する姿勢が求められる。 ■目次 はじめに ■ 大法院長の弾劾訴追と司法の独立を求める大学生たち ■ 若者世代の公正性への要求とその背景にある社会経済的な不安 ■ 若者世代の社会的信頼は韓国社会の持続可能性を左右する社会関係資本韓国の大学生たちが再び街頭に立っている。国会における趙喜大（チョ・ヒデ）大法院長（最高裁判所長官）に対する弾劾訴追案1の可決を受け、大学では時局宣言2が相次いでいる。12月23日には、全国32大学の総学生会が「民主主義とはそういうものではありません」と題する共同時局宣言を発表した。直接のきっかけとなったのは、司法府の独立や三権分立といった民主主義の基本原則が損なわれかねないという懸念である。 しかし、今回の動きを単なる政治的対立や若年層のイデオロギーの変化という観点からのみ捉えることは十分ではない。韓国の若者世代を取り巻く社会経済的環境や公正",
-    "sourceName": "ニッセイ基礎研（保険）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-28T05:01:41.000Z",
-    "category": "insurance",
-    "keywords": [
-      "なぜ韓国の大学生たちは再",
-      "たちは再び街頭に立ったの",
-      "立ったのか－若者世代の公",
-      "世代の公正性への要求と韓",
-      "要求と韓国社会の未来"
-    ],
-    "bannerClass": "from-teal-950 to-emerald-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87815?site=nli"
-  },
-  {
-    "id": "rss-insurance-b0a2f24fbb26bd",
-    "title": "なぜ韓国の大学生たちは再び街頭に立ったのか－若者世代の公正性への要求と韓国社会の未来",
-    "summary": "■要旨 韓国では、2026年12月の大法院長（最高裁判所長官）に対する弾劾訴追案の可決を契機に、大学生による時局宣言が相次いでいる。 本稿では、今回の大学生たちの動きを、単なる政治的対立や若年層の保守化としてではなく、公正性への要求や社会経済的な不安、社会制度に対する信頼という観点から考察する。 韓国の若者世代は、激しい受験・就職競争、労働市場の二重構造、高い住居費などに直面しており、個人の努力による社会経済的地位の向上に不安を抱えている。 こうした状況を踏まえ、日韓両国の若年層を取り巻く雇用環境や政治参加のあり方の違いについても考察する。 少子高齢化が急速に進む韓国において、若者世代の社会的信頼は、経済成長や社会保障制度の持続可能性を支える重要な社会関係資本である。 韓国の政界や上の世代には、若者の将来に直結する政策課題に取り組むとともに、公正性や責任、原則の遵守を自ら実践する姿勢が求められる。 ■目次 はじめに ■ 大法院長の弾劾訴追と司法の独立を求める大学生たち ■ 若者世代の公正性への要求とその背景にある社会経済的な不安 ■ 若者世代の社会的信頼は韓国社会の持続可能性を左右する社会関係資本韓国の大学生たちが再び街頭に立っている。国会における趙喜大（チョ・ヒデ）大法院長（最高裁判所長官）に対する弾劾訴追案1の可決を受け、大学では時局宣言2が相次いでいる。12月23日には、全国32大学の総学生会が「民主主義とはそういうものではありません」と題する共同時局宣言を発表した。直接のきっかけとなったのは、司法府の独立や三権分立といった民主主義の基本原則が損なわれかねないという懸念である。 しかし、今回の動きを単なる政治的対立や若年層のイデオロギーの変化という観点からのみ捉えることは十分ではない。韓国の若者世代を取り巻く社会経済的環境や公正",
-    "sourceName": "ニッセイ基礎研（年金）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-28T05:01:41.000Z",
-    "category": "insurance",
-    "keywords": [
-      "なぜ韓国の大学生たちは再",
-      "たちは再び街頭に立ったの",
-      "立ったのか－若者世代の公",
-      "世代の公正性への要求と韓",
-      "要求と韓国社会の未来"
-    ],
-    "bannerClass": "from-cyan-950 to-teal-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87815?site=nli"
-  },
-  {
-    "id": "rss-insurance-b0a2f24fbb26bd",
-    "title": "なぜ韓国の大学生たちは再び街頭に立ったのか－若者世代の公正性への要求と韓国社会の未来",
-    "summary": "■要旨 韓国では、2026年12月の大法院長（最高裁判所長官）に対する弾劾訴追案の可決を契機に、大学生による時局宣言が相次いでいる。 本稿では、今回の大学生たちの動きを、単なる政治的対立や若年層の保守化としてではなく、公正性への要求や社会経済的な不安、社会制度に対する信頼という観点から考察する。 韓国の若者世代は、激しい受験・就職競争、労働市場の二重構造、高い住居費などに直面しており、個人の努力による社会経済的地位の向上に不安を抱えている。 こうした状況を踏まえ、日韓両国の若年層を取り巻く雇用環境や政治参加のあり方の違いについても考察する。 少子高齢化が急速に進む韓国において、若者世代の社会的信頼は、経済成長や社会保障制度の持続可能性を支える重要な社会関係資本である。 韓国の政界や上の世代には、若者の将来に直結する政策課題に取り組むとともに、公正性や責任、原則の遵守を自ら実践する姿勢が求められる。 ■目次 はじめに ■ 大法院長の弾劾訴追と司法の独立を求める大学生たち ■ 若者世代の公正性への要求とその背景にある社会経済的な不安 ■ 若者世代の社会的信頼は韓国社会の持続可能性を左右する社会関係資本韓国の大学生たちが再び街頭に立っている。国会における趙喜大（チョ・ヒデ）大法院長（最高裁判所長官）に対する弾劾訴追案1の可決を受け、大学では時局宣言2が相次いでいる。12月23日には、全国32大学の総学生会が「民主主義とはそういうものではありません」と題する共同時局宣言を発表した。直接のきっかけとなったのは、司法府の独立や三権分立といった民主主義の基本原則が損なわれかねないという懸念である。 しかし、今回の動きを単なる政治的対立や若年層のイデオロギーの変化という観点からのみ捉えることは十分ではない。韓国の若者世代を取り巻く社会経済的環境や公正",
-    "sourceName": "ニッセイ基礎研（社会保障）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-28T05:01:41.000Z",
-    "category": "insurance",
-    "keywords": [
-      "なぜ韓国の大学生たちは再",
-      "たちは再び街頭に立ったの",
-      "立ったのか－若者世代の公",
-      "世代の公正性への要求と韓",
-      "要求と韓国社会の未来"
-    ],
-    "bannerClass": "from-emerald-950 to-green-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87815?site=nli"
-  },
-  {
-    "id": "rss-insurance-b0a2f24fbb26bd",
-    "title": "なぜ韓国の大学生たちは再び街頭に立ったのか－若者世代の公正性への要求と韓国社会の未来",
-    "summary": "■要旨 韓国では、2026年12月の大法院長（最高裁判所長官）に対する弾劾訴追案の可決を契機に、大学生による時局宣言が相次いでいる。 本稿では、今回の大学生たちの動きを、単なる政治的対立や若年層の保守化としてではなく、公正性への要求や社会経済的な不安、社会制度に対する信頼という観点から考察する。 韓国の若者世代は、激しい受験・就職競争、労働市場の二重構造、高い住居費などに直面しており、個人の努力による社会経済的地位の向上に不安を抱えている。 こうした状況を踏まえ、日韓両国の若年層を取り巻く雇用環境や政治参加のあり方の違いについても考察する。 少子高齢化が急速に進む韓国において、若者世代の社会的信頼は、経済成長や社会保障制度の持続可能性を支える重要な社会関係資本である。 韓国の政界や上の世代には、若者の将来に直結する政策課題に取り組むとともに、公正性や責任、原則の遵守を自ら実践する姿勢が求められる。 ■目次 はじめに ■ 大法院長の弾劾訴追と司法の独立を求める大学生たち ■ 若者世代の公正性への要求とその背景にある社会経済的な不安 ■ 若者世代の社会的信頼は韓国社会の持続可能性を左右する社会関係資本韓国の大学生たちが再び街頭に立っている。国会における趙喜大（チョ・ヒデ）大法院長（最高裁判所長官）に対する弾劾訴追案1の可決を受け、大学では時局宣言2が相次いでいる。12月23日には、全国32大学の総学生会が「民主主義とはそういうものではありません」と題する共同時局宣言を発表した。直接のきっかけとなったのは、司法府の独立や三権分立といった民主主義の基本原則が損なわれかねないという懸念である。 しかし、今回の動きを単なる政治的対立や若年層のイデオロギーの変化という観点からのみ捉えることは十分ではない。韓国の若者世代を取り巻く社会経済的環境や公正",
-    "sourceName": "ニッセイ基礎研（金融・為替）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-28T05:01:41.000Z",
-    "category": "insurance",
-    "keywords": [
-      "なぜ韓国の大学生たちは再",
-      "たちは再び街頭に立ったの",
-      "立ったのか－若者世代の公",
-      "世代の公正性への要求と韓",
-      "要求と韓国社会の未来"
-    ],
-    "bannerClass": "from-blue-950 to-indigo-950",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87815?site=nli"
-  },
-  {
-    "id": "rss-insurance-f4bab9ab7a7116",
-    "title": "インフレが変える社会の金銭感覚～薄れる１万円札の重み",
-    "summary": "■要旨 近年の物価上昇によって現金の価値が低下しており、1万円札の購買力はこの5年間で1500円余りも目減りした。斯様な現金の価値低下に対する認識は家計の間でも広がってきているとみられ、1万円札の流通高は大きく減少している。今後、年率2％の物価上昇が定着すれば、35年後には1万円札の実質的な価値は現時点から半減する。 また、インフレの影響は社会の金銭感覚にも及ぶ。特定の金額を用いた言葉が、象徴的な意味合いを持って社会に浸透しているケースとして、「1000万円プレーヤー」や「億ション」、「ワンコインランチ」などがある。長期にわたる低インフレによって、これらの言葉が持つ社会的なイメージも固定化してきた。しかし、インフレが続くなかでは、こうしたイメージと経済的な実態との乖離が次第に拡大し、やがてはその言葉の持つ意味合いが変化したり、実態に即した新たな表現に置き換わっていったりする可能性が高い。 ■目次 ・物価の上昇＝現金価値の低下 ・価値の目減りを背景に１万円札の流通高は急減 ・１万円の価値は今後35年で半減か ・インフレで金銭感覚が変わる2022年以降、物価上昇率が高止まりしている。政府によるガソリン補助金などによって物価が人為的に押し下げられているにもかかわらず、直近11月の消費者物価指数（生鮮食品を除く総合）の上昇率は前年比2.6％に達した。さらに、実際の支出を伴わない持家の帰属家賃を除いた、より生活実感に近い総合指数では、同2.9％と一段と高い伸びを示している。 こうした状況は、日々の生活においては「モノやサービスの価格が上がった」と認識されがちだが、裏を返せば、「円の購買力（すなわち現金の価値）が低下した」ことを意味する。 価値の目減りを背景に１万円札の流通高は急減 具体的に、国内で流通する紙幣の中で最も額面の大きい1万円札につい",
-    "sourceName": "ニッセイ基礎研（保険）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-28T02:02:07.000Z",
-    "category": "insurance",
-    "keywords": [
-      "インフレが変える社会の金",
-      "社会の金銭感覚～薄れる１",
-      "薄れる１万円札の重み",
-      "重み"
-    ],
-    "bannerClass": "from-teal-950 to-emerald-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87813?site=nli"
-  },
-  {
-    "id": "rss-insurance-f4bab9ab7a7116",
-    "title": "インフレが変える社会の金銭感覚～薄れる１万円札の重み",
-    "summary": "■要旨 近年の物価上昇によって現金の価値が低下しており、1万円札の購買力はこの5年間で1500円余りも目減りした。斯様な現金の価値低下に対する認識は家計の間でも広がってきているとみられ、1万円札の流通高は大きく減少している。今後、年率2％の物価上昇が定着すれば、35年後には1万円札の実質的な価値は現時点から半減する。 また、インフレの影響は社会の金銭感覚にも及ぶ。特定の金額を用いた言葉が、象徴的な意味合いを持って社会に浸透しているケースとして、「1000万円プレーヤー」や「億ション」、「ワンコインランチ」などがある。長期にわたる低インフレによって、これらの言葉が持つ社会的なイメージも固定化してきた。しかし、インフレが続くなかでは、こうしたイメージと経済的な実態との乖離が次第に拡大し、やがてはその言葉の持つ意味合いが変化したり、実態に即した新たな表現に置き換わっていったりする可能性が高い。 ■目次 ・物価の上昇＝現金価値の低下 ・価値の目減りを背景に１万円札の流通高は急減 ・１万円の価値は今後35年で半減か ・インフレで金銭感覚が変わる2022年以降、物価上昇率が高止まりしている。政府によるガソリン補助金などによって物価が人為的に押し下げられているにもかかわらず、直近11月の消費者物価指数（生鮮食品を除く総合）の上昇率は前年比2.6％に達した。さらに、実際の支出を伴わない持家の帰属家賃を除いた、より生活実感に近い総合指数では、同2.9％と一段と高い伸びを示している。 こうした状況は、日々の生活においては「モノやサービスの価格が上がった」と認識されがちだが、裏を返せば、「円の購買力（すなわち現金の価値）が低下した」ことを意味する。 価値の目減りを背景に１万円札の流通高は急減 具体的に、国内で流通する紙幣の中で最も額面の大きい1万円札につい",
-    "sourceName": "ニッセイ基礎研（年金）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-28T02:02:07.000Z",
-    "category": "insurance",
-    "keywords": [
-      "インフレが変える社会の金",
-      "社会の金銭感覚～薄れる１",
-      "薄れる１万円札の重み",
-      "重み"
-    ],
-    "bannerClass": "from-cyan-950 to-teal-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87813?site=nli"
-  },
-  {
-    "id": "rss-insurance-f4bab9ab7a7116",
-    "title": "インフレが変える社会の金銭感覚～薄れる１万円札の重み",
-    "summary": "■要旨 近年の物価上昇によって現金の価値が低下しており、1万円札の購買力はこの5年間で1500円余りも目減りした。斯様な現金の価値低下に対する認識は家計の間でも広がってきているとみられ、1万円札の流通高は大きく減少している。今後、年率2％の物価上昇が定着すれば、35年後には1万円札の実質的な価値は現時点から半減する。 また、インフレの影響は社会の金銭感覚にも及ぶ。特定の金額を用いた言葉が、象徴的な意味合いを持って社会に浸透しているケースとして、「1000万円プレーヤー」や「億ション」、「ワンコインランチ」などがある。長期にわたる低インフレによって、これらの言葉が持つ社会的なイメージも固定化してきた。しかし、インフレが続くなかでは、こうしたイメージと経済的な実態との乖離が次第に拡大し、やがてはその言葉の持つ意味合いが変化したり、実態に即した新たな表現に置き換わっていったりする可能性が高い。 ■目次 ・物価の上昇＝現金価値の低下 ・価値の目減りを背景に１万円札の流通高は急減 ・１万円の価値は今後35年で半減か ・インフレで金銭感覚が変わる2022年以降、物価上昇率が高止まりしている。政府によるガソリン補助金などによって物価が人為的に押し下げられているにもかかわらず、直近11月の消費者物価指数（生鮮食品を除く総合）の上昇率は前年比2.6％に達した。さらに、実際の支出を伴わない持家の帰属家賃を除いた、より生活実感に近い総合指数では、同2.9％と一段と高い伸びを示している。 こうした状況は、日々の生活においては「モノやサービスの価格が上がった」と認識されがちだが、裏を返せば、「円の購買力（すなわち現金の価値）が低下した」ことを意味する。 価値の目減りを背景に１万円札の流通高は急減 具体的に、国内で流通する紙幣の中で最も額面の大きい1万円札につい",
-    "sourceName": "ニッセイ基礎研（社会保障）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-28T02:02:07.000Z",
-    "category": "insurance",
-    "keywords": [
-      "インフレが変える社会の金",
-      "社会の金銭感覚～薄れる１",
-      "薄れる１万円札の重み",
-      "重み"
-    ],
-    "bannerClass": "from-emerald-950 to-green-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87813?site=nli"
-  },
-  {
-    "id": "rss-insurance-f4bab9ab7a7116",
-    "title": "インフレが変える社会の金銭感覚～薄れる１万円札の重み",
-    "summary": "■要旨 近年の物価上昇によって現金の価値が低下しており、1万円札の購買力はこの5年間で1500円余りも目減りした。斯様な現金の価値低下に対する認識は家計の間でも広がってきているとみられ、1万円札の流通高は大きく減少している。今後、年率2％の物価上昇が定着すれば、35年後には1万円札の実質的な価値は現時点から半減する。 また、インフレの影響は社会の金銭感覚にも及ぶ。特定の金額を用いた言葉が、象徴的な意味合いを持って社会に浸透しているケースとして、「1000万円プレーヤー」や「億ション」、「ワンコインランチ」などがある。長期にわたる低インフレによって、これらの言葉が持つ社会的なイメージも固定化してきた。しかし、インフレが続くなかでは、こうしたイメージと経済的な実態との乖離が次第に拡大し、やがてはその言葉の持つ意味合いが変化したり、実態に即した新たな表現に置き換わっていったりする可能性が高い。 ■目次 ・物価の上昇＝現金価値の低下 ・価値の目減りを背景に１万円札の流通高は急減 ・１万円の価値は今後35年で半減か ・インフレで金銭感覚が変わる2022年以降、物価上昇率が高止まりしている。政府によるガソリン補助金などによって物価が人為的に押し下げられているにもかかわらず、直近11月の消費者物価指数（生鮮食品を除く総合）の上昇率は前年比2.6％に達した。さらに、実際の支出を伴わない持家の帰属家賃を除いた、より生活実感に近い総合指数では、同2.9％と一段と高い伸びを示している。 こうした状況は、日々の生活においては「モノやサービスの価格が上がった」と認識されがちだが、裏を返せば、「円の購買力（すなわち現金の価値）が低下した」ことを意味する。 価値の目減りを背景に１万円札の流通高は急減 具体的に、国内で流通する紙幣の中で最も額面の大きい1万円札につい",
-    "sourceName": "ニッセイ基礎研（金融・為替）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-28T02:02:07.000Z",
-    "category": "insurance",
-    "keywords": [
-      "インフレが変える社会の金",
-      "社会の金銭感覚～薄れる１",
-      "薄れる１万円札の重み",
-      "重み"
-    ],
-    "bannerClass": "from-blue-950 to-indigo-950",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87813?site=nli"
-  },
-  {
-    "id": "rss-insurance-242f3e71eadd79",
-    "title": "鉱工業生産26年11月－10-12月期は5四半期ぶりの減産へ",
-    "summary": "■要旨 26年11月の鉱工業生産指数は前月比0.2％と2ヵ月ぶりに上昇したが、2ヵ月連続で事前の市場予想を大きく下回った。生産用機械、輸送機械（除く自動車）が増産となる一方、電気・情報通信機械、電子部品・デバイスが減産となった。 製造工業生産予測指数は12月が前月比2.4％、27年1月が同13.6％となった。ただし、1月は季節調整後の生産指数が大きく振れる傾向があるため、大幅増産計画を生産の基調的な強さを示すものと捉えることはできない。 26年11月の生産指数を12月の予測指数で先延ばしすると、26年10-12月期の生産は前期比0.0％となるが、実際の生産が計画を下回る傾向があることを踏まえると、10-12月期は5四半期ぶりの減産となることが見込まれる。中東情勢の影響を受けながらも底堅く推移してきた鉱工業生産は、ここにきて下振れリスクが高まっている。 ■目次 １．11月の生産は上昇したが、2ヵ月連続で事前予想を下回る ２．10-12月期は5四半期ぶりの減産へ経済産業省が12月28日に公表した鉱工業指数によると、26年11月の鉱工業生産指数は前月比0.2％（10月：同▲1.4％）と2ヵ月ぶりに上昇したが、事前の市場予想（QUICK集計：前月比1.2％、当社予想は同1.6％）を下回る結果となった。10月（事前予想：前月比2.3％→速報：同▲1.6％）に続き、事前の市場予想を明確に下回った。出荷指数は前月比▲1.3％と3ヵ月ぶりの低下、在庫指数は前月比2.4％と2ヵ月ぶりの上昇となった。11月の生産を業種別に見ると、電気・情報通信機械が前月比▲5.8％と大きく落ち込み、世界的なAI関連需要の拡大を背景に堅調に推移している電子部品・デバイスが同▲2.1％の低下となった。一方、半導体製造装置などの生産用機械が前月比4.1％の上昇となったことに加",
-    "sourceName": "ニッセイ基礎研（保険）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-28T01:21:16.000Z",
-    "category": "insurance",
-    "keywords": [
-      "鉱工業生産26年11月－",
-      "11月－10-12月期は",
-      "2月期は5四半期ぶりの減",
-      "ぶりの減産へ"
-    ],
-    "bannerClass": "from-teal-950 to-emerald-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87812?site=nli"
-  },
-  {
-    "id": "rss-insurance-242f3e71eadd79",
-    "title": "鉱工業生産26年11月－10-12月期は5四半期ぶりの減産へ",
-    "summary": "■要旨 26年11月の鉱工業生産指数は前月比0.2％と2ヵ月ぶりに上昇したが、2ヵ月連続で事前の市場予想を大きく下回った。生産用機械、輸送機械（除く自動車）が増産となる一方、電気・情報通信機械、電子部品・デバイスが減産となった。 製造工業生産予測指数は12月が前月比2.4％、27年1月が同13.6％となった。ただし、1月は季節調整後の生産指数が大きく振れる傾向があるため、大幅増産計画を生産の基調的な強さを示すものと捉えることはできない。 26年11月の生産指数を12月の予測指数で先延ばしすると、26年10-12月期の生産は前期比0.0％となるが、実際の生産が計画を下回る傾向があることを踏まえると、10-12月期は5四半期ぶりの減産となることが見込まれる。中東情勢の影響を受けながらも底堅く推移してきた鉱工業生産は、ここにきて下振れリスクが高まっている。 ■目次 １．11月の生産は上昇したが、2ヵ月連続で事前予想を下回る ２．10-12月期は5四半期ぶりの減産へ経済産業省が12月28日に公表した鉱工業指数によると、26年11月の鉱工業生産指数は前月比0.2％（10月：同▲1.4％）と2ヵ月ぶりに上昇したが、事前の市場予想（QUICK集計：前月比1.2％、当社予想は同1.6％）を下回る結果となった。10月（事前予想：前月比2.3％→速報：同▲1.6％）に続き、事前の市場予想を明確に下回った。出荷指数は前月比▲1.3％と3ヵ月ぶりの低下、在庫指数は前月比2.4％と2ヵ月ぶりの上昇となった。11月の生産を業種別に見ると、電気・情報通信機械が前月比▲5.8％と大きく落ち込み、世界的なAI関連需要の拡大を背景に堅調に推移している電子部品・デバイスが同▲2.1％の低下となった。一方、半導体製造装置などの生産用機械が前月比4.1％の上昇となったことに加",
-    "sourceName": "ニッセイ基礎研（年金）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-28T01:21:16.000Z",
-    "category": "insurance",
-    "keywords": [
-      "鉱工業生産26年11月－",
-      "11月－10-12月期は",
-      "2月期は5四半期ぶりの減",
-      "ぶりの減産へ"
-    ],
-    "bannerClass": "from-cyan-950 to-teal-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87812?site=nli"
-  },
-  {
-    "id": "rss-insurance-242f3e71eadd79",
-    "title": "鉱工業生産26年11月－10-12月期は5四半期ぶりの減産へ",
-    "summary": "■要旨 26年11月の鉱工業生産指数は前月比0.2％と2ヵ月ぶりに上昇したが、2ヵ月連続で事前の市場予想を大きく下回った。生産用機械、輸送機械（除く自動車）が増産となる一方、電気・情報通信機械、電子部品・デバイスが減産となった。 製造工業生産予測指数は12月が前月比2.4％、27年1月が同13.6％となった。ただし、1月は季節調整後の生産指数が大きく振れる傾向があるため、大幅増産計画を生産の基調的な強さを示すものと捉えることはできない。 26年11月の生産指数を12月の予測指数で先延ばしすると、26年10-12月期の生産は前期比0.0％となるが、実際の生産が計画を下回る傾向があることを踏まえると、10-12月期は5四半期ぶりの減産となることが見込まれる。中東情勢の影響を受けながらも底堅く推移してきた鉱工業生産は、ここにきて下振れリスクが高まっている。 ■目次 １．11月の生産は上昇したが、2ヵ月連続で事前予想を下回る ２．10-12月期は5四半期ぶりの減産へ経済産業省が12月28日に公表した鉱工業指数によると、26年11月の鉱工業生産指数は前月比0.2％（10月：同▲1.4％）と2ヵ月ぶりに上昇したが、事前の市場予想（QUICK集計：前月比1.2％、当社予想は同1.6％）を下回る結果となった。10月（事前予想：前月比2.3％→速報：同▲1.6％）に続き、事前の市場予想を明確に下回った。出荷指数は前月比▲1.3％と3ヵ月ぶりの低下、在庫指数は前月比2.4％と2ヵ月ぶりの上昇となった。11月の生産を業種別に見ると、電気・情報通信機械が前月比▲5.8％と大きく落ち込み、世界的なAI関連需要の拡大を背景に堅調に推移している電子部品・デバイスが同▲2.1％の低下となった。一方、半導体製造装置などの生産用機械が前月比4.1％の上昇となったことに加",
-    "sourceName": "ニッセイ基礎研（社会保障）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-28T01:21:16.000Z",
-    "category": "insurance",
-    "keywords": [
-      "鉱工業生産26年11月－",
-      "11月－10-12月期は",
-      "2月期は5四半期ぶりの減",
-      "ぶりの減産へ"
-    ],
-    "bannerClass": "from-emerald-950 to-green-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87812?site=nli"
-  },
-  {
-    "id": "rss-insurance-242f3e71eadd79",
-    "title": "鉱工業生産26年11月－10-12月期は5四半期ぶりの減産へ",
-    "summary": "■要旨 26年11月の鉱工業生産指数は前月比0.2％と2ヵ月ぶりに上昇したが、2ヵ月連続で事前の市場予想を大きく下回った。生産用機械、輸送機械（除く自動車）が増産となる一方、電気・情報通信機械、電子部品・デバイスが減産となった。 製造工業生産予測指数は12月が前月比2.4％、27年1月が同13.6％となった。ただし、1月は季節調整後の生産指数が大きく振れる傾向があるため、大幅増産計画を生産の基調的な強さを示すものと捉えることはできない。 26年11月の生産指数を12月の予測指数で先延ばしすると、26年10-12月期の生産は前期比0.0％となるが、実際の生産が計画を下回る傾向があることを踏まえると、10-12月期は5四半期ぶりの減産となることが見込まれる。中東情勢の影響を受けながらも底堅く推移してきた鉱工業生産は、ここにきて下振れリスクが高まっている。 ■目次 １．11月の生産は上昇したが、2ヵ月連続で事前予想を下回る ２．10-12月期は5四半期ぶりの減産へ経済産業省が12月28日に公表した鉱工業指数によると、26年11月の鉱工業生産指数は前月比0.2％（10月：同▲1.4％）と2ヵ月ぶりに上昇したが、事前の市場予想（QUICK集計：前月比1.2％、当社予想は同1.6％）を下回る結果となった。10月（事前予想：前月比2.3％→速報：同▲1.6％）に続き、事前の市場予想を明確に下回った。出荷指数は前月比▲1.3％と3ヵ月ぶりの低下、在庫指数は前月比2.4％と2ヵ月ぶりの上昇となった。11月の生産を業種別に見ると、電気・情報通信機械が前月比▲5.8％と大きく落ち込み、世界的なAI関連需要の拡大を背景に堅調に推移している電子部品・デバイスが同▲2.1％の低下となった。一方、半導体製造装置などの生産用機械が前月比4.1％の上昇となったことに加",
-    "sourceName": "ニッセイ基礎研（金融・為替）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-28T01:21:16.000Z",
-    "category": "insurance",
-    "keywords": [
-      "鉱工業生産26年11月－",
-      "11月－10-12月期は",
-      "2月期は5四半期ぶりの減",
-      "ぶりの減産へ"
-    ],
-    "bannerClass": "from-blue-950 to-indigo-950",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87812?site=nli"
-  },
-  {
     "id": "rss-housing-7bd04e6ed2ce63",
     "title": "九大跡地事業、福岡市初の国家戦略民間都市再生事業に認定=大和ハウスなど参画",
     "summary": "国土交通省都市局まちづくり推進課は2日、...",
@@ -2525,184 +2282,6 @@
     "sortBoost": 18
   },
   {
-    "id": "rss-insurance-7605e74f8b30f3",
-    "title": "予算政府案のポイント－歳出は大幅に増加したが、税収も大幅に上振れ国債発行は抑制",
-    "summary": "■要旨 政府は予算案を閣議決定した。一般会計の歳出は、2027年度当初予算と2026年度補正予算を合わせて168.9兆円となり、ＧＤＰ比で見ても23.1％と、前年度の20.0％から大幅に増加。 一方で国債発行額は当初の目標どおり40兆円以下に抑えられ、ＧＤＰ比でも過去と比べ抑制的。法人税・所得税を中心に、税収が大幅に上振れ100兆円に迫る額となったことが要因。 日本成長戦略実行計画も同日に閣議決定され、複数年度予算の姿もある程度は判明してきた。ただし、巨額の予算を投じる危機管理投資・成長投資が今後、潜在成長率の押上げにどの程度寄与するかの説明は結局なされず、引き続き中長期で見た財政の持続可能性には懸念が残る。 ■目次 １．歳出は大幅に増加したが、税収も大幅に上振れたことで新規国債発行は抑制 ２．当初予算のフレーム ３．補正予算のフレーム ４．日本版ＤＯＧＥの取組 ５．複数年度予算、危機管理投資・成長投資政府は2026年12月25日に2027年度当初予算案と2026年度第２次補正予算案を閣議決定した。一般会計の歳出は、当初予算が151.7兆円、補正予算が14.1兆円となり、１次補正の3.1兆円も合わせると168.9兆円となった（図１）。2026年度当初と2025年度補正を合わせた140.6兆円と比べ、＋28.3兆円の大幅な増加である。 予算の名目額は、物価上昇局面では毎年増加して当然であるものの、ＧＤＰ比で見ても当初と前年度補正で23.1％と、コロナ禍の2023年度23.5％に近づく高い水準となった（図２）。前年度の20.0％と比べても大きく上昇している。一方、新規国債の発行額は39.5兆円と、事前に目安として示されていた40兆円程度を下回った。2026年度１次補正の国債発行額と合わせると42.6兆円となるが、ＧＤＰ比で見ると5.8％で",
-    "sourceName": "ニッセイ基礎研（保険）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-25T08:42:24.000Z",
-    "category": "insurance",
-    "keywords": [
-      "予算政府案のポイント－歳出は大幅に増加したが",
-      "税収も大幅に上振れ国債発行は抑制"
-    ],
-    "bannerClass": "from-teal-950 to-emerald-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87811?site=nli"
-  },
-  {
-    "id": "rss-insurance-7605e74f8b30f3",
-    "title": "予算政府案のポイント－歳出は大幅に増加したが、税収も大幅に上振れ国債発行は抑制",
-    "summary": "■要旨 政府は予算案を閣議決定した。一般会計の歳出は、2027年度当初予算と2026年度補正予算を合わせて168.9兆円となり、ＧＤＰ比で見ても23.1％と、前年度の20.0％から大幅に増加。 一方で国債発行額は当初の目標どおり40兆円以下に抑えられ、ＧＤＰ比でも過去と比べ抑制的。法人税・所得税を中心に、税収が大幅に上振れ100兆円に迫る額となったことが要因。 日本成長戦略実行計画も同日に閣議決定され、複数年度予算の姿もある程度は判明してきた。ただし、巨額の予算を投じる危機管理投資・成長投資が今後、潜在成長率の押上げにどの程度寄与するかの説明は結局なされず、引き続き中長期で見た財政の持続可能性には懸念が残る。 ■目次 １．歳出は大幅に増加したが、税収も大幅に上振れたことで新規国債発行は抑制 ２．当初予算のフレーム ３．補正予算のフレーム ４．日本版ＤＯＧＥの取組 ５．複数年度予算、危機管理投資・成長投資政府は2026年12月25日に2027年度当初予算案と2026年度第２次補正予算案を閣議決定した。一般会計の歳出は、当初予算が151.7兆円、補正予算が14.1兆円となり、１次補正の3.1兆円も合わせると168.9兆円となった（図１）。2026年度当初と2025年度補正を合わせた140.6兆円と比べ、＋28.3兆円の大幅な増加である。 予算の名目額は、物価上昇局面では毎年増加して当然であるものの、ＧＤＰ比で見ても当初と前年度補正で23.1％と、コロナ禍の2023年度23.5％に近づく高い水準となった（図２）。前年度の20.0％と比べても大きく上昇している。一方、新規国債の発行額は39.5兆円と、事前に目安として示されていた40兆円程度を下回った。2026年度１次補正の国債発行額と合わせると42.6兆円となるが、ＧＤＰ比で見ると5.8％で",
-    "sourceName": "ニッセイ基礎研（年金）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-25T08:42:24.000Z",
-    "category": "insurance",
-    "keywords": [
-      "予算政府案のポイント－歳出は大幅に増加したが",
-      "税収も大幅に上振れ国債発行は抑制"
-    ],
-    "bannerClass": "from-cyan-950 to-teal-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87811?site=nli"
-  },
-  {
-    "id": "rss-insurance-7605e74f8b30f3",
-    "title": "予算政府案のポイント－歳出は大幅に増加したが、税収も大幅に上振れ国債発行は抑制",
-    "summary": "■要旨 政府は予算案を閣議決定した。一般会計の歳出は、2027年度当初予算と2026年度補正予算を合わせて168.9兆円となり、ＧＤＰ比で見ても23.1％と、前年度の20.0％から大幅に増加。 一方で国債発行額は当初の目標どおり40兆円以下に抑えられ、ＧＤＰ比でも過去と比べ抑制的。法人税・所得税を中心に、税収が大幅に上振れ100兆円に迫る額となったことが要因。 日本成長戦略実行計画も同日に閣議決定され、複数年度予算の姿もある程度は判明してきた。ただし、巨額の予算を投じる危機管理投資・成長投資が今後、潜在成長率の押上げにどの程度寄与するかの説明は結局なされず、引き続き中長期で見た財政の持続可能性には懸念が残る。 ■目次 １．歳出は大幅に増加したが、税収も大幅に上振れたことで新規国債発行は抑制 ２．当初予算のフレーム ３．補正予算のフレーム ４．日本版ＤＯＧＥの取組 ５．複数年度予算、危機管理投資・成長投資政府は2026年12月25日に2027年度当初予算案と2026年度第２次補正予算案を閣議決定した。一般会計の歳出は、当初予算が151.7兆円、補正予算が14.1兆円となり、１次補正の3.1兆円も合わせると168.9兆円となった（図１）。2026年度当初と2025年度補正を合わせた140.6兆円と比べ、＋28.3兆円の大幅な増加である。 予算の名目額は、物価上昇局面では毎年増加して当然であるものの、ＧＤＰ比で見ても当初と前年度補正で23.1％と、コロナ禍の2023年度23.5％に近づく高い水準となった（図２）。前年度の20.0％と比べても大きく上昇している。一方、新規国債の発行額は39.5兆円と、事前に目安として示されていた40兆円程度を下回った。2026年度１次補正の国債発行額と合わせると42.6兆円となるが、ＧＤＰ比で見ると5.8％で",
-    "sourceName": "ニッセイ基礎研（社会保障）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-25T08:42:24.000Z",
-    "category": "insurance",
-    "keywords": [
-      "予算政府案のポイント－歳出は大幅に増加したが",
-      "税収も大幅に上振れ国債発行は抑制"
-    ],
-    "bannerClass": "from-emerald-950 to-green-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87811?site=nli"
-  },
-  {
-    "id": "rss-insurance-7605e74f8b30f3",
-    "title": "予算政府案のポイント－歳出は大幅に増加したが、税収も大幅に上振れ国債発行は抑制",
-    "summary": "■要旨 政府は予算案を閣議決定した。一般会計の歳出は、2027年度当初予算と2026年度補正予算を合わせて168.9兆円となり、ＧＤＰ比で見ても23.1％と、前年度の20.0％から大幅に増加。 一方で国債発行額は当初の目標どおり40兆円以下に抑えられ、ＧＤＰ比でも過去と比べ抑制的。法人税・所得税を中心に、税収が大幅に上振れ100兆円に迫る額となったことが要因。 日本成長戦略実行計画も同日に閣議決定され、複数年度予算の姿もある程度は判明してきた。ただし、巨額の予算を投じる危機管理投資・成長投資が今後、潜在成長率の押上げにどの程度寄与するかの説明は結局なされず、引き続き中長期で見た財政の持続可能性には懸念が残る。 ■目次 １．歳出は大幅に増加したが、税収も大幅に上振れたことで新規国債発行は抑制 ２．当初予算のフレーム ３．補正予算のフレーム ４．日本版ＤＯＧＥの取組 ５．複数年度予算、危機管理投資・成長投資政府は2026年12月25日に2027年度当初予算案と2026年度第２次補正予算案を閣議決定した。一般会計の歳出は、当初予算が151.7兆円、補正予算が14.1兆円となり、１次補正の3.1兆円も合わせると168.9兆円となった（図１）。2026年度当初と2025年度補正を合わせた140.6兆円と比べ、＋28.3兆円の大幅な増加である。 予算の名目額は、物価上昇局面では毎年増加して当然であるものの、ＧＤＰ比で見ても当初と前年度補正で23.1％と、コロナ禍の2023年度23.5％に近づく高い水準となった（図２）。前年度の20.0％と比べても大きく上昇している。一方、新規国債の発行額は39.5兆円と、事前に目安として示されていた40兆円程度を下回った。2026年度１次補正の国債発行額と合わせると42.6兆円となるが、ＧＤＰ比で見ると5.8％で",
-    "sourceName": "ニッセイ基礎研（金融・為替）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-25T08:42:24.000Z",
-    "category": "insurance",
-    "keywords": [
-      "予算政府案のポイント－歳出は大幅に増加したが",
-      "税収も大幅に上振れ国債発行は抑制"
-    ],
-    "bannerClass": "from-blue-950 to-indigo-950",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87811?site=nli"
-  },
-  {
-    "id": "rss-insurance-fb3df318857c95",
-    "title": "CCTV「新聞1＋1」にみる2026年の中国の世相－放送テーマから振り返る中国の一年",
-    "summary": "■要旨 本稿では、中国中央テレビ（CCTV）の報道番組「新聞1＋1（ニュース1＋1）」で取り上げられた放送テーマをもとに、2026年の中国の世相を振り返った。2024年から26年12月8日までの放送テーマを分類・集計したところ、26年はAIを中心とするハイテク分野への関心の高さが目立った。技術の発展や社会実装に加え、その普及に伴う諸問題への対応や制度整備も焦点となった。国内経済に関しては、内需の停滞を背景に、消費振興や雇用支援、社会保障などに関する政策対応が取り上げられた。対外関係では、貿易摩擦への中国側の対応や、前年とは対照的に米中関係の安定を強調する姿勢がうかがえた。中国共産党の指導下にあるメディアという性質には留意が必要だが、放送テーマからは、中国の経済・社会の動きや党・政府の問題意識、政策対応の方向性を読み取ることができる。中国の今を観察するための一つの窓として、引き続き注目していきたい。 ■目次 1――はじめに 2――概観：放送テーマから振り返る2026年 3――ハイテク：進む社会実装と制度整備 4――国内経済：内需の停滞と政策対応の課題 5――対外関係：貿易摩擦への対応と米中関係の変化 6――おわりに中国の国営放送である中国中央テレビ（CCTV）には、「新聞1＋1（ニュース1＋1）」という報道番組がある。原則として平日の夜に放送される30分程度の番組で、その時々の注目ニュースを取り上げ、専門家へのインタビューなどを交えながら、その背景や問題点、今後の展望などを解説するものである。日本におけるNHKの「クローズアップ現代」のような番組と言えば、想像しやすいかもしれない。もっとも、CCTVは言うまでもなく中国共産党の指導下にあるメディアであり、取り上げられるテーマの選定や報道内容には当局の意向が反映されている。政府発表の政策を",
-    "sourceName": "ニッセイ基礎研（保険）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-25T06:00:50.000Z",
-    "category": "insurance",
-    "keywords": [
-      "CCTV「新聞1＋1」に",
-      "＋1」にみる2026年の",
-      "26年の中国の世相－放送",
-      "相－放送テーマから振り返",
-      "ら振り返る中国の一年"
-    ],
-    "bannerClass": "from-teal-950 to-emerald-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87810?site=nli"
-  },
-  {
-    "id": "rss-insurance-fb3df318857c95",
-    "title": "CCTV「新聞1＋1」にみる2026年の中国の世相－放送テーマから振り返る中国の一年",
-    "summary": "■要旨 本稿では、中国中央テレビ（CCTV）の報道番組「新聞1＋1（ニュース1＋1）」で取り上げられた放送テーマをもとに、2026年の中国の世相を振り返った。2024年から26年12月8日までの放送テーマを分類・集計したところ、26年はAIを中心とするハイテク分野への関心の高さが目立った。技術の発展や社会実装に加え、その普及に伴う諸問題への対応や制度整備も焦点となった。国内経済に関しては、内需の停滞を背景に、消費振興や雇用支援、社会保障などに関する政策対応が取り上げられた。対外関係では、貿易摩擦への中国側の対応や、前年とは対照的に米中関係の安定を強調する姿勢がうかがえた。中国共産党の指導下にあるメディアという性質には留意が必要だが、放送テーマからは、中国の経済・社会の動きや党・政府の問題意識、政策対応の方向性を読み取ることができる。中国の今を観察するための一つの窓として、引き続き注目していきたい。 ■目次 1――はじめに 2――概観：放送テーマから振り返る2026年 3――ハイテク：進む社会実装と制度整備 4――国内経済：内需の停滞と政策対応の課題 5――対外関係：貿易摩擦への対応と米中関係の変化 6――おわりに中国の国営放送である中国中央テレビ（CCTV）には、「新聞1＋1（ニュース1＋1）」という報道番組がある。原則として平日の夜に放送される30分程度の番組で、その時々の注目ニュースを取り上げ、専門家へのインタビューなどを交えながら、その背景や問題点、今後の展望などを解説するものである。日本におけるNHKの「クローズアップ現代」のような番組と言えば、想像しやすいかもしれない。もっとも、CCTVは言うまでもなく中国共産党の指導下にあるメディアであり、取り上げられるテーマの選定や報道内容には当局の意向が反映されている。政府発表の政策を",
-    "sourceName": "ニッセイ基礎研（年金）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-25T06:00:50.000Z",
-    "category": "insurance",
-    "keywords": [
-      "CCTV「新聞1＋1」に",
-      "＋1」にみる2026年の",
-      "26年の中国の世相－放送",
-      "相－放送テーマから振り返",
-      "ら振り返る中国の一年"
-    ],
-    "bannerClass": "from-cyan-950 to-teal-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87810?site=nli"
-  },
-  {
-    "id": "rss-insurance-fb3df318857c95",
-    "title": "CCTV「新聞1＋1」にみる2026年の中国の世相－放送テーマから振り返る中国の一年",
-    "summary": "■要旨 本稿では、中国中央テレビ（CCTV）の報道番組「新聞1＋1（ニュース1＋1）」で取り上げられた放送テーマをもとに、2026年の中国の世相を振り返った。2024年から26年12月8日までの放送テーマを分類・集計したところ、26年はAIを中心とするハイテク分野への関心の高さが目立った。技術の発展や社会実装に加え、その普及に伴う諸問題への対応や制度整備も焦点となった。国内経済に関しては、内需の停滞を背景に、消費振興や雇用支援、社会保障などに関する政策対応が取り上げられた。対外関係では、貿易摩擦への中国側の対応や、前年とは対照的に米中関係の安定を強調する姿勢がうかがえた。中国共産党の指導下にあるメディアという性質には留意が必要だが、放送テーマからは、中国の経済・社会の動きや党・政府の問題意識、政策対応の方向性を読み取ることができる。中国の今を観察するための一つの窓として、引き続き注目していきたい。 ■目次 1――はじめに 2――概観：放送テーマから振り返る2026年 3――ハイテク：進む社会実装と制度整備 4――国内経済：内需の停滞と政策対応の課題 5――対外関係：貿易摩擦への対応と米中関係の変化 6――おわりに中国の国営放送である中国中央テレビ（CCTV）には、「新聞1＋1（ニュース1＋1）」という報道番組がある。原則として平日の夜に放送される30分程度の番組で、その時々の注目ニュースを取り上げ、専門家へのインタビューなどを交えながら、その背景や問題点、今後の展望などを解説するものである。日本におけるNHKの「クローズアップ現代」のような番組と言えば、想像しやすいかもしれない。もっとも、CCTVは言うまでもなく中国共産党の指導下にあるメディアであり、取り上げられるテーマの選定や報道内容には当局の意向が反映されている。政府発表の政策を",
-    "sourceName": "ニッセイ基礎研（社会保障）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-25T06:00:50.000Z",
-    "category": "insurance",
-    "keywords": [
-      "CCTV「新聞1＋1」に",
-      "＋1」にみる2026年の",
-      "26年の中国の世相－放送",
-      "相－放送テーマから振り返",
-      "ら振り返る中国の一年"
-    ],
-    "bannerClass": "from-emerald-950 to-green-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87810?site=nli"
-  },
-  {
-    "id": "rss-insurance-fb3df318857c95",
-    "title": "CCTV「新聞1＋1」にみる2026年の中国の世相－放送テーマから振り返る中国の一年",
-    "summary": "■要旨 本稿では、中国中央テレビ（CCTV）の報道番組「新聞1＋1（ニュース1＋1）」で取り上げられた放送テーマをもとに、2026年の中国の世相を振り返った。2024年から26年12月8日までの放送テーマを分類・集計したところ、26年はAIを中心とするハイテク分野への関心の高さが目立った。技術の発展や社会実装に加え、その普及に伴う諸問題への対応や制度整備も焦点となった。国内経済に関しては、内需の停滞を背景に、消費振興や雇用支援、社会保障などに関する政策対応が取り上げられた。対外関係では、貿易摩擦への中国側の対応や、前年とは対照的に米中関係の安定を強調する姿勢がうかがえた。中国共産党の指導下にあるメディアという性質には留意が必要だが、放送テーマからは、中国の経済・社会の動きや党・政府の問題意識、政策対応の方向性を読み取ることができる。中国の今を観察するための一つの窓として、引き続き注目していきたい。 ■目次 1――はじめに 2――概観：放送テーマから振り返る2026年 3――ハイテク：進む社会実装と制度整備 4――国内経済：内需の停滞と政策対応の課題 5――対外関係：貿易摩擦への対応と米中関係の変化 6――おわりに中国の国営放送である中国中央テレビ（CCTV）には、「新聞1＋1（ニュース1＋1）」という報道番組がある。原則として平日の夜に放送される30分程度の番組で、その時々の注目ニュースを取り上げ、専門家へのインタビューなどを交えながら、その背景や問題点、今後の展望などを解説するものである。日本におけるNHKの「クローズアップ現代」のような番組と言えば、想像しやすいかもしれない。もっとも、CCTVは言うまでもなく中国共産党の指導下にあるメディアであり、取り上げられるテーマの選定や報道内容には当局の意向が反映されている。政府発表の政策を",
-    "sourceName": "ニッセイ基礎研（金融・為替）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-25T06:00:50.000Z",
-    "category": "insurance",
-    "keywords": [
-      "CCTV「新聞1＋1」に",
-      "＋1」にみる2026年の",
-      "26年の中国の世相－放送",
-      "相－放送テーマから振り返",
-      "ら振り返る中国の一年"
-    ],
-    "bannerClass": "from-blue-950 to-indigo-950",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87810?site=nli"
-  },
-  {
-    "id": "rss-insurance-344ec9cd0312da",
-    "title": "製造業の価格転嫁率アップデート：2026年１-９月－2025年は小幅に上昇、2026年は原油高騰等の影響で小幅に低下",
-    "summary": "■要旨 製造業の価格転嫁率について、ＧＤＰ統計の年次推計を用いて2025年を更新し、更に月次の物価統計や産業連関表などのデータを用いて2026年１－９月まで延伸した。 価格転嫁率は2024年の113.4％から2025年は115.7％と小幅に上昇。中間投入価格は横ばい、時間当たり賃金は上昇が続いたが、コスト増の影響を産出価格の値上げ効果が上回った。 2026年１－９月の価格転嫁率は112.2％となったが、低下幅は小さい。原油価格の高騰等による中間投入価格の大幅な上昇に対し、産出価格も遅れることなく大きく引き上げた結果であり、製造業における価格転嫁は迅速に行われていると判断される。 ■目次 1――製造業の価格転嫁率の試算を月次統計で延伸 2――産出価格と投入価格の推移：2026年は原油高や円安で中間投入価格が大幅に上昇 参考――推計方法の概要以前のレポートで示した「価格転嫁率」の試算1について、製造業のみであるが、2026年１－９月まで延伸した。同レポートでは、ＧＤＰ統計の年次推計を用いていたことから、2024年までの価格転嫁率しか分からなかった。今回、2025年については新たに公表された年次推計を反映し、更に2026年１－９月まで、月次の物価統計等を用いて延伸した。 結果を見ると（図１）、製造業の価格転嫁率は、2024年の113.4％から、2025年は115.7％に小幅に上昇した後、2026年１－９月は112.2％と小幅に低下した（推計方法は巻末）。 1 基礎研レター「ＧＤＰ統計から見た価格転嫁率の試算－企業へのアンケート調査と大きく異なり累積の転嫁率は100％超」（2026年11月13日）。2021年を基準に、累積で「中間投入価格と時間当たり賃金の上昇による費用の増加分に対し、産出価格をどの程度引き上げているか」を見た指標。「コスト増",
-    "sourceName": "ニッセイ基礎研（保険）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-25T04:59:20.000Z",
-    "category": "insurance",
-    "keywords": [
-      "製造業の価格転嫁率アップ",
-      "率アップデート：2026",
-      "2026年１-９月－20",
-      "月－2025年は小幅に上",
-      "小幅に上昇、2026年は"
-    ],
-    "bannerClass": "from-teal-950 to-emerald-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87807?site=nli"
-  },
-  {
-    "id": "rss-insurance-143b5ac483fa29",
-    "title": "中国：26年10～12月期の成長率予測－10月以降は景気の勢いが弱まるも、成長率目標は達成へ",
-    "summary": "■要旨 中国の2026年7～9月期の実質GDP成長率は、前年同期比＋4.5％と、前期（26年4～6月期）の同＋4.3％から加速した。季節調整後の前期比（年率）も、＋4.9％と前期の＋3.6％から加速した。だが、10月以降は再び成長の勢いが弱まっている模様だ。足元の中国経済について主な需要の動向をみると、26年10月から11月にかけて、内需は消費が停滞を続け、投資も前年同月比でマイナス幅の拡大が続いている（下左図）。不動産不況や地方債務処理の下押しが続くほか、経済政策の効果も不安定な状況にある。これに対し、外需に関しては、EVやリチウムイオン電池等の好調が続いており、強い外需が弱い内需を補う近年の構図が続いている。他方、物価については、工業生産者出荷価格指数（PPI）の上昇率が高止まりしている一方、消費者物価指数（CPI）の上昇率は低水準にとどまり、需要不足・供給過剰の状態は改善していない。 GDP成長率（前年比）を月次で推計した「景気インデックス」は、26年10～11月期、前年同期比＋4.2％と、26年7～9月期の推計値から横ばいで推移している（下右図）。12月の動向にもよるが、27年1月に発表予定（発表日未定）の26年10～12月期の実質GDPの前年同期比成長率は、前期並みになると予想される。12月に大幅に悪化しない限り、2026年の「＋4.5～5％」の成長率目標は達成となるだろう。もっとも、内需の自律的回復力は依然弱い。こうしたなか、2026年12月開催の中央経済工作会議で27年の経済政策の方針が決定され、内需拡大・雇用優先を最重点に据えつつ産業構造転換を進める考えが示された。ただし、財政政策の規模や金融政策の緩和度合いは26年並みとなる見込みだ。党大会を迎える27年も不安定な状況が続く可能性があり、引き続き動向を注視する必要があ",
-    "sourceName": "ニッセイ基礎研（保険）",
-    "sourceIcon": "🇯🇵",
-    "publishedAt": "2026-12-25T04:01:06.000Z",
-    "category": "insurance",
-    "keywords": [
-      "中国：26年10～12月",
-      "～12月期の成長率予測－",
-      "率予測－10月以降は景気",
-      "降は景気の勢いが弱まるも",
-      "弱まるも、成長率目標は達"
-    ],
-    "bannerClass": "from-teal-950 to-emerald-900",
-    "isNew": false,
-    "url": "https://www.nli-research.co.jp/topics_detail1/id=87809?site=nli"
-  },
-  {
     "id": "rss-housing-a9f1c04bf235f0",
     "title": "福岡県の服部知事、副首都指定「取り組み本格化」とコメント",
     "summary": "福岡県企画総務課副首都推進室は11月27...",
@@ -2757,6 +2336,25 @@
     "sortBoost": 4
   },
   {
+    "id": "rss-banking-582d1d0d2bbeb5",
+    "title": "Majority of Cloudflare connections are now post-quantum encrypted",
+    "summary": "The cloud computing giant reported that since the first half of 2026, its post-quantum cryptography protected connections rose from roughly 50% to 73%.",
+    "sourceName": "Finextra",
+    "sourceIcon": "💳",
+    "publishedAt": "2026-12-24T16:08:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "Majority",
+      "Cloudflare",
+      "connections",
+      "post-quantum",
+      "encrypted"
+    ],
+    "bannerClass": "from-indigo-900 to-blue-950",
+    "isNew": false,
+    "url": "https://www.finextra.com/newsarticle/48926/majority-of-cloudflare-connections-are-now-post-quantum-encrypted?utm_medium=rssfinextra&utm_source=finextrafeed"
+  },
+  {
     "id": "rss-insurance-5bf1ea41c64b22",
     "title": "保険デイリーニュース(12/16)",
     "summary": "本日の主なニュース ・損保協、損保社員や保険販売員の個人情報が2万件漏洩 ・タマホーム“保険金不正請求” 金融庁と関東財務局が報告徴求命令 ・金融庁 損害保険会社等の合併の公表（AIG損害保険株式会社、アメリカンホーム医療・損害保険株式会社及び ... ＜損保関連＞ ...",
@@ -2772,6 +2370,22 @@
     "isNew": false,
     "url": "https://blog.livedoor.jp/yanaharu_yanaharu/archives/65992936.html",
     "sortBoost": 18
+  },
+  {
+    "id": "rss-banking-ff58dea90c37a6",
+    "title": "Finextra's year in review",
+    "summary": "With 2026 drawing to a close, we take a look back at our most popular news items, videos and community engagement activities over the course of the past year.",
+    "sourceName": "Finextra",
+    "sourceIcon": "💳",
+    "publishedAt": "2026-12-24T00:01:00.000Z",
+    "category": "banking",
+    "keywords": [
+      "Finextra",
+      "review"
+    ],
+    "bannerClass": "from-indigo-900 to-blue-950",
+    "isNew": false,
+    "url": "https://www.finextra.com/newsarticle/48910/finextras-year-in-review?utm_medium=rssfinextra&utm_source=finextrafeed"
   },
   {
     "id": "rss-housing-e124e202d068e2",
@@ -2994,6 +2608,74 @@
     "url": "https://www.bankingdive.com/news/bofa-sharpens-scam-fighting-strategy-fraud-prevention-ai/886491/"
   },
   {
+    "id": "rss-insurance-3b7d19a96958e9",
+    "title": "「AIウォッシング」と中国若年層の雇用不安",
+    "summary": "■要旨 人工知能（AI）の普及に伴い、企業の業務や雇用のあり方が変化するなか、人員削減や雇用抑制をAIによる自動化の必然的な結果として説明する「AIウォッシング」が問題となっている。経営不振や事業再編、人件費抑制などの経営判断をAIの導入と結び付け、雇用調整を正当化する動きであり、AIによる雇用への影響を考える際の一つの論点となっている。 ■目次 はじめに 1――OECD調査―AIを理由とする人員削減は現時点で限定的である一方、若年層の就業機会への 影響や労働者の雇用不安は顕在化 2――雇用分野のAIウォッシングに関連する研究はまだ限定的 3――中国の若年層を取り巻く雇用環境とAIへの不安 4――若年層の雇用変化は、労働市場全体の構造変化を先取りする「炭鉱のカナリア」か人工知能（AI）の急速な普及によって、企業の業務や雇用のあり方が大きく変わり始めている。AIを活用した生産性向上や業務効率化が期待される一方、企業による雇用をめぐって、新たな問題も浮上している。経営不振や事業再編、人件費の抑制など、複数の要因が絡む人員削減や雇用抑制を、あたかもAIによる業務の自動化によって避けられない結果であるかのように説明する動きである。こうした現象は雇用分野における「AIウォッシング」1と呼ばれる。AIの導入を掲げることで、企業の経営判断を技術革新による必然であるかのように見せ、雇用調整を正当化することが懸念されている。 以下では、雇用分野におけるAIウォッシングについて、OECD調査、先行研究を確認しつつ、中国における若年層の雇用不安について考えてみる。 1 AIウォッシング（AI Washing）とは、もとより企業などが、自社の事業や経営上の取り組みを実際以上にAI（人工知能）と結び付けて説明し、あたかもAIを積極的に活用している、あるいはAI",
+    "sourceName": "ニッセイ基礎研（保険）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-22T04:04:11.000Z",
+    "category": "insurance",
+    "keywords": [
+      "「AIウォッシング」と中",
+      "グ」と中国若年層の雇用不",
+      "の雇用不安"
+    ],
+    "bannerClass": "from-teal-950 to-emerald-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87767?site=nli"
+  },
+  {
+    "id": "rss-insurance-3b7d19a96958e9",
+    "title": "「AIウォッシング」と中国若年層の雇用不安",
+    "summary": "■要旨 人工知能（AI）の普及に伴い、企業の業務や雇用のあり方が変化するなか、人員削減や雇用抑制をAIによる自動化の必然的な結果として説明する「AIウォッシング」が問題となっている。経営不振や事業再編、人件費抑制などの経営判断をAIの導入と結び付け、雇用調整を正当化する動きであり、AIによる雇用への影響を考える際の一つの論点となっている。 ■目次 はじめに 1――OECD調査―AIを理由とする人員削減は現時点で限定的である一方、若年層の就業機会への 影響や労働者の雇用不安は顕在化 2――雇用分野のAIウォッシングに関連する研究はまだ限定的 3――中国の若年層を取り巻く雇用環境とAIへの不安 4――若年層の雇用変化は、労働市場全体の構造変化を先取りする「炭鉱のカナリア」か人工知能（AI）の急速な普及によって、企業の業務や雇用のあり方が大きく変わり始めている。AIを活用した生産性向上や業務効率化が期待される一方、企業による雇用をめぐって、新たな問題も浮上している。経営不振や事業再編、人件費の抑制など、複数の要因が絡む人員削減や雇用抑制を、あたかもAIによる業務の自動化によって避けられない結果であるかのように説明する動きである。こうした現象は雇用分野における「AIウォッシング」1と呼ばれる。AIの導入を掲げることで、企業の経営判断を技術革新による必然であるかのように見せ、雇用調整を正当化することが懸念されている。 以下では、雇用分野におけるAIウォッシングについて、OECD調査、先行研究を確認しつつ、中国における若年層の雇用不安について考えてみる。 1 AIウォッシング（AI Washing）とは、もとより企業などが、自社の事業や経営上の取り組みを実際以上にAI（人工知能）と結び付けて説明し、あたかもAIを積極的に活用している、あるいはAI",
+    "sourceName": "ニッセイ基礎研（年金）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-22T04:04:11.000Z",
+    "category": "insurance",
+    "keywords": [
+      "「AIウォッシング」と中",
+      "グ」と中国若年層の雇用不",
+      "の雇用不安"
+    ],
+    "bannerClass": "from-cyan-950 to-teal-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87767?site=nli"
+  },
+  {
+    "id": "rss-insurance-3b7d19a96958e9",
+    "title": "「AIウォッシング」と中国若年層の雇用不安",
+    "summary": "■要旨 人工知能（AI）の普及に伴い、企業の業務や雇用のあり方が変化するなか、人員削減や雇用抑制をAIによる自動化の必然的な結果として説明する「AIウォッシング」が問題となっている。経営不振や事業再編、人件費抑制などの経営判断をAIの導入と結び付け、雇用調整を正当化する動きであり、AIによる雇用への影響を考える際の一つの論点となっている。 ■目次 はじめに 1――OECD調査―AIを理由とする人員削減は現時点で限定的である一方、若年層の就業機会への 影響や労働者の雇用不安は顕在化 2――雇用分野のAIウォッシングに関連する研究はまだ限定的 3――中国の若年層を取り巻く雇用環境とAIへの不安 4――若年層の雇用変化は、労働市場全体の構造変化を先取りする「炭鉱のカナリア」か人工知能（AI）の急速な普及によって、企業の業務や雇用のあり方が大きく変わり始めている。AIを活用した生産性向上や業務効率化が期待される一方、企業による雇用をめぐって、新たな問題も浮上している。経営不振や事業再編、人件費の抑制など、複数の要因が絡む人員削減や雇用抑制を、あたかもAIによる業務の自動化によって避けられない結果であるかのように説明する動きである。こうした現象は雇用分野における「AIウォッシング」1と呼ばれる。AIの導入を掲げることで、企業の経営判断を技術革新による必然であるかのように見せ、雇用調整を正当化することが懸念されている。 以下では、雇用分野におけるAIウォッシングについて、OECD調査、先行研究を確認しつつ、中国における若年層の雇用不安について考えてみる。 1 AIウォッシング（AI Washing）とは、もとより企業などが、自社の事業や経営上の取り組みを実際以上にAI（人工知能）と結び付けて説明し、あたかもAIを積極的に活用している、あるいはAI",
+    "sourceName": "ニッセイ基礎研（社会保障）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-22T04:04:11.000Z",
+    "category": "insurance",
+    "keywords": [
+      "「AIウォッシング」と中",
+      "グ」と中国若年層の雇用不",
+      "の雇用不安"
+    ],
+    "bannerClass": "from-emerald-950 to-green-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87767?site=nli"
+  },
+  {
+    "id": "rss-insurance-3b7d19a96958e9",
+    "title": "「AIウォッシング」と中国若年層の雇用不安",
+    "summary": "■要旨 人工知能（AI）の普及に伴い、企業の業務や雇用のあり方が変化するなか、人員削減や雇用抑制をAIによる自動化の必然的な結果として説明する「AIウォッシング」が問題となっている。経営不振や事業再編、人件費抑制などの経営判断をAIの導入と結び付け、雇用調整を正当化する動きであり、AIによる雇用への影響を考える際の一つの論点となっている。 ■目次 はじめに 1――OECD調査―AIを理由とする人員削減は現時点で限定的である一方、若年層の就業機会への 影響や労働者の雇用不安は顕在化 2――雇用分野のAIウォッシングに関連する研究はまだ限定的 3――中国の若年層を取り巻く雇用環境とAIへの不安 4――若年層の雇用変化は、労働市場全体の構造変化を先取りする「炭鉱のカナリア」か人工知能（AI）の急速な普及によって、企業の業務や雇用のあり方が大きく変わり始めている。AIを活用した生産性向上や業務効率化が期待される一方、企業による雇用をめぐって、新たな問題も浮上している。経営不振や事業再編、人件費の抑制など、複数の要因が絡む人員削減や雇用抑制を、あたかもAIによる業務の自動化によって避けられない結果であるかのように説明する動きである。こうした現象は雇用分野における「AIウォッシング」1と呼ばれる。AIの導入を掲げることで、企業の経営判断を技術革新による必然であるかのように見せ、雇用調整を正当化することが懸念されている。 以下では、雇用分野におけるAIウォッシングについて、OECD調査、先行研究を確認しつつ、中国における若年層の雇用不安について考えてみる。 1 AIウォッシング（AI Washing）とは、もとより企業などが、自社の事業や経営上の取り組みを実際以上にAI（人工知能）と結び付けて説明し、あたかもAIを積極的に活用している、あるいはAI",
+    "sourceName": "ニッセイ基礎研（金融・為替）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-22T04:04:11.000Z",
+    "category": "insurance",
+    "keywords": [
+      "「AIウォッシング」と中",
+      "グ」と中国若年層の雇用不",
+      "の雇用不安"
+    ],
+    "bannerClass": "from-blue-950 to-indigo-950",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87767?site=nli"
+  },
+  {
     "id": "rss-insurance-77c1059de02604",
     "title": "保険デイリーニュース(12/11)",
     "summary": "本日の主なニュース ・損保大手3社の純利益に明暗…なぜ東京海上だけが増益？「8つの指標」で徹底比較 ・東京海上、「サイバー防御」支援サービス参入へ…攻撃受けた際の「即時遮断」など中小事業者にノウハウ提供 ・サイバー保険の問い合わせが急増 不正アクセス受け「ニー...",
@@ -3109,6 +2791,78 @@
     "url": "https://www.redfin.com/news/housing-market-update-home-prices-monthly-mortgage-tick-down/"
   },
   {
+    "id": "rss-insurance-dc220043735d0e",
+    "title": "米国における日系企業の団体医療保険活用状況調査結果（第２回）",
+    "summary": "■要旨 米国の医療保険制度はわが国を含めた他の先進諸国とは大きく異なる。公的医療保険の対象が限られ、また、個人での民間医療保険活用はオバマケアによって一定促進されたものの今なお経済的負担が大きい。米国の医療保険の主役は民間医療保険の中でも雇用主が従業員へ加入機会を与える団体医療保険と言ってよいだろう。 前回に引き続き、米国で30年以上にわたって団体医療保険を取り扱ってきた米国日本生命の協力を得て、日系企業の団体医療保険活用状況やプラン内容に関する調査を実施した。 今回の調査では前回の約２倍となる202名から回答を得ることができた。前回と共通する設問について比較すると、一部に変化はみられるものの、全体的な傾向はおおむね共通しており、前回の調査結果を裏付けるものとなった。 米国進出を企図する日本企業にとって貴重な参考情報となれば幸いである。 ■目次 1――はじめに（調査概要） 2――回答者の属性 1）現地法人における役職・部門 2）現地法人での勤続年数 3）現地法人本社の所在州 4）現地法人の業種 5）現地法人全体の従業員数 6）現地法人における駐在員の人数 3――調査結果 1）団体医療保険加入状況について 2）駐在員医療費自己負担発生時の補填について 3）団体医療保険プランについて 4）駐在員が利用しているプランについて 4――おわりに米国の医療保険制度はわが国を含めた他の先進諸国とは大きく異なる。退役軍人を除き一般国民向け公的制度は高齢者・障害者のためのメディケアと低所得者のためのメディケイドに限定され、他は民間医療保険に委ねられている。 民間医療保険の対象者の中で医療費ひいては保険料の上昇を受けて個人では加入できない無保険者が増大し社会に不安が広がる中、その減少に向けて2010年３月、民主党のオバマ政権はＡＣＡと呼ばれる法律（正式名",
+    "sourceName": "ニッセイ基礎研（保険）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-17T05:01:34.000Z",
+    "category": "insurance",
+    "keywords": [
+      "米国における日系企業の団",
+      "企業の団体医療保険活用状",
+      "険活用状況調査結果（第２",
+      "果（第２回）"
+    ],
+    "bannerClass": "from-teal-950 to-emerald-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87686?site=nli"
+  },
+  {
+    "id": "rss-insurance-dc220043735d0e",
+    "title": "米国における日系企業の団体医療保険活用状況調査結果（第２回）",
+    "summary": "■要旨 米国の医療保険制度はわが国を含めた他の先進諸国とは大きく異なる。公的医療保険の対象が限られ、また、個人での民間医療保険活用はオバマケアによって一定促進されたものの今なお経済的負担が大きい。米国の医療保険の主役は民間医療保険の中でも雇用主が従業員へ加入機会を与える団体医療保険と言ってよいだろう。 前回に引き続き、米国で30年以上にわたって団体医療保険を取り扱ってきた米国日本生命の協力を得て、日系企業の団体医療保険活用状況やプラン内容に関する調査を実施した。 今回の調査では前回の約２倍となる202名から回答を得ることができた。前回と共通する設問について比較すると、一部に変化はみられるものの、全体的な傾向はおおむね共通しており、前回の調査結果を裏付けるものとなった。 米国進出を企図する日本企業にとって貴重な参考情報となれば幸いである。 ■目次 1――はじめに（調査概要） 2――回答者の属性 1）現地法人における役職・部門 2）現地法人での勤続年数 3）現地法人本社の所在州 4）現地法人の業種 5）現地法人全体の従業員数 6）現地法人における駐在員の人数 3――調査結果 1）団体医療保険加入状況について 2）駐在員医療費自己負担発生時の補填について 3）団体医療保険プランについて 4）駐在員が利用しているプランについて 4――おわりに米国の医療保険制度はわが国を含めた他の先進諸国とは大きく異なる。退役軍人を除き一般国民向け公的制度は高齢者・障害者のためのメディケアと低所得者のためのメディケイドに限定され、他は民間医療保険に委ねられている。 民間医療保険の対象者の中で医療費ひいては保険料の上昇を受けて個人では加入できない無保険者が増大し社会に不安が広がる中、その減少に向けて2010年３月、民主党のオバマ政権はＡＣＡと呼ばれる法律（正式名",
+    "sourceName": "ニッセイ基礎研（年金）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-17T05:01:34.000Z",
+    "category": "insurance",
+    "keywords": [
+      "米国における日系企業の団",
+      "企業の団体医療保険活用状",
+      "険活用状況調査結果（第２",
+      "果（第２回）"
+    ],
+    "bannerClass": "from-cyan-950 to-teal-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87686?site=nli"
+  },
+  {
+    "id": "rss-insurance-dc220043735d0e",
+    "title": "米国における日系企業の団体医療保険活用状況調査結果（第２回）",
+    "summary": "■要旨 米国の医療保険制度はわが国を含めた他の先進諸国とは大きく異なる。公的医療保険の対象が限られ、また、個人での民間医療保険活用はオバマケアによって一定促進されたものの今なお経済的負担が大きい。米国の医療保険の主役は民間医療保険の中でも雇用主が従業員へ加入機会を与える団体医療保険と言ってよいだろう。 前回に引き続き、米国で30年以上にわたって団体医療保険を取り扱ってきた米国日本生命の協力を得て、日系企業の団体医療保険活用状況やプラン内容に関する調査を実施した。 今回の調査では前回の約２倍となる202名から回答を得ることができた。前回と共通する設問について比較すると、一部に変化はみられるものの、全体的な傾向はおおむね共通しており、前回の調査結果を裏付けるものとなった。 米国進出を企図する日本企業にとって貴重な参考情報となれば幸いである。 ■目次 1――はじめに（調査概要） 2――回答者の属性 1）現地法人における役職・部門 2）現地法人での勤続年数 3）現地法人本社の所在州 4）現地法人の業種 5）現地法人全体の従業員数 6）現地法人における駐在員の人数 3――調査結果 1）団体医療保険加入状況について 2）駐在員医療費自己負担発生時の補填について 3）団体医療保険プランについて 4）駐在員が利用しているプランについて 4――おわりに米国の医療保険制度はわが国を含めた他の先進諸国とは大きく異なる。退役軍人を除き一般国民向け公的制度は高齢者・障害者のためのメディケアと低所得者のためのメディケイドに限定され、他は民間医療保険に委ねられている。 民間医療保険の対象者の中で医療費ひいては保険料の上昇を受けて個人では加入できない無保険者が増大し社会に不安が広がる中、その減少に向けて2010年３月、民主党のオバマ政権はＡＣＡと呼ばれる法律（正式名",
+    "sourceName": "ニッセイ基礎研（社会保障）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-17T05:01:34.000Z",
+    "category": "insurance",
+    "keywords": [
+      "米国における日系企業の団",
+      "企業の団体医療保険活用状",
+      "険活用状況調査結果（第２",
+      "果（第２回）"
+    ],
+    "bannerClass": "from-emerald-950 to-green-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87686?site=nli"
+  },
+  {
+    "id": "rss-insurance-dc220043735d0e",
+    "title": "米国における日系企業の団体医療保険活用状況調査結果（第２回）",
+    "summary": "■要旨 米国の医療保険制度はわが国を含めた他の先進諸国とは大きく異なる。公的医療保険の対象が限られ、また、個人での民間医療保険活用はオバマケアによって一定促進されたものの今なお経済的負担が大きい。米国の医療保険の主役は民間医療保険の中でも雇用主が従業員へ加入機会を与える団体医療保険と言ってよいだろう。 前回に引き続き、米国で30年以上にわたって団体医療保険を取り扱ってきた米国日本生命の協力を得て、日系企業の団体医療保険活用状況やプラン内容に関する調査を実施した。 今回の調査では前回の約２倍となる202名から回答を得ることができた。前回と共通する設問について比較すると、一部に変化はみられるものの、全体的な傾向はおおむね共通しており、前回の調査結果を裏付けるものとなった。 米国進出を企図する日本企業にとって貴重な参考情報となれば幸いである。 ■目次 1――はじめに（調査概要） 2――回答者の属性 1）現地法人における役職・部門 2）現地法人での勤続年数 3）現地法人本社の所在州 4）現地法人の業種 5）現地法人全体の従業員数 6）現地法人における駐在員の人数 3――調査結果 1）団体医療保険加入状況について 2）駐在員医療費自己負担発生時の補填について 3）団体医療保険プランについて 4）駐在員が利用しているプランについて 4――おわりに米国の医療保険制度はわが国を含めた他の先進諸国とは大きく異なる。退役軍人を除き一般国民向け公的制度は高齢者・障害者のためのメディケアと低所得者のためのメディケイドに限定され、他は民間医療保険に委ねられている。 民間医療保険の対象者の中で医療費ひいては保険料の上昇を受けて個人では加入できない無保険者が増大し社会に不安が広がる中、その減少に向けて2010年３月、民主党のオバマ政権はＡＣＡと呼ばれる法律（正式名",
+    "sourceName": "ニッセイ基礎研（金融・為替）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-17T05:01:34.000Z",
+    "category": "insurance",
+    "keywords": [
+      "米国における日系企業の団",
+      "企業の団体医療保険活用状",
+      "険活用状況調査結果（第２",
+      "果（第２回）"
+    ],
+    "bannerClass": "from-blue-950 to-indigo-950",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87686?site=nli"
+  },
+  {
     "id": "rss-housing-1dfc4434ca914c",
     "title": "No Guest Room, No Problem: Holiday Houseguests Are Happy to Crash on the Couch",
     "summary": "Most U.S. residents would offer overnight visitors a traditional bed, but most guests are flexible: 55% of them would be willing to sleep on a pull-out couch, 50% would accept an air mattress and 49% would sleep on a regular couch. This is from a new Redfin survey. Gen Z is the least picky about […] The post No Guest Room, No Problem: Holiday Houseguests Are Happy to Crash on the Couch appeared first on Redfin Real Estate News.",
@@ -3126,6 +2880,78 @@
     "bannerClass": "from-slate-800 to-cyan-900",
     "isNew": false,
     "url": "https://www.redfin.com/news/holiday-hosting-survey/"
+  },
+  {
+    "id": "rss-insurance-b72a961bb24c09",
+    "title": "がんばれ「デキュムレーション」－老後資産形成が最終ゴールではない－",
+    "summary": "■要旨 金融業界で「デキュムレーション」はかなり定着したように思うが、一般社会で知られているかは疑問に感じざるをえない。地方では有名でも全国的には知名度の低いローカルタレントのような存在と言えようか。 「デキュムレーション」とは、現役時代に老後資産を築くアキュムレーションの次の段階として、資産の老後生活への活用を指す用語である。単純に資産を取り崩せばよいというものではなく、長生きリスク、資産運用の順序リスク、高齢期の認知能力低下に対処しなくてはならない。いつでも引き出せる資産と運用を継続する資産を分ける、あるいは終身年金にして生きている限り受け取れる所得（生涯所得）を確保するといった選択もある。 米国では近年、資産形成の主役と言える確定拠出型制度の中で、資産残高から生涯所得へという発想が導入され、加入者の選択肢として終身年金活用の道が整備されてきた。さらには資産運用会社によって終身年金あるいは生涯所得提供機能を組み込む商品が開発されている。アキュムレーションの段階から生涯所得確保につなげる動きである。 老後資産形成が人生の最終ゴールではなく、死のそのときまで誰にも経済的な迷惑をかけないことが目標である。高齢化率が米国より高いわが国でこそ重要な考え方と思われるが、資産の取り崩しといった通常の日本語ではなかなか浸透しないだろう。まずは「デキュムレーション」という言葉が独り立ちできるよう、応援していきたい。 ■目次 1――はじめに 2――デキュムレーションとは 3――米国の動向 １）政策の動き―資産残高から生涯所得へ ２）運用商品に生涯所得提供機能の導入 4――おわりに「デキュムレーション」という言葉をご存知だろうか。 国民の資産形成を担う金融業界の中ではかなり定着したように思うが、一般社会で知られているかと問われると疑問に感じざるをえない",
+    "sourceName": "ニッセイ基礎研（保険）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T07:28:01.000Z",
+    "category": "insurance",
+    "keywords": [
+      "がんばれ「デキュムレーシ",
+      "ムレーション」－老後資産",
+      "老後資産形成が最終ゴール",
+      "終ゴールではない－"
+    ],
+    "bannerClass": "from-teal-950 to-emerald-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87683?site=nli"
+  },
+  {
+    "id": "rss-insurance-b72a961bb24c09",
+    "title": "がんばれ「デキュムレーション」－老後資産形成が最終ゴールではない－",
+    "summary": "■要旨 金融業界で「デキュムレーション」はかなり定着したように思うが、一般社会で知られているかは疑問に感じざるをえない。地方では有名でも全国的には知名度の低いローカルタレントのような存在と言えようか。 「デキュムレーション」とは、現役時代に老後資産を築くアキュムレーションの次の段階として、資産の老後生活への活用を指す用語である。単純に資産を取り崩せばよいというものではなく、長生きリスク、資産運用の順序リスク、高齢期の認知能力低下に対処しなくてはならない。いつでも引き出せる資産と運用を継続する資産を分ける、あるいは終身年金にして生きている限り受け取れる所得（生涯所得）を確保するといった選択もある。 米国では近年、資産形成の主役と言える確定拠出型制度の中で、資産残高から生涯所得へという発想が導入され、加入者の選択肢として終身年金活用の道が整備されてきた。さらには資産運用会社によって終身年金あるいは生涯所得提供機能を組み込む商品が開発されている。アキュムレーションの段階から生涯所得確保につなげる動きである。 老後資産形成が人生の最終ゴールではなく、死のそのときまで誰にも経済的な迷惑をかけないことが目標である。高齢化率が米国より高いわが国でこそ重要な考え方と思われるが、資産の取り崩しといった通常の日本語ではなかなか浸透しないだろう。まずは「デキュムレーション」という言葉が独り立ちできるよう、応援していきたい。 ■目次 1――はじめに 2――デキュムレーションとは 3――米国の動向 １）政策の動き―資産残高から生涯所得へ ２）運用商品に生涯所得提供機能の導入 4――おわりに「デキュムレーション」という言葉をご存知だろうか。 国民の資産形成を担う金融業界の中ではかなり定着したように思うが、一般社会で知られているかと問われると疑問に感じざるをえない",
+    "sourceName": "ニッセイ基礎研（年金）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T07:28:01.000Z",
+    "category": "insurance",
+    "keywords": [
+      "がんばれ「デキュムレーシ",
+      "ムレーション」－老後資産",
+      "老後資産形成が最終ゴール",
+      "終ゴールではない－"
+    ],
+    "bannerClass": "from-cyan-950 to-teal-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87683?site=nli"
+  },
+  {
+    "id": "rss-insurance-b72a961bb24c09",
+    "title": "がんばれ「デキュムレーション」－老後資産形成が最終ゴールではない－",
+    "summary": "■要旨 金融業界で「デキュムレーション」はかなり定着したように思うが、一般社会で知られているかは疑問に感じざるをえない。地方では有名でも全国的には知名度の低いローカルタレントのような存在と言えようか。 「デキュムレーション」とは、現役時代に老後資産を築くアキュムレーションの次の段階として、資産の老後生活への活用を指す用語である。単純に資産を取り崩せばよいというものではなく、長生きリスク、資産運用の順序リスク、高齢期の認知能力低下に対処しなくてはならない。いつでも引き出せる資産と運用を継続する資産を分ける、あるいは終身年金にして生きている限り受け取れる所得（生涯所得）を確保するといった選択もある。 米国では近年、資産形成の主役と言える確定拠出型制度の中で、資産残高から生涯所得へという発想が導入され、加入者の選択肢として終身年金活用の道が整備されてきた。さらには資産運用会社によって終身年金あるいは生涯所得提供機能を組み込む商品が開発されている。アキュムレーションの段階から生涯所得確保につなげる動きである。 老後資産形成が人生の最終ゴールではなく、死のそのときまで誰にも経済的な迷惑をかけないことが目標である。高齢化率が米国より高いわが国でこそ重要な考え方と思われるが、資産の取り崩しといった通常の日本語ではなかなか浸透しないだろう。まずは「デキュムレーション」という言葉が独り立ちできるよう、応援していきたい。 ■目次 1――はじめに 2――デキュムレーションとは 3――米国の動向 １）政策の動き―資産残高から生涯所得へ ２）運用商品に生涯所得提供機能の導入 4――おわりに「デキュムレーション」という言葉をご存知だろうか。 国民の資産形成を担う金融業界の中ではかなり定着したように思うが、一般社会で知られているかと問われると疑問に感じざるをえない",
+    "sourceName": "ニッセイ基礎研（社会保障）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T07:28:01.000Z",
+    "category": "insurance",
+    "keywords": [
+      "がんばれ「デキュムレーシ",
+      "ムレーション」－老後資産",
+      "老後資産形成が最終ゴール",
+      "終ゴールではない－"
+    ],
+    "bannerClass": "from-emerald-950 to-green-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87683?site=nli"
+  },
+  {
+    "id": "rss-insurance-b72a961bb24c09",
+    "title": "がんばれ「デキュムレーション」－老後資産形成が最終ゴールではない－",
+    "summary": "■要旨 金融業界で「デキュムレーション」はかなり定着したように思うが、一般社会で知られているかは疑問に感じざるをえない。地方では有名でも全国的には知名度の低いローカルタレントのような存在と言えようか。 「デキュムレーション」とは、現役時代に老後資産を築くアキュムレーションの次の段階として、資産の老後生活への活用を指す用語である。単純に資産を取り崩せばよいというものではなく、長生きリスク、資産運用の順序リスク、高齢期の認知能力低下に対処しなくてはならない。いつでも引き出せる資産と運用を継続する資産を分ける、あるいは終身年金にして生きている限り受け取れる所得（生涯所得）を確保するといった選択もある。 米国では近年、資産形成の主役と言える確定拠出型制度の中で、資産残高から生涯所得へという発想が導入され、加入者の選択肢として終身年金活用の道が整備されてきた。さらには資産運用会社によって終身年金あるいは生涯所得提供機能を組み込む商品が開発されている。アキュムレーションの段階から生涯所得確保につなげる動きである。 老後資産形成が人生の最終ゴールではなく、死のそのときまで誰にも経済的な迷惑をかけないことが目標である。高齢化率が米国より高いわが国でこそ重要な考え方と思われるが、資産の取り崩しといった通常の日本語ではなかなか浸透しないだろう。まずは「デキュムレーション」という言葉が独り立ちできるよう、応援していきたい。 ■目次 1――はじめに 2――デキュムレーションとは 3――米国の動向 １）政策の動き―資産残高から生涯所得へ ２）運用商品に生涯所得提供機能の導入 4――おわりに「デキュムレーション」という言葉をご存知だろうか。 国民の資産形成を担う金融業界の中ではかなり定着したように思うが、一般社会で知られているかと問われると疑問に感じざるをえない",
+    "sourceName": "ニッセイ基礎研（金融・為替）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-16T07:28:01.000Z",
+    "category": "insurance",
+    "keywords": [
+      "がんばれ「デキュムレーシ",
+      "ムレーション」－老後資産",
+      "老後資産形成が最終ゴール",
+      "終ゴールではない－"
+    ],
+    "bannerClass": "from-blue-950 to-indigo-950",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87683?site=nli"
   },
   {
     "id": "rss-insurance-bb9a9f1c2b887f",
@@ -3162,6 +2988,70 @@
     "bannerClass": "from-slate-800 to-cyan-900",
     "isNew": false,
     "url": "https://www.redfin.com/news/meet-ask-redfin/"
+  },
+  {
+    "id": "rss-insurance-7a9af1623ecb91",
+    "title": "中国における老後資産形成ニーズとその特徴【アジア・新興国】中国保険市場の最新動向（77）",
+    "summary": "■要旨 中国では、少子高齢化の進展や経済情勢の変化、公的年金制度の課題などを背景に、若年層を含め、老後の資産形成への関心が高まっている。特に女性は、男性より早い定年退職や就労・賃金面での男女格差などから、老後の所得保障に不安を抱えやすい状況にある。 ■目次 1――高齢化と老後保障をめぐる課題 2――老後資産形成ニーズの高まり 3――性別で異なる老後の生活への備えと意識中国では少子高齢化が急速に進んでいる。2025年末の60歳以上の高齢人口は3億2,338万人に達し、総人口の23.0％を占めた。2035年には高齢者人口が4億人を超えると予測されており、老後の生活をどのように支えるかが重要な政策課題となっている。 中国の年金保障は、都市職工基本年金（都市の会社員、行政事業機関の職員、公務員を対象）、都市・農村住民年金（都市の非就労者、農村住民を対象）を中心とする公的年金制度を基盤としている。しかし、少子高齢化による現役世代の減少や地域間の財政格差など、制度の持続可能性をめぐる課題も顕在化している。こうした状況を受け、政府は公的年金を補完する仕組みとして、企業年金や個人養老金制度の整備を進め、企業や個人による老後資産形成を促している。さらに、民間保険会社には、公的年金だけでは不足する老後の生活資金を補うとともに、公的医療保険ではカバーしきれない高額な医療費の支払いに備える保障を提供する役割も期待されている。 2――老後資産形成ニーズの高まり 少子高齢化や近年の経済情勢を背景に、老後資金の準備に対する人々の意識は高まっている。中信銀行が発表した「中国居民養老財富管理発展報告（2025）」（以下、「報告書」）によると、回答者の83％が、退職後の年金収入とは別に50万元（1,135万円）1以上の資金が必要と考えている。なかでも200万元（4,54",
+    "sourceName": "ニッセイ基礎研（保険）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-15T01:59:39.000Z",
+    "category": "insurance",
+    "keywords": [
+      "中国における老後資産形成ニーズとその特徴【アジア",
+      "新興国】中国保険市場の最新動向（77）"
+    ],
+    "bannerClass": "from-teal-950 to-emerald-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87674?site=nli"
+  },
+  {
+    "id": "rss-insurance-7a9af1623ecb91",
+    "title": "中国における老後資産形成ニーズとその特徴【アジア・新興国】中国保険市場の最新動向（77）",
+    "summary": "■要旨 中国では、少子高齢化の進展や経済情勢の変化、公的年金制度の課題などを背景に、若年層を含め、老後の資産形成への関心が高まっている。特に女性は、男性より早い定年退職や就労・賃金面での男女格差などから、老後の所得保障に不安を抱えやすい状況にある。 ■目次 1――高齢化と老後保障をめぐる課題 2――老後資産形成ニーズの高まり 3――性別で異なる老後の生活への備えと意識中国では少子高齢化が急速に進んでいる。2025年末の60歳以上の高齢人口は3億2,338万人に達し、総人口の23.0％を占めた。2035年には高齢者人口が4億人を超えると予測されており、老後の生活をどのように支えるかが重要な政策課題となっている。 中国の年金保障は、都市職工基本年金（都市の会社員、行政事業機関の職員、公務員を対象）、都市・農村住民年金（都市の非就労者、農村住民を対象）を中心とする公的年金制度を基盤としている。しかし、少子高齢化による現役世代の減少や地域間の財政格差など、制度の持続可能性をめぐる課題も顕在化している。こうした状況を受け、政府は公的年金を補完する仕組みとして、企業年金や個人養老金制度の整備を進め、企業や個人による老後資産形成を促している。さらに、民間保険会社には、公的年金だけでは不足する老後の生活資金を補うとともに、公的医療保険ではカバーしきれない高額な医療費の支払いに備える保障を提供する役割も期待されている。 2――老後資産形成ニーズの高まり 少子高齢化や近年の経済情勢を背景に、老後資金の準備に対する人々の意識は高まっている。中信銀行が発表した「中国居民養老財富管理発展報告（2025）」（以下、「報告書」）によると、回答者の83％が、退職後の年金収入とは別に50万元（1,135万円）1以上の資金が必要と考えている。なかでも200万元（4,54",
+    "sourceName": "ニッセイ基礎研（年金）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-15T01:59:39.000Z",
+    "category": "insurance",
+    "keywords": [
+      "中国における老後資産形成ニーズとその特徴【アジア",
+      "新興国】中国保険市場の最新動向（77）"
+    ],
+    "bannerClass": "from-cyan-950 to-teal-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87674?site=nli"
+  },
+  {
+    "id": "rss-insurance-7a9af1623ecb91",
+    "title": "中国における老後資産形成ニーズとその特徴【アジア・新興国】中国保険市場の最新動向（77）",
+    "summary": "■要旨 中国では、少子高齢化の進展や経済情勢の変化、公的年金制度の課題などを背景に、若年層を含め、老後の資産形成への関心が高まっている。特に女性は、男性より早い定年退職や就労・賃金面での男女格差などから、老後の所得保障に不安を抱えやすい状況にある。 ■目次 1――高齢化と老後保障をめぐる課題 2――老後資産形成ニーズの高まり 3――性別で異なる老後の生活への備えと意識中国では少子高齢化が急速に進んでいる。2025年末の60歳以上の高齢人口は3億2,338万人に達し、総人口の23.0％を占めた。2035年には高齢者人口が4億人を超えると予測されており、老後の生活をどのように支えるかが重要な政策課題となっている。 中国の年金保障は、都市職工基本年金（都市の会社員、行政事業機関の職員、公務員を対象）、都市・農村住民年金（都市の非就労者、農村住民を対象）を中心とする公的年金制度を基盤としている。しかし、少子高齢化による現役世代の減少や地域間の財政格差など、制度の持続可能性をめぐる課題も顕在化している。こうした状況を受け、政府は公的年金を補完する仕組みとして、企業年金や個人養老金制度の整備を進め、企業や個人による老後資産形成を促している。さらに、民間保険会社には、公的年金だけでは不足する老後の生活資金を補うとともに、公的医療保険ではカバーしきれない高額な医療費の支払いに備える保障を提供する役割も期待されている。 2――老後資産形成ニーズの高まり 少子高齢化や近年の経済情勢を背景に、老後資金の準備に対する人々の意識は高まっている。中信銀行が発表した「中国居民養老財富管理発展報告（2025）」（以下、「報告書」）によると、回答者の83％が、退職後の年金収入とは別に50万元（1,135万円）1以上の資金が必要と考えている。なかでも200万元（4,54",
+    "sourceName": "ニッセイ基礎研（社会保障）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-15T01:59:39.000Z",
+    "category": "insurance",
+    "keywords": [
+      "中国における老後資産形成ニーズとその特徴【アジア",
+      "新興国】中国保険市場の最新動向（77）"
+    ],
+    "bannerClass": "from-emerald-950 to-green-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87674?site=nli"
+  },
+  {
+    "id": "rss-insurance-7a9af1623ecb91",
+    "title": "中国における老後資産形成ニーズとその特徴【アジア・新興国】中国保険市場の最新動向（77）",
+    "summary": "■要旨 中国では、少子高齢化の進展や経済情勢の変化、公的年金制度の課題などを背景に、若年層を含め、老後の資産形成への関心が高まっている。特に女性は、男性より早い定年退職や就労・賃金面での男女格差などから、老後の所得保障に不安を抱えやすい状況にある。 ■目次 1――高齢化と老後保障をめぐる課題 2――老後資産形成ニーズの高まり 3――性別で異なる老後の生活への備えと意識中国では少子高齢化が急速に進んでいる。2025年末の60歳以上の高齢人口は3億2,338万人に達し、総人口の23.0％を占めた。2035年には高齢者人口が4億人を超えると予測されており、老後の生活をどのように支えるかが重要な政策課題となっている。 中国の年金保障は、都市職工基本年金（都市の会社員、行政事業機関の職員、公務員を対象）、都市・農村住民年金（都市の非就労者、農村住民を対象）を中心とする公的年金制度を基盤としている。しかし、少子高齢化による現役世代の減少や地域間の財政格差など、制度の持続可能性をめぐる課題も顕在化している。こうした状況を受け、政府は公的年金を補完する仕組みとして、企業年金や個人養老金制度の整備を進め、企業や個人による老後資産形成を促している。さらに、民間保険会社には、公的年金だけでは不足する老後の生活資金を補うとともに、公的医療保険ではカバーしきれない高額な医療費の支払いに備える保障を提供する役割も期待されている。 2――老後資産形成ニーズの高まり 少子高齢化や近年の経済情勢を背景に、老後資金の準備に対する人々の意識は高まっている。中信銀行が発表した「中国居民養老財富管理発展報告（2025）」（以下、「報告書」）によると、回答者の83％が、退職後の年金収入とは別に50万元（1,135万円）1以上の資金が必要と考えている。なかでも200万元（4,54",
+    "sourceName": "ニッセイ基礎研（金融・為替）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-15T01:59:39.000Z",
+    "category": "insurance",
+    "keywords": [
+      "中国における老後資産形成ニーズとその特徴【アジア",
+      "新興国】中国保険市場の最新動向（77）"
+    ],
+    "bannerClass": "from-blue-950 to-indigo-950",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87674?site=nli"
   },
   {
     "id": "rss-housing-45d3929d9c6761",
@@ -3251,6 +3141,74 @@
     "sortBoost": 18
   },
   {
+    "id": "rss-insurance-abb9a295d89c62",
+    "title": "中国の年金財政は持続可能か－基金収支、地域間調整、積立金運用から考える",
+    "summary": "■要旨 中国では少子高齢化を背景に、年金財政の持続可能性が重要な政策課題となっている。2025年1月に始まった段階的な定年延長により、年金積立金の枯渇時期は従来の2035年から2044年へと先送りされた。しかし、財政上の課題が解消されたわけではない。本稿では、年金の給付余力、地域間の財源移転、積立金の運用という三つの観点から、制度の現状と今後の課題を確認する。 ■目次 はじめに 1――年金財政の現状と給付余力 2――年金基金の収支構造 3――全国統合調整金制度による地域間の財源移転 4――年金積立金の運用と収益力 5――社会保障基金理事会への委託運用の拡大中国では、少子高齢化の進展に伴い、年金財政の持続可能性が重要な政策課題となっている。2025年1月からは段階的な定年延長が実施されており、中国社会科学院の試算によれば、こうした改革を踏まえ、年金積立金1が枯渇する時期は従来の2035年から2044年へと約9年後ろ倒しとなった。しかし、これは財政上の課題が解消されたことを意味するものではなく、人口高齢化が進むなか、年金財政の安定的な運営に向けた取り組みが引き続き求められている。 本稿では、中国の年金財政について、(1)年金給付を賄うための収入や積立金がどの程度確保されているのかという「給付余力」、(2)地域間の財政格差を地方間の財源調整によってどのように補っているのかという「財源の移転」、(3)積立金の運用を通じて将来の給付財源をどのように確保しようとしているのかという「資産運用」の３つの視点から、その現状と課題を確認する。 1 この場合は、都市の会社員・行政事業機関の職員・公務員が加入対象となる都市職工年金の積立金を指す。 1――年金財政の現状と給付余力 中国では、年金財政の持続可能性を確保するため、年金基金の収支改善や積立金の確保が",
+    "sourceName": "ニッセイ基礎研（保険）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-04T02:04:40.000Z",
+    "category": "insurance",
+    "keywords": [
+      "中国の年金財政は持続可能か－基金収支",
+      "地域間調整",
+      "積立金運用から考える"
+    ],
+    "bannerClass": "from-teal-950 to-emerald-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87465?site=nli"
+  },
+  {
+    "id": "rss-insurance-abb9a295d89c62",
+    "title": "中国の年金財政は持続可能か－基金収支、地域間調整、積立金運用から考える",
+    "summary": "■要旨 中国では少子高齢化を背景に、年金財政の持続可能性が重要な政策課題となっている。2025年1月に始まった段階的な定年延長により、年金積立金の枯渇時期は従来の2035年から2044年へと先送りされた。しかし、財政上の課題が解消されたわけではない。本稿では、年金の給付余力、地域間の財源移転、積立金の運用という三つの観点から、制度の現状と今後の課題を確認する。 ■目次 はじめに 1――年金財政の現状と給付余力 2――年金基金の収支構造 3――全国統合調整金制度による地域間の財源移転 4――年金積立金の運用と収益力 5――社会保障基金理事会への委託運用の拡大中国では、少子高齢化の進展に伴い、年金財政の持続可能性が重要な政策課題となっている。2025年1月からは段階的な定年延長が実施されており、中国社会科学院の試算によれば、こうした改革を踏まえ、年金積立金1が枯渇する時期は従来の2035年から2044年へと約9年後ろ倒しとなった。しかし、これは財政上の課題が解消されたことを意味するものではなく、人口高齢化が進むなか、年金財政の安定的な運営に向けた取り組みが引き続き求められている。 本稿では、中国の年金財政について、(1)年金給付を賄うための収入や積立金がどの程度確保されているのかという「給付余力」、(2)地域間の財政格差を地方間の財源調整によってどのように補っているのかという「財源の移転」、(3)積立金の運用を通じて将来の給付財源をどのように確保しようとしているのかという「資産運用」の３つの視点から、その現状と課題を確認する。 1 この場合は、都市の会社員・行政事業機関の職員・公務員が加入対象となる都市職工年金の積立金を指す。 1――年金財政の現状と給付余力 中国では、年金財政の持続可能性を確保するため、年金基金の収支改善や積立金の確保が",
+    "sourceName": "ニッセイ基礎研（年金）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-04T02:04:40.000Z",
+    "category": "insurance",
+    "keywords": [
+      "中国の年金財政は持続可能か－基金収支",
+      "地域間調整",
+      "積立金運用から考える"
+    ],
+    "bannerClass": "from-cyan-950 to-teal-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87465?site=nli"
+  },
+  {
+    "id": "rss-insurance-abb9a295d89c62",
+    "title": "中国の年金財政は持続可能か－基金収支、地域間調整、積立金運用から考える",
+    "summary": "■要旨 中国では少子高齢化を背景に、年金財政の持続可能性が重要な政策課題となっている。2025年1月に始まった段階的な定年延長により、年金積立金の枯渇時期は従来の2035年から2044年へと先送りされた。しかし、財政上の課題が解消されたわけではない。本稿では、年金の給付余力、地域間の財源移転、積立金の運用という三つの観点から、制度の現状と今後の課題を確認する。 ■目次 はじめに 1――年金財政の現状と給付余力 2――年金基金の収支構造 3――全国統合調整金制度による地域間の財源移転 4――年金積立金の運用と収益力 5――社会保障基金理事会への委託運用の拡大中国では、少子高齢化の進展に伴い、年金財政の持続可能性が重要な政策課題となっている。2025年1月からは段階的な定年延長が実施されており、中国社会科学院の試算によれば、こうした改革を踏まえ、年金積立金1が枯渇する時期は従来の2035年から2044年へと約9年後ろ倒しとなった。しかし、これは財政上の課題が解消されたことを意味するものではなく、人口高齢化が進むなか、年金財政の安定的な運営に向けた取り組みが引き続き求められている。 本稿では、中国の年金財政について、(1)年金給付を賄うための収入や積立金がどの程度確保されているのかという「給付余力」、(2)地域間の財政格差を地方間の財源調整によってどのように補っているのかという「財源の移転」、(3)積立金の運用を通じて将来の給付財源をどのように確保しようとしているのかという「資産運用」の３つの視点から、その現状と課題を確認する。 1 この場合は、都市の会社員・行政事業機関の職員・公務員が加入対象となる都市職工年金の積立金を指す。 1――年金財政の現状と給付余力 中国では、年金財政の持続可能性を確保するため、年金基金の収支改善や積立金の確保が",
+    "sourceName": "ニッセイ基礎研（社会保障）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-04T02:04:40.000Z",
+    "category": "insurance",
+    "keywords": [
+      "中国の年金財政は持続可能か－基金収支",
+      "地域間調整",
+      "積立金運用から考える"
+    ],
+    "bannerClass": "from-emerald-950 to-green-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87465?site=nli"
+  },
+  {
+    "id": "rss-insurance-abb9a295d89c62",
+    "title": "中国の年金財政は持続可能か－基金収支、地域間調整、積立金運用から考える",
+    "summary": "■要旨 中国では少子高齢化を背景に、年金財政の持続可能性が重要な政策課題となっている。2025年1月に始まった段階的な定年延長により、年金積立金の枯渇時期は従来の2035年から2044年へと先送りされた。しかし、財政上の課題が解消されたわけではない。本稿では、年金の給付余力、地域間の財源移転、積立金の運用という三つの観点から、制度の現状と今後の課題を確認する。 ■目次 はじめに 1――年金財政の現状と給付余力 2――年金基金の収支構造 3――全国統合調整金制度による地域間の財源移転 4――年金積立金の運用と収益力 5――社会保障基金理事会への委託運用の拡大中国では、少子高齢化の進展に伴い、年金財政の持続可能性が重要な政策課題となっている。2025年1月からは段階的な定年延長が実施されており、中国社会科学院の試算によれば、こうした改革を踏まえ、年金積立金1が枯渇する時期は従来の2035年から2044年へと約9年後ろ倒しとなった。しかし、これは財政上の課題が解消されたことを意味するものではなく、人口高齢化が進むなか、年金財政の安定的な運営に向けた取り組みが引き続き求められている。 本稿では、中国の年金財政について、(1)年金給付を賄うための収入や積立金がどの程度確保されているのかという「給付余力」、(2)地域間の財政格差を地方間の財源調整によってどのように補っているのかという「財源の移転」、(3)積立金の運用を通じて将来の給付財源をどのように確保しようとしているのかという「資産運用」の３つの視点から、その現状と課題を確認する。 1 この場合は、都市の会社員・行政事業機関の職員・公務員が加入対象となる都市職工年金の積立金を指す。 1――年金財政の現状と給付余力 中国では、年金財政の持続可能性を確保するため、年金基金の収支改善や積立金の確保が",
+    "sourceName": "ニッセイ基礎研（金融・為替）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-04T02:04:40.000Z",
+    "category": "insurance",
+    "keywords": [
+      "中国の年金財政は持続可能か－基金収支",
+      "地域間調整",
+      "積立金運用から考える"
+    ],
+    "bannerClass": "from-blue-950 to-indigo-950",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87465?site=nli"
+  },
+  {
     "id": "rss-insurance-76aaa3cae97937",
     "title": "保険デイリーニュース(11/24)",
     "summary": "本日の主なニュース ・大手損保の4～9月期、純利益15%減 サイバー攻撃で保険金支払い増加も ・損保3社、2社減益でも自社株買い最大4830億円―配当利回り・100株投資額を比較 ・タマホーム不正請求問題、損保大手「第三者委の設立を」 ・復旧費用1000万円超が6割 被害相次ぐ...",
@@ -3268,6 +3226,89 @@
     "sortBoost": 18
   },
   {
+    "id": "rss-insurance-a6873dc7990a6e",
+    "title": "イスラム金融の先進国・英国における個人向けタカフル事業の展開",
+    "summary": "■要旨 英国は、欧州におけるイスラム金融の主要拠点として発展してきた。しかし、イスラム金融の一分野である「タカフル」（イスラム法に適合した保険）について、英国国内の個人向け市場での供給は依然として限定的である。本稿では、英国における個人向けタカフル事業のこれまでの展開を振り返るとともに、非イスラム圏での個人向けタカフル展開への示唆を得る。 ■目次 1――はじめに 2――1980年代からの取り組みと海外事業者を通じた商品提供 3――Salaam Halal Insuranceの参入と撤退 4――既存保険会社と連携したタカフル商品の提供 5――その後も個人向け市場での定着には至らず 6――おわりに 参考文献イスラム金融は、イスラム法（シャリーア）の原則に従って行われる金融取引の総称であり、利子の授受や過度な不確実性、投機的取引などを回避することを特徴とする（Hussain et al., 2015）。イスラム金融は、イスラム教徒が多数を占める国々を中心に発展してきたが、近年では欧米の金融市場においても取り扱われている（Hussain et al., 2015；Bank of England, 2024）。 その中でも英国は、欧州におけるイスラム金融の主要拠点として発展してきた。2004年には英国初のイスラム金融に特化したリテール銀行が設立され（UK Trade & Investment, 2014）、2014年にはイスラム圏以外の国として初めて英国政府がスクーク（イスラム債）を発行した（HM Treasury, 2014）。また、2021年には英国の中央銀行であるイングランド銀行が、イスラム銀行など利子を伴う取引について制約を受けている銀行向けに、利子を伴わない預金受入制度を導入している（Bank of England, 2021）。 金",
+    "sourceName": "ニッセイ基礎研（保険）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-01T01:03:43.000Z",
+    "category": "insurance",
+    "keywords": [
+      "イスラム金融の先進国",
+      "英国における個人向けタカフル事業の展開"
+    ],
+    "bannerClass": "from-teal-950 to-emerald-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87447?site=nli"
+  },
+  {
+    "id": "rss-insurance-a6873dc7990a6e",
+    "title": "イスラム金融の先進国・英国における個人向けタカフル事業の展開",
+    "summary": "■要旨 英国は、欧州におけるイスラム金融の主要拠点として発展してきた。しかし、イスラム金融の一分野である「タカフル」（イスラム法に適合した保険）について、英国国内の個人向け市場での供給は依然として限定的である。本稿では、英国における個人向けタカフル事業のこれまでの展開を振り返るとともに、非イスラム圏での個人向けタカフル展開への示唆を得る。 ■目次 1――はじめに 2――1980年代からの取り組みと海外事業者を通じた商品提供 3――Salaam Halal Insuranceの参入と撤退 4――既存保険会社と連携したタカフル商品の提供 5――その後も個人向け市場での定着には至らず 6――おわりに 参考文献イスラム金融は、イスラム法（シャリーア）の原則に従って行われる金融取引の総称であり、利子の授受や過度な不確実性、投機的取引などを回避することを特徴とする（Hussain et al., 2015）。イスラム金融は、イスラム教徒が多数を占める国々を中心に発展してきたが、近年では欧米の金融市場においても取り扱われている（Hussain et al., 2015；Bank of England, 2024）。 その中でも英国は、欧州におけるイスラム金融の主要拠点として発展してきた。2004年には英国初のイスラム金融に特化したリテール銀行が設立され（UK Trade & Investment, 2014）、2014年にはイスラム圏以外の国として初めて英国政府がスクーク（イスラム債）を発行した（HM Treasury, 2014）。また、2021年には英国の中央銀行であるイングランド銀行が、イスラム銀行など利子を伴う取引について制約を受けている銀行向けに、利子を伴わない預金受入制度を導入している（Bank of England, 2021）。 金",
+    "sourceName": "ニッセイ基礎研（年金）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-01T01:03:43.000Z",
+    "category": "insurance",
+    "keywords": [
+      "イスラム金融の先進国",
+      "英国における個人向けタカフル事業の展開"
+    ],
+    "bannerClass": "from-cyan-950 to-teal-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87447?site=nli"
+  },
+  {
+    "id": "rss-insurance-a6873dc7990a6e",
+    "title": "イスラム金融の先進国・英国における個人向けタカフル事業の展開",
+    "summary": "■要旨 英国は、欧州におけるイスラム金融の主要拠点として発展してきた。しかし、イスラム金融の一分野である「タカフル」（イスラム法に適合した保険）について、英国国内の個人向け市場での供給は依然として限定的である。本稿では、英国における個人向けタカフル事業のこれまでの展開を振り返るとともに、非イスラム圏での個人向けタカフル展開への示唆を得る。 ■目次 1――はじめに 2――1980年代からの取り組みと海外事業者を通じた商品提供 3――Salaam Halal Insuranceの参入と撤退 4――既存保険会社と連携したタカフル商品の提供 5――その後も個人向け市場での定着には至らず 6――おわりに 参考文献イスラム金融は、イスラム法（シャリーア）の原則に従って行われる金融取引の総称であり、利子の授受や過度な不確実性、投機的取引などを回避することを特徴とする（Hussain et al., 2015）。イスラム金融は、イスラム教徒が多数を占める国々を中心に発展してきたが、近年では欧米の金融市場においても取り扱われている（Hussain et al., 2015；Bank of England, 2024）。 その中でも英国は、欧州におけるイスラム金融の主要拠点として発展してきた。2004年には英国初のイスラム金融に特化したリテール銀行が設立され（UK Trade & Investment, 2014）、2014年にはイスラム圏以外の国として初めて英国政府がスクーク（イスラム債）を発行した（HM Treasury, 2014）。また、2021年には英国の中央銀行であるイングランド銀行が、イスラム銀行など利子を伴う取引について制約を受けている銀行向けに、利子を伴わない預金受入制度を導入している（Bank of England, 2021）。 金",
+    "sourceName": "ニッセイ基礎研（社会保障）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-01T01:03:43.000Z",
+    "category": "insurance",
+    "keywords": [
+      "イスラム金融の先進国",
+      "英国における個人向けタカフル事業の展開"
+    ],
+    "bannerClass": "from-emerald-950 to-green-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87447?site=nli"
+  },
+  {
+    "id": "rss-insurance-a6873dc7990a6e",
+    "title": "イスラム金融の先進国・英国における個人向けタカフル事業の展開",
+    "summary": "■要旨 英国は、欧州におけるイスラム金融の主要拠点として発展してきた。しかし、イスラム金融の一分野である「タカフル」（イスラム法に適合した保険）について、英国国内の個人向け市場での供給は依然として限定的である。本稿では、英国における個人向けタカフル事業のこれまでの展開を振り返るとともに、非イスラム圏での個人向けタカフル展開への示唆を得る。 ■目次 1――はじめに 2――1980年代からの取り組みと海外事業者を通じた商品提供 3――Salaam Halal Insuranceの参入と撤退 4――既存保険会社と連携したタカフル商品の提供 5――その後も個人向け市場での定着には至らず 6――おわりに 参考文献イスラム金融は、イスラム法（シャリーア）の原則に従って行われる金融取引の総称であり、利子の授受や過度な不確実性、投機的取引などを回避することを特徴とする（Hussain et al., 2015）。イスラム金融は、イスラム教徒が多数を占める国々を中心に発展してきたが、近年では欧米の金融市場においても取り扱われている（Hussain et al., 2015；Bank of England, 2024）。 その中でも英国は、欧州におけるイスラム金融の主要拠点として発展してきた。2004年には英国初のイスラム金融に特化したリテール銀行が設立され（UK Trade & Investment, 2014）、2014年にはイスラム圏以外の国として初めて英国政府がスクーク（イスラム債）を発行した（HM Treasury, 2014）。また、2021年には英国の中央銀行であるイングランド銀行が、イスラム銀行など利子を伴う取引について制約を受けている銀行向けに、利子を伴わない預金受入制度を導入している（Bank of England, 2021）。 金",
+    "sourceName": "ニッセイ基礎研（金融・為替）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-12-01T01:03:43.000Z",
+    "category": "insurance",
+    "keywords": [
+      "イスラム金融の先進国",
+      "英国における個人向けタカフル事業の展開"
+    ],
+    "bannerClass": "from-blue-950 to-indigo-950",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87447?site=nli"
+  },
+  {
+    "id": "rss-insurance-f8e099f0d4f799",
+    "title": "保険と年金基金における各種リスクと今後の状況（欧州 2026.10）－EIOPAが公表している報告書（2026年10月）の紹介",
+    "summary": "■要旨 EIOPA（欧州保険・企業年金監督機構）は、2026年10月29日、年金基金分野および保険分野のリスクダッシュボードを公表した。これらはEU内の年金基金および保険セクターにおける主なリスクと脆弱性の現状と、今後の見通しを要約したものである。両セクターとも財務状況は比較的安定しており、直ちに懸念される動きは見当たらない。しかし地政学的な緊張と、それに伴う不確実性の先行きは不透明である。特にサイバーリスクに対しては継続的な監視体制の強化が必要である。 ■目次 1――はじめに 2――各リスクの状況 1｜保険分野 2｜年金基金分野 3――おわりにEIOPA（欧州保険・企業年金監督機構）は、四半期ごとにリスクダッシュボードを公表している。2026年10月29日には年金基金分野および保険分野のリスクダッシュボードが公表された1。本ダッシュボードは、EU域内の年金基金および保険セクターが直面する主なリスク2と脆弱性の現状ならびに今後の見通しを要約したものである。リスク評価は、2026年第2四半期時点のソルベンシーI関連データおよび市場データに基づいている。各指標のデータは原則として2026年第2四半期時点のものを用いており、年次データしか得られない項目については2025年の値を用いている。なお、一部の市場データについては、さらに最近の2026年9月末時点のデータが用いられている。 1（保険分野）Insurance Risk Dashboard (2026.10.29 EIOPA) https://www.eiopa.europa.eu/assets/insurance-risk-dashboard/EIOPA-BoS-26-495%202026%20October%20Insurance%20Risk%20Dashboard.html (年",
+    "sourceName": "ニッセイ基礎研（保険）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-11-30T01:59:22.000Z",
+    "category": "insurance",
+    "keywords": [
+      "保険と年金基金における各",
+      "おける各種リスクと今後の",
+      "と今後の状況（欧州202",
+      "州2026.10）－EI",
+      "）－EIOPAが公表して"
+    ],
+    "bannerClass": "from-teal-950 to-emerald-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87439?site=nli"
+  },
+  {
     "id": "rss-insurance-ff5b482fec9dc2",
     "title": "保険デイリーニュース(11/20)",
     "summary": "本日の主なニュース ・タマホームの不正請求、少なくとも全支店の1割で疑い 損保調査 ・“AI悪用”で事故写真加工 保険金不正請求に損保各社が新システム 次々発見 ・ＭＳ＆ＡＤ・ＨＤ、傘下の生命保険会社２社合併に向け協議へ…商品開発力や販売力を強化 ・大手生保4社、営...",
@@ -3283,6 +3324,25 @@
     "isNew": false,
     "url": "https://blog.livedoor.jp/yanaharu_yanaharu/archives/65992612.html",
     "sortBoost": 18
+  },
+  {
+    "id": "rss-insurance-979e3f91eb4653",
+    "title": "つながりたいけれど、縛られたくない－中国の若者に広がる「搭子」と「干婚」",
+    "summary": "■要旨 中国の若年層の間で、食事や旅行など目的を共有する相手と気軽につながる「搭子（ダーズ）」や、夫婦でありながら個々の生活を尊重する「干婚（ガンフン）」が話題となっている。その背景には、都市化やSNSの普及、生活環境の変化がある。他者とのつながりを求めつつ、個人の自由や心地よい距離感を重視する価値観の広がりは、家族や地域の相互扶助、公的な社会サービスのあり方にも新たな課題を投げかけている。 「食事に行く友達」、「旅行に行く友達」、「一緒に運動する友達」、、、中国の若者の間で、こうした目的別の付き合い方が広がっている。彼らが使う言葉が「搭子（ダーズ）」だ。中国語で本来はペアや相棒を意味するが、最近では、特定の目的や趣味を共有する相手を指す言葉として定着している。 例えば、休日に一緒に食事をする「飯搭子」、旅行に出かける「旅行搭子」、ジムで運動する「健身搭子」などがある。SNSを通じて共通の趣味や関心を持つ相手を探すこともあり、日常生活のさまざまな場面で新しい交流が生まれている。必ずしも友人である必要はない。共通の目的があり、一緒に過ごす時間を楽しめればよい。食事や旅行など、目的が終われば、それぞれの日常に戻る。相手に過度な気遣いや継続的な付き合いを求めず、自分の時間や生活を大切にできることが、この付き合い方の魅力である。 新京報が2025年7月に発表した「2025年若者ライフスタイル報告（2025年轻人生活方式报告）」によると、若者が好む社交の形として最も多かったのは、交流の範囲や時間に一定の区切りを設けた団体活動で、回答者の58.8％を占めた。次いで、1対1でじっくり話し合う交流が52.4％、親しい知人同士の交流が49.1％だった。また、趣味を通じて知り合った「搭子」関係も45.4％に上った。この結果からは、若者が必ずしも人との深い",
+    "sourceName": "ニッセイ基礎研（保険）",
+    "sourceIcon": "🇯🇵",
+    "publishedAt": "2026-11-27T00:57:52.000Z",
+    "category": "insurance",
+    "keywords": [
+      "つながりたいけれど、縛ら",
+      "ど、縛られたくない－中国",
+      "い－中国の若者に広がる「",
+      "広がる「搭子」と「干婚」",
+      "「干婚」"
+    ],
+    "bannerClass": "from-teal-950 to-emerald-900",
+    "isNew": false,
+    "url": "https://www.nli-research.co.jp/topics_detail1/id=87438?site=nli"
   },
   {
     "id": "rss-insurance-b8036c9c21a84f",
